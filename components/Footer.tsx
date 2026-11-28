@@ -162,7 +162,7 @@ const Footer: React.FC = () => {
                 dúvidas sobre sua condição.
             </p>
             <p>&copy; {new Date().getFullYear()} Clínica Franco. Todos os direitos reservados.</p>
-            <p className="mt-2 text-gray-300">Diretor técnico: Dr. Rodrigo Duarte Franco — CRM-MS 10087 — MÉDICO</p>
+            <p className="mt-2 text-gray-300">Clínica inscrita no CRM-MS sob o nº 2570 (PJ). Diretor técnico: Dr. Rodrigo Duarte Franco — CRM-MS 10087 — MÉDICO</p>
             <p className="mt-2 text-gray-300">Nova Andradina - MS</p>
         </div>
       </div>

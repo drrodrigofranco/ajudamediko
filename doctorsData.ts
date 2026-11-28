@@ -61,7 +61,7 @@ export const doctorTitle = (doctor: DoctorData): string =>
   doctor.name.startsWith('Dra.') ? 'MÉDICA' : 'MÉDICO';
 
 // Linha de identificação do diretor técnico, usada no rodapé de todas as páginas.
-export const TECHNICAL_DIRECTOR_LINE = 'Diretor técnico: Dr. Rodrigo Duarte Franco — CRM-MS 10087 — MÉDICO';
+export const TECHNICAL_DIRECTOR_LINE = 'Clínica inscrita no CRM-MS sob o nº 2570 (PJ). Diretor técnico: Dr. Rodrigo Duarte Franco — CRM-MS 10087 — MÉDICO';
 
 export const doctorsData: DoctorData[] = [
   {

@@ -355,8 +355,9 @@ pode ser descartada, já que o conteúdo dela foi superado pela publicação rea
   - não anunciar tratamento de órgão/sistema/doença (pele, sistema neurológico, "saúde mental", acne...);
   - pós-graduação sempre como "MÉDICO(A) com pós-graduação em X — NÃO ESPECIALISTA" (só em Formação);
   - CRM sempre com "MÉDICO"/"MÉDICA" (`doctorTitle()` em `doctorsData.ts`);
-  - rodapé: "Diretor técnico: Dr. Rodrigo Duarte Franco — CRM-MS 10087 — MÉDICO". **Falta** o número de
-    inscrição da clínica no CRM-MS (o Rodrigo vai enviar) — entra ao lado dessa linha em todos os rodapés;
+  - rodapé de todas as páginas: "Clínica inscrita no CRM-MS sob o nº 2570 (PJ). Diretor técnico: Dr. Rodrigo
+    Duarte Franco — CRM-MS 10087 — MÉDICO". **CRM-MS PJ da Clínica Franco = 2570** (informado pelo Rodrigo em
+    28/11/2026); usar também em cadastros, anúncios e posts;
   - nada de autopromoção ou promessa: "referência", "última geração", "tecnologia de ponta", "precisão",
     "salvar vidas", "garantir", "o mais completo", "tem cura? Sim";
   - imagens de exame (ilustrações) com a legenda visível "Imagem ilustrativa.";
@@ -366,7 +367,7 @@ pode ser descartada, já que o conteúdo dela foi superado pela publicação rea
     `jsonLdDescription` dos médicos (o `jsonLdDescription` guarda o rótulo antigo de cada um), `medicalSpecialty`/
     `knowsAbout`/nomes de `Service` em `index.html` e o `public/llms.txt`. Risco avisado a ele: o Bing pede que o
     dado estruturado bata com a página, e o Google pode exibir `medicalSpecialty`.
-  - Pendências dele: número do CRM-MS da clínica; bloquear categorias sensíveis no AdMob do app; revisar a lista
+  - Pendências dele: bloquear categorias sensíveis no AdMob do app; revisar a lista
     de médicos dentro do app Mulher em Ciclos (mostra "especialidade").
 - **🚨 REGRA DO PROJETO — publicidade médica, nunca declarar especialidade sem RQE (texto visível):** o CFM
   proíbe um médico anunciar/se apresentar como especialista numa área sem ter o **RQE (Registro de Qualificação
