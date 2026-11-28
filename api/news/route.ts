@@ -32,7 +32,7 @@ export async function GET() {
       url: "https://nav.dasa.com.br/blog/ultrassom-de-abdome-total"
     },
     {
-      title: "O Ultrassom Abdominal pode salvar vidas",
+      title: "Como o ultrassom de abdome ajuda no diagnóstico",
       summary: "A prevenção é o melhor remédio. Descubra como a ultrassonografia abdominal auxilia no diagnóstico precoce de diversas condições.",
       url: "https://clinicalucidioportella.com.br/voce-sabia-que-o-ultrassom-abdominal-pode-salvar-vidas/"
     }

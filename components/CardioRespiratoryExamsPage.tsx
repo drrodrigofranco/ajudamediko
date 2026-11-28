@@ -160,7 +160,7 @@ const CardioRespiratoryExamsPage: React.FC<CardioRespiratoryExamsPageProps> = ({
             Exames Cardiorrespiratórios
           </h1>
           <p className="text-base text-teal-50/80 mb-4 leading-relaxed max-w-2xl mx-auto">
-            Além do ultrassom, oferecemos tecnologia de ponta para avaliar a função pulmonar, pressão arterial de 24h e ritmos elétricos do coração.
+            Além do ultrassom, também realizamos exames para avaliar a função pulmonar, pressão arterial de 24h e ritmos elétricos do coração.
           </p>
           <p className="text-xs text-teal-200/50 mb-8 max-w-xl mx-auto">
             Atendimento em Nova Andradina - MS, recebendo também pacientes de Batayporã, Ivinhema, Anaurilândia, Deodápolis, Angélica e Rosana (SP).
@@ -341,7 +341,7 @@ const CardioRespiratoryExamsPage: React.FC<CardioRespiratoryExamsPageProps> = ({
           </div>
         </div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-teal-500/10 pt-8 text-center text-[10px] text-teal-50/40">
-          <p>&copy; 2026 Clínica Franco. Todos os direitos reservados. Responsável Técnico: Dr. Rodrigo Duarte Franco.</p>
+          <p>&copy; 2026 Clínica Franco. Todos os direitos reservados. Clínica inscrita no CRM-MS sob o nº 2570 (PJ). Diretor técnico: Dr. Rodrigo Duarte Franco — CRM-MS 10087 — MÉDICO.</p>
         </div>
       </footer>
     </div>

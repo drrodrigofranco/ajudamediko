@@ -200,6 +200,25 @@ telefone.
 | CNT-3 / ONP-2 | Ilustrações geradas e artigos sem imagem | ⏳ Depende das fotos reais |
 | DATA-2 | Buscas locais de serviço fora do top | ⏳ Esperar 2–4 semanas o efeito das mudanças de 07/10 |
 
+## 6.2 Checagem de publicidade médica CFM (28/11/2026)
+
+O Rodrigo confirmou que **nenhum médico tem RQE**. O texto visível do site foi ajustado à Resolução CFM 2.336/2023:
+- os médicos são apresentados como clínica geral e "CRM + MÉDICO";
+- as pós-graduações aparecem com "NÃO ESPECIALISTA";
+- os cartões "Saúde do Idoso/Neurológica/Pele" e "Pediatria" foram trocados por consultas clínicas por idade;
+- "saúde mental" saiu, porque ninguém atende essa área;
+- saíram as frases de autopromoção ("referência", "última geração", "tecnologia de ponta", "salvar vidas",
+  "diagnósticos precisos");
+- o rodapé ganhou "Diretor técnico + CRM";
+- as imagens dos exames ganharam a legenda "Imagem ilustrativa.".
+
+**Efeito no SEO:**
+- **Ultrassom:** as 22 páginas de exame não mudaram, e a palavra "ultrassom/ultrassonografia" passou de 253
+  para 259 ocorrências no código.
+- **Pediatria, neurologia e dermatologia:** as buscas por esses termos devem cair, porque eles saíram do texto
+  visível.
+- **Dados para robôs:** continuam iguais, por decisão do Rodrigo.
+
 ## 7. Decisões pendentes para o Rodrigo
 
 1. ~~Matérias de curadoria muito curtas~~ — **resolvido em 07/10** (#59).

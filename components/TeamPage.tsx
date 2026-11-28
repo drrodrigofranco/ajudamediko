@@ -1,7 +1,7 @@
 import React from 'react';
 import LogoMark from './LogoMark';
 import * as Icons from 'lucide-react';
-import { doctorsData } from '../doctorsData';
+import { doctorsData, doctorTitle } from '../doctorsData';
 import { useSEO } from '../hooks/useSEO';
 import { useJsonLd } from '../hooks/useJsonLd';
 
@@ -20,7 +20,7 @@ const BADGE_ICONS = {
 const TeamPage: React.FC<TeamPageProps> = ({ navigateTo }) => {
   useSEO({
     title: 'Equipe Médica em Nova Andradina - MS | Clínica Franco',
-    description: 'Conheça a equipe médica da Clínica Franco em Nova Andradina - MS: ultrassonografia, perícias médicas, saúde do idoso, avaliação neurológica e pediatria.',
+    description: 'Conheça a equipe médica da Clínica Franco em Nova Andradina - MS: exames de ultrassonografia, perícias médicas e consultas de clínica geral para adultos, idosos, crianças e adolescentes.',
     path: '/equipe',
   });
 
@@ -105,7 +105,7 @@ const TeamPage: React.FC<TeamPageProps> = ({ navigateTo }) => {
                   </div>
                 </div>
                 <h2 className="text-xl font-serif font-semibold text-ink mb-1">{doctor.name}</h2>
-                <p className="text-brand-hover font-bold tracking-wide text-xs mb-1">{doctor.crm}</p>
+                <p className="text-brand-hover font-bold tracking-wide text-xs mb-1">{doctor.crm} · {doctorTitle(doctor)}</p>
                 <p className="text-gray-400 text-xs font-semibold tracking-wide mb-4">{doctor.specialtyLabel}</p>
                 <p className={`text-gray-500 text-sm leading-relaxed mb-6${doctor.featuredPhoto ? ' max-w-xl' : ''}`}>
                   {doctor.shortBio}
@@ -160,7 +160,7 @@ const TeamPage: React.FC<TeamPageProps> = ({ navigateTo }) => {
           </div>
         </div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-teal-500/10 pt-8 text-center text-[10px] text-teal-50/40">
-          <p>&copy; {new Date().getFullYear()} Clínica Franco. Todos os direitos reservados. Responsável Técnico: Dr. Rodrigo Duarte Franco.</p>
+          <p>&copy; {new Date().getFullYear()} Clínica Franco. Todos os direitos reservados. Clínica inscrita no CRM-MS sob o nº 2570 (PJ). Diretor técnico: Dr. Rodrigo Duarte Franco — CRM-MS 10087 — MÉDICO.</p>
         </div>
       </footer>
     </div>

@@ -171,7 +171,7 @@ export const examsData: ExamData[] = [
     searchName: 'o ultrassom morfológico do 2º trimestre',
     reviewedOn: '2026-10-08',
     shortDesc: 'Avaliação morfológica detalhada de todos os órgãos do bebê.',
-    longDesc: 'Considerado o exame de imagem mais completo da gestação, o morfológico de segundo trimestre avalia detalhadamente toda a anatomia interna e externa do bebê, confirmando a formação adequada dos órgãos.',
+    longDesc: 'Exame que avalia em detalhe a anatomia do bebê: o morfológico de segundo trimestre analisa as estruturas internas e externas, verificando a formação adequada dos órgãos.',
     iconName: 'Baby',
     preparation: [
       'Não exige jejum.',
@@ -462,8 +462,8 @@ export const examsData: ExamData[] = [
         answer: 'Avalia de forma indireta e inicial (desgaste articular superficial), mas alterações ósseas mais profundas e artrose grave são melhor avaliadas por raio-X ou ressonância.'
       },
       {
-        question: 'Bursite tem cura?',
-        answer: 'Sim. A bursite é uma inflamação da bursa (bolsa de líquido amortecedora) e o tratamento envolve fisioterapia, anti-inflamatórios ou infiltração orientada por ultrassom.'
+        question: 'Bursite tem tratamento?',
+        answer: 'Na maioria dos casos, sim. A bursite é uma inflamação da bursa (bolsa de líquido amortecedora) e o tratamento envolve fisioterapia, anti-inflamatórios ou infiltração orientada por ultrassom.'
       },
       {
         question: 'Preciso de pedido médico para agendar o ultrassom de ombro?',
@@ -573,8 +573,8 @@ export const examsData: ExamData[] = [
         answer: 'É um acúmulo de líquido articular atrás do joelho (fossa poplítea), geralmente associado a processos inflamatórios internos do joelho (como artrose ou lesão de menisco).'
       },
       {
-        question: 'Derrame articular tem cura?',
-        answer: 'Sim, o derrame articular (água no joelho) é um sintoma de inflamação. Tratar a causa subjacente (repouso, gelo, infiltração ou fisioterapia) resolve o acúmulo de líquido.'
+        question: 'Derrame articular tem tratamento?',
+        answer: 'Na maioria dos casos, sim. O derrame articular (água no joelho) é um sintoma de inflamação. Tratar a causa (repouso, gelo, infiltração ou fisioterapia, conforme orientação médica) costuma reduzir o acúmulo de líquido.'
       },
       {
         question: 'O ultrassom de joelho dói?',

@@ -566,7 +566,7 @@ const PregnancyGuidePage: React.FC<PregnancyGuidePageProps> = ({ navigateTo }) =
           <Icons.Baby className="w-12 h-12 text-brand mx-auto" />
           <h3 className="text-2xl font-serif font-semibold">Cuide de você e do seu bebê</h3>
           <p className="text-teal-50/70 text-sm max-w-md mx-auto">
-            Não deixe passar o período ideal para os seus ultrassons morfológicos. Agende seus exames obstétricos com nossa equipe e garanta um acompanhamento seguro.
+            Não deixe passar o período ideal para os seus ultrassons morfológicos. Agende seus exames obstétricos com nossa equipe no período indicado pelo seu médico.
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-4 pt-4 relative z-10">
             <a 
@@ -618,7 +618,7 @@ const PregnancyGuidePage: React.FC<PregnancyGuidePageProps> = ({ navigateTo }) =
           </div>
         </div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-teal-500/10 pt-8 text-center text-[10px] text-teal-50/40">
-          <p>&copy; 2026 Clínica Franco. Todos os direitos reservados. Responsável Técnico: Dr. Rodrigo Duarte Franco.</p>
+          <p>&copy; 2026 Clínica Franco. Todos os direitos reservados. Clínica inscrita no CRM-MS sob o nº 2570 (PJ). Diretor técnico: Dr. Rodrigo Duarte Franco — CRM-MS 10087 — MÉDICO.</p>
         </div>
       </footer>
     </div>

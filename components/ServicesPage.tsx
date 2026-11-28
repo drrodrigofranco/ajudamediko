@@ -26,36 +26,28 @@ const consultationServices: ConsultationService[] = [
   {
     title: 'Consulta Médica (Clínica Geral)',
     icon: 'Stethoscope',
-    description: 'Com vasta experiência como médico da família, oferecemos um cuidado integral e humanizado. A consulta serve para o diagnóstico de doenças, acompanhamento de condições crônicas e, principalmente, para a prevenção, garantindo saúde em todas as fases da vida.',
+    description: 'Atendimento de clínica geral com cuidado integral e humanizado. A consulta serve para diagnóstico, acompanhamento de condições crônicas e prevenção em todas as fases da vida. Também realizamos pequenos procedimentos ambulatoriais, como biópsias de pequenas lesões de pele e retirada de verrugas.',
+    links: [
+      { label: 'Conhecer o Dr. Guilherme Zandoná', href: '/medico/guilherme-zandona' },
+      { label: 'Conhecer a Dra. Giovanna Silva e Silva', href: '/medico/giovanna-silva' },
+    ],
   },
   {
-    title: 'Saúde do Idoso',
+    title: 'Consulta clínica para adultos e idosos',
     icon: 'HeartPulse',
-    description: 'Foco na saúde e bem-estar da terceira idade. Nosso atendimento em saúde do idoso visa a manutenção da autonomia, prevenção de quedas, manejo de polifarmácia e o cuidado dedicado a condições típicas do envelhecimento, sempre com foco na qualidade de vida.',
+    description: 'Atendimento clínico de adultos e idosos, com check-up, acompanhamento de condições crônicas, revisão dos medicamentos em uso e orientação para a autonomia e a qualidade de vida.',
     links: [{ label: 'Conhecer o Dr. Lucas Franco', href: '/medico/lucas-franco' }],
   },
   {
-    title: 'Saúde Neurológica',
-    icon: 'Brain',
-    description: 'Atendimento em clínica geral e avaliação neurológica para queixas como cefaleia, tontura, alterações de memória e distúrbios do sono. Condução cuidadosa da história clínica, com acompanhamento contínuo em Nova Andradina e região.',
-    links: [{ label: 'Conhecer o Dr. Guilherme Zandoná', href: '/medico/guilherme-zandona' }],
-  },
-  {
-    title: 'Pediatria',
+    title: 'Consulta clínica para crianças e adolescentes',
     icon: 'Baby',
-    description: 'Atendimento médico de recém-nascidos, lactentes, crianças e adolescentes, com pós-graduação em Pediatria Clínica: puericultura, acompanhamento do crescimento e desenvolvimento, vacinação e avaliação das principais condições da infância.',
+    description: 'Atendimento médico de recém-nascidos, lactentes, crianças e adolescentes: acompanhamento do crescimento e desenvolvimento, orientação sobre vacinação e alimentação e consultas por queixas comuns da infância.',
     links: [{ label: 'Conhecer o Dr. Tiago Wizenfad', href: '/medico/tiago-wizenfad' }],
-  },
-  {
-    title: 'Saúde da Pele, Cabelos e Unhas',
-    icon: 'Sparkles',
-    description: 'Atendimento individualizado voltado à saúde da pele, cabelos e unhas, com foco em prevenção, diagnóstico e tratamento: acne, melasma, queda de cabelo, doenças das unhas e avaliação de lesões, com plano terapêutico personalizado para cada paciente.',
-    links: [{ label: 'Conhecer a Dra. Giovanna Silva e Silva', href: '/medico/giovanna-silva' }],
   },
   {
     title: 'Ecocardiograma Fetal',
     icon: 'Baby',
-    description: 'Exame detalhado do coração do bebê ainda no útero. Fundamental para detectar precocemente cardiopatias congênitas e planejar o melhor acompanhamento. A detecção precoce pode salvar vidas e preparar a equipe médica para o nascimento.',
+    description: 'Exame de ultrassom detalhado do coração do bebê ainda no útero. Ajuda a identificar cardiopatias congênitas e a planejar o acompanhamento da gestação e o atendimento do bebê ao nascer.',
     links: [
       { label: 'Ver Guia e Preparação', href: '/exame/ecofetal' },
       { label: 'Conhecer o Dr. Rodrigo Franco', href: '/medico/rodrigo-franco' },
@@ -73,7 +65,7 @@ const consultationServices: ConsultationService[] = [
   {
     title: 'Holter, MAPA, Espirometria e ECG',
     icon: 'Activity',
-    description: 'Realização de exames cardiorrespiratórios avançados: Holter 24h, MAPA 24h, Espirometria e Eletrocardiograma (ECG). Oferecemos monitoramento completo, equipamentos calibrados e manuais de preparação detalhados para máxima segurança do seu diagnóstico.',
+    description: 'Realização de exames cardiorrespiratórios: Holter 24h, MAPA 24h, Espirometria e Eletrocardiograma (ECG), com manuais de preparação detalhados para cada exame.',
     links: [
       { label: 'Holter, MAPA e Espirometria', href: '/exames-cardiorespiratorios' },
       { label: 'Ver Eletrocardiograma (ECG)', href: '/exame/eletrocardiograma' },
@@ -84,7 +76,7 @@ const consultationServices: ConsultationService[] = [
 const ServicesPage: React.FC<ServicesPageProps> = ({ navigateTo }) => {
   useSEO({
     title: 'Ultrassom e Consultas em Nova Andradina | Clínica Franco',
-    description: 'Serviços da Clínica Franco em Nova Andradina - MS: consultas médicas, saúde do idoso, pediatria, perícia médica e catálogo completo de exames de ultrassom.',
+    description: 'Serviços da Clínica Franco em Nova Andradina - MS: catálogo completo de exames de ultrassom, consultas de clínica geral para todas as idades e perícia médica.',
     path: '/servicos',
   });
 
@@ -248,7 +240,7 @@ const ServicesPage: React.FC<ServicesPageProps> = ({ navigateTo }) => {
           </div>
         </div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-teal-500/10 pt-8 text-center text-[10px] text-teal-50/40">
-          <p>&copy; {new Date().getFullYear()} Clínica Franco. Todos os direitos reservados. Responsável Técnico: Dr. Rodrigo Duarte Franco.</p>
+          <p>&copy; {new Date().getFullYear()} Clínica Franco. Todos os direitos reservados. Clínica inscrita no CRM-MS sob o nº 2570 (PJ). Diretor técnico: Dr. Rodrigo Duarte Franco — CRM-MS 10087 — MÉDICO.</p>
         </div>
       </footer>
     </div>

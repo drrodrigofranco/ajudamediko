@@ -27,10 +27,10 @@ const Hero: React.FC<HeroProps> = ({
               Ultrassom em Nova Andradina — Clínica Franco
             </h1>
             <p className="text-base sm:text-lg text-brand-pale font-medium mb-5 max-w-xl leading-snug">
-              Ultrassom morfológico, Doppler e 3D, saúde do idoso, saúde mental, saúde neurológica, pediatria e saúde da pele, cabelos e unhas.
+              Ultrassom morfológico, Doppler e 3D, exames cardiorrespiratórios, consultas médicas para todas as idades e perícias médicas.
             </p>
             <p className="text-base text-white/70 mb-9 leading-relaxed max-w-xl">
-              Referência em ultrassom em Nova Andradina e região. Dr. Rodrigo Franco, Dr. Lucas Duarte Franco, Dr. Guilherme Zandoná, Dr. Tiago Dantas Wizenfad e Dra. Giovanna Silva e Silva — cuidado multigeracional com precisão diagnóstica para toda a família.
+              Ultrassom e consultas médicas em Nova Andradina e região. Dr. Rodrigo Franco, Dr. Lucas Duarte Franco, Dr. Guilherme Zandoná, Dr. Tiago Dantas Wizenfad e Dra. Giovanna Silva e Silva — atendimento humanizado para toda a família.
             </p>
             <div className="flex flex-col sm:flex-row gap-3">
               <button onClick={() => scrollToSection('contato')} className="bg-brand text-white px-8 py-3.5 rounded-lg font-semibold hover:bg-brand-hover transition-colors">
