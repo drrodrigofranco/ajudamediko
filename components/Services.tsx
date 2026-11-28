@@ -1,6 +1,6 @@
 
 import React, { useState } from 'react';
-import { Baby, FileText, Scale, Search, LucideIcon, Stethoscope, HeartPulse, Brain, Sparkles, ChevronRight } from 'lucide-react';
+import { Baby, FileText, Scale, Search, LucideIcon, Stethoscope, HeartPulse, ChevronRight } from 'lucide-react';
 
 // Navegacao real (nao so o modal de busca do catalogo abaixo) para os exames com
 // menos presenca nas buscas locais "<exame> Nova Andradina" - texto-ancora
@@ -53,7 +53,7 @@ const Services: React.FC<ServicesProps> = ({ ultrasoundExams }) => {
       <div className="mb-14 max-w-3xl">
         <h2 className="text-3xl md:text-4xl font-serif font-semibold text-ink mb-4">Ultrassom e Atendimento Médico em Nova Andradina - MS</h2>
         <p className="text-gray-600 text-sm leading-relaxed mb-5">
-          A ultrassonografia é uma ferramenta essencial na medicina moderna, permitindo a visualização não invasiva de estruturas internas do corpo em tempo real. Utilizamos equipamentos de alta resolução para garantir a precisão necessária em cada laudo.
+          A ultrassonografia é uma ferramenta essencial na medicina moderna, permitindo a visualização não invasiva de estruturas internas do corpo em tempo real. Na Clínica Franco, realizamos exames de ultrassom obstétrico, morfológico, com Doppler, de abdome, tireoide, mamas e articulações, entre outros.
         </p>
         <a
           href="/servicos"
@@ -77,17 +77,33 @@ const Services: React.FC<ServicesProps> = ({ ultrasoundExams }) => {
           </div>
           <h3 className="text-xl font-semibold text-ink mb-3">Consulta Médica (Clínica Geral)</h3>
           <p className="text-gray-600 text-sm mb-6 leading-relaxed">
-            Com vasta experiência como médico da família, oferecemos um cuidado integral e humanizado. A consulta serve para o diagnóstico de doenças, acompanhamento de condições crônicas e, principalmente, para a prevenção, garantindo saúde em todas as fases da vida.
+            Atendimento de clínica geral com cuidado integral e humanizado. A consulta serve para diagnóstico, acompanhamento de condições crônicas e prevenção em todas as fases da vida. Também realizamos pequenos procedimentos ambulatoriais, como biópsias de pequenas lesões de pele e retirada de verrugas.
           </p>
+          <div className="flex flex-wrap gap-3">
+            <a
+              href="/medico/guilherme-zandona"
+              onClick={(e) => goTo('/medico/guilherme-zandona', e)}
+              className="flex items-center text-brand-hover border border-gray-300 text-xs font-semibold px-4 py-2 rounded-md hover:bg-brand hover:text-white hover:border-brand transition-colors"
+            >
+              Conhecer o Dr. Guilherme Zandoná
+            </a>
+            <a
+              href="/medico/giovanna-silva"
+              onClick={(e) => goTo('/medico/giovanna-silva', e)}
+              className="flex items-center text-brand-hover border border-gray-300 text-xs font-semibold px-4 py-2 rounded-md hover:bg-brand hover:text-white hover:border-brand transition-colors"
+            >
+              Conhecer a Dra. Giovanna Silva e Silva
+            </a>
+          </div>
         </div>
 
         <div className="border-t border-gray-300 pt-7 pb-2 flex flex-col items-start text-left group">
           <div className="text-brand mb-4">
             <HeartPulse className="w-7 h-7" />
           </div>
-          <h3 className="text-xl font-semibold text-ink mb-3">Saúde do Idoso</h3>
+          <h3 className="text-xl font-semibold text-ink mb-3">Consulta clínica para adultos e idosos</h3>
           <p className="text-gray-600 text-sm mb-6 leading-relaxed">
-            Foco na saúde e bem-estar da terceira idade. Nosso atendimento em saúde do idoso visa a manutenção da autonomia, prevenção de quedas, manejo de polifarmácia e o cuidado dedicado a condições típicas do envelhecimento, sempre com foco na qualidade de vida.
+            Atendimento clínico de adultos e idosos, com check-up, acompanhamento de condições crônicas, revisão dos medicamentos em uso e orientação para a autonomia e a qualidade de vida.
           </p>
           <a
             href="/medico/lucas-franco"
@@ -100,28 +116,11 @@ const Services: React.FC<ServicesProps> = ({ ultrasoundExams }) => {
 
         <div className="border-t border-gray-300 pt-7 pb-2 flex flex-col items-start text-left group">
           <div className="text-brand mb-4">
-            <Brain className="w-7 h-7" />
-          </div>
-          <h3 className="text-xl font-semibold text-ink mb-3">Saúde Neurológica</h3>
-          <p className="text-gray-600 text-sm mb-6 leading-relaxed">
-            Atendimento em clínica geral e avaliação neurológica para queixas como cefaleia, tontura, alterações de memória e distúrbios do sono. Condução cuidadosa da história clínica, com acompanhamento contínuo em Nova Andradina e região.
-          </p>
-          <a
-            href="/medico/guilherme-zandona"
-            onClick={(e) => goTo('/medico/guilherme-zandona', e)}
-            className="flex items-center text-brand-hover border border-gray-300 text-xs font-semibold px-4 py-2 rounded-md hover:bg-brand hover:text-white hover:border-brand transition-colors"
-          >
-            Conhecer o Dr. Guilherme Zandoná
-          </a>
-        </div>
-
-        <div className="border-t border-gray-300 pt-7 pb-2 flex flex-col items-start text-left group">
-          <div className="text-brand mb-4">
             <Baby className="w-7 h-7" />
           </div>
-          <h3 className="text-xl font-semibold text-ink mb-3">Pediatria</h3>
+          <h3 className="text-xl font-semibold text-ink mb-3">Consulta clínica para crianças e adolescentes</h3>
           <p className="text-gray-600 text-sm mb-6 leading-relaxed">
-            Atendimento médico de recém-nascidos, lactentes, crianças e adolescentes, com pós-graduação em Pediatria Clínica: puericultura, acompanhamento do crescimento e desenvolvimento, vacinação e avaliação das principais condições da infância.
+            Atendimento médico de recém-nascidos, lactentes, crianças e adolescentes: acompanhamento do crescimento e desenvolvimento, orientação sobre vacinação e alimentação e consultas por queixas comuns da infância.
           </p>
           <a
             href="/medico/tiago-wizenfad"
@@ -134,28 +133,11 @@ const Services: React.FC<ServicesProps> = ({ ultrasoundExams }) => {
 
         <div className="border-t border-gray-300 pt-7 pb-2 flex flex-col items-start text-left group">
           <div className="text-brand mb-4">
-            <Sparkles className="w-7 h-7" />
-          </div>
-          <h3 className="text-xl font-semibold text-ink mb-3">Saúde da Pele, Cabelos e Unhas</h3>
-          <p className="text-gray-600 text-sm mb-6 leading-relaxed">
-            Atendimento individualizado voltado à saúde da pele, cabelos e unhas, com foco em prevenção, diagnóstico e tratamento: acne, melasma, queda de cabelo, doenças das unhas e avaliação de lesões, com plano terapêutico personalizado para cada paciente.
-          </p>
-          <a
-            href="/medico/giovanna-silva"
-            onClick={(e) => goTo('/medico/giovanna-silva', e)}
-            className="flex items-center text-brand-hover border border-gray-300 text-xs font-semibold px-4 py-2 rounded-md hover:bg-brand hover:text-white hover:border-brand transition-colors"
-          >
-            Conhecer a Dra. Giovanna Silva e Silva
-          </a>
-        </div>
-
-        <div className="border-t border-gray-300 pt-7 pb-2 flex flex-col items-start text-left group">
-          <div className="text-brand mb-4">
             <Baby className="w-7 h-7" />
           </div>
           <h3 className="text-xl font-semibold text-ink mb-3">Ecocardiograma Fetal</h3>
           <p className="text-gray-600 text-sm mb-6 leading-relaxed">
-            Exame detalhado do coração do bebê ainda no útero. Fundamental para detectar precocemente cardiopatias congênitas e planejar o melhor acompanhamento. A detecção precoce pode salvar vidas e preparar a equipe médica para o nascimento.
+            Exame de ultrassom detalhado do coração do bebê ainda no útero. Ajuda a identificar cardiopatias congênitas e a planejar o acompanhamento da gestação e o atendimento do bebê ao nascer.
           </p>
           <div className="flex flex-wrap gap-3">
             <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14598.htm" target="_blank" rel="noopener noreferrer" className="flex items-center text-brand-hover text-[10px] font-bold border border-brand-soft px-4 py-2 rounded-lg hover:bg-brand hover:text-white transition-all">
@@ -210,7 +192,7 @@ const Services: React.FC<ServicesProps> = ({ ultrasoundExams }) => {
           </div>
           <h3 className="text-xl font-semibold text-ink mb-3">Holter, MAPA, Espirometria e ECG</h3>
           <p className="text-gray-600 text-sm mb-6 leading-relaxed">
-            Realização de exames cardiorrespiratórios avançados: Holter 24h, MAPA 24h, Espirometria e Eletrocardiograma (ECG). Oferecemos monitoramento completo, equipamentos calibrados e manuais de preparação detalhados para máxima segurança do seu diagnóstico.
+            Realização de exames cardiorrespiratórios: Holter 24h, MAPA 24h, Espirometria e Eletrocardiograma (ECG), com manuais de preparação detalhados para cada exame.
           </p>
           <div className="flex flex-wrap gap-3">
             <a

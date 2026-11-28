@@ -217,6 +217,7 @@ const ExamDetailPage: React.FC<ExamDetailPageProps> = ({ examId, navigateTo }) =
             <div className="relative rounded-lg overflow-hidden max-h-96">
               <img src={exam.imageUrl} alt={`Ilustração do exame ${exam.name} - Clínica Franco, Nova Andradina - MS`} className="w-full h-full object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+              <p className="absolute bottom-2 right-3 text-[11px] text-white/90 font-medium">Imagem ilustrativa.</p>
             </div>
 
             {exam.reviewedOn && (
@@ -486,7 +487,7 @@ const ExamDetailPage: React.FC<ExamDetailPageProps> = ({ examId, navigateTo }) =
           </div>
         </div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-teal-500/10 pt-8 text-center text-[10px] text-teal-50/40">
-          <p>&copy; 2026 Clínica Franco. Todos os direitos reservados. Responsável Técnico: Dr. Rodrigo Duarte Franco.</p>
+          <p>&copy; 2026 Clínica Franco. Todos os direitos reservados. Diretor técnico: Dr. Rodrigo Duarte Franco — CRM-MS 10087 — MÉDICO.</p>
         </div>
       </footer>
     </div>

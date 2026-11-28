@@ -236,7 +236,7 @@ const GuidelineFirstTrimesterPage: React.FC<GuidelineFirstTrimesterPageProps> = 
           </div>
         </div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-teal-500/10 pt-8 text-center text-[10px] text-teal-50/40">
-          <p>&copy; 2026 Clínica Franco. Todos os direitos reservados. Responsável Técnico: Dr. Rodrigo Duarte Franco.</p>
+          <p>&copy; 2026 Clínica Franco. Todos os direitos reservados. Diretor técnico: Dr. Rodrigo Duarte Franco — CRM-MS 10087 — MÉDICO.</p>
         </div>
       </footer>
     </div>

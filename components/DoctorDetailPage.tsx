@@ -1,7 +1,7 @@
 import React from 'react';
 import LogoMark from './LogoMark';
 import * as Icons from 'lucide-react';
-import { doctorsData } from '../doctorsData';
+import { doctorsData, doctorTitle, TECHNICAL_DIRECTOR_LINE } from '../doctorsData';
 import { useSEO } from '../hooks/useSEO';
 import { useJsonLd } from '../hooks/useJsonLd';
 import { truncateAtWord } from '../textUtils';
@@ -236,7 +236,7 @@ const DoctorDetailPage: React.FC<DoctorDetailPageProps> = ({ doctorId, navigateT
                     <IconComponent className="w-6 h-6" />
                   </div>
                   <div>
-                    <h4 className="text-xs tracking-wide text-teal-300 font-bold">Especialidade</h4>
+                    <h4 className="text-xs tracking-wide text-teal-300 font-bold">Atendimento</h4>
                     <p className="font-bold text-sm">{doctor.specialtyLabel}</p>
                   </div>
                 </div>
@@ -246,7 +246,7 @@ const DoctorDetailPage: React.FC<DoctorDetailPageProps> = ({ doctorId, navigateT
                   </div>
                   <div>
                     <h4 className="text-xs tracking-wide text-teal-300 font-bold">Registro</h4>
-                    <p className="font-bold text-sm">{doctor.crm}</p>
+                    <p className="font-bold text-sm">{doctor.crm} · {doctorTitle(doctor)}</p>
                   </div>
                 </div>
                 <a
@@ -333,7 +333,7 @@ const DoctorDetailPage: React.FC<DoctorDetailPageProps> = ({ doctorId, navigateT
           </div>
         </div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-teal-500/10 pt-8 text-center text-[10px] text-teal-50/40">
-          <p>&copy; 2026 Clínica Franco. Todos os direitos reservados. Responsável Técnico: Dr. Rodrigo Duarte Franco.</p>
+          <p>&copy; 2026 Clínica Franco. Todos os direitos reservados. {TECHNICAL_DIRECTOR_LINE}.</p>
         </div>
       </footer>
     </div>

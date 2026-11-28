@@ -1,5 +1,12 @@
 // Dados centralizados dos medicos, espelhando o que ja existe em components/Curriculum.tsx.
 // Usado tanto pelos cards da home quanto pelas paginas individuais /medico/:id.
+//
+// CFM (Res. 2.336/2023) - confirmado pelo Rodrigo em 28/11/2026: NENHUM medico da
+// clinica tem RQE. Por isso, todo texto VISIVEL (specialtyLabel, shortBio, longBio,
+// education, experience, focusAreas, seoTitle, seoDescription) nao usa nome de
+// especialidade como atuacao nem anuncia tratamento de orgao/doenca; pos-graduacao
+// aparece com "NÃO ESPECIALISTA". Os dados so para robos (medicalSpecialty e
+// jsonLdDescription) ficam como estavam, por decisao do Rodrigo.
 
 export interface DoctorEducationItem {
   title: string;
@@ -39,20 +46,22 @@ export interface DoctorData {
   // DoctorDetailPage usa um template generico com nome + CRM + shortBio.
   seoTitle?: string;
   seoDescription?: string;
-  // Area de atuacao para o campo `medicalSpecialty` do JSON-LD (schema.org
-  // Physician) - dado estruturado, nao aparece em nenhum texto visivel da
-  // pagina. Preencher so quando o proprio medico/clinica confirmar a area;
-  // nao usar a palavra "especialista" em nenhum texto visivel sem RQE
-  // registrado (regra de compliance CRM seguida no site inteiro). Aceita
-  // string unica ou array (ex: Rodrigo tem duas areas de atuacao).
+  // Campo `medicalSpecialty` do JSON-LD (schema.org Physician) - dado
+  // estruturado, nao aparece em nenhum texto visivel da pagina. Mantido por
+  // decisao do Rodrigo (28/11/2026). Aceita string unica ou array.
   medicalSpecialty?: string | string[];
-  // Override opcional so do `description` do JSON-LD Physician - por padrao
-  // esse campo usa `specialtyLabel`, mas `specialtyLabel` TAMBEM e renderizado
-  // visivelmente na pagina (badge sob a foto + atributo alt da imagem). Usar
-  // este campo quando se quer uma palavra especifica so no dado estruturado,
-  // sem mexer no texto/alt visivel.
+  // Override do `description` do JSON-LD Physician - por padrao esse campo usa
+  // `specialtyLabel`, que TAMBEM aparece na pagina. Aqui fica o rotulo antigo,
+  // so no dado estruturado, sem aparecer para o publico.
   jsonLdDescription?: string;
 }
+
+// Palavra exigida pelo CFM ao lado do CRM (sem RQE, nenhuma especialidade é citada).
+export const doctorTitle = (doctor: DoctorData): string =>
+  doctor.name.startsWith('Dra.') ? 'MÉDICA' : 'MÉDICO';
+
+// Linha de identificação do diretor técnico, usada no rodapé de todas as páginas.
+export const TECHNICAL_DIRECTOR_LINE = 'Diretor técnico: Dr. Rodrigo Duarte Franco — CRM-MS 10087 — MÉDICO';
 
 export const doctorsData: DoctorData[] = [
   {
@@ -65,18 +74,19 @@ export const doctorsData: DoctorData[] = [
     photoObjectPosition: 'top',
     featuredPhoto: true,
     iconName: 'HeartPulse',
-    specialtyLabel: 'Ultrassonografia Diagnóstica e Perícia Médica',
+    specialtyLabel: 'Exames de ultrassonografia (ultrassom), clínica geral e perícias médicas judiciais',
     medicalSpecialty: ['Ultrassonografia', 'Perícia Médica'],
-    shortBio: 'Atendimento em ultrassonografia diagnóstica, consultas de clínica geral e perícias médicas judiciais, com dedicação a um cuidado humanizado e preciso para toda a família.',
+    jsonLdDescription: 'Ultrassonografia Diagnóstica e Perícia Médica',
+    shortBio: 'Atendimento em ultrassonografia diagnóstica, consultas de clínica geral e perícias médicas judiciais, com dedicação a um cuidado humanizado para toda a família.',
     seoTitle: 'Dr. Rodrigo Franco - Ultrassom e Perícia em Nova Andradina',
     seoDescription: 'Ultrassom em Nova Andradina - MS: morfológico, 3D/4D e Doppler de carótidas, além de perícias médicas judiciais com o Dr. Rodrigo Franco (CRM-MS 10087).',
     longBio: [
-      'Médico com ampla experiência em diagnóstico por imagem, atuando em Nova Andradina - MS e região desde 2018. Realiza exames de ultrassonografia obstétrica, morfológica, vascular e musculoesquelética, além de atuar como perito judicial nomeado pelo fórum de Batayporã. Formado em Medicina pela UNEMAT, com cursos de especialização em ultrassom pela FATESA e outras graduações em Fisioterapia e Educação Física.',
+      'Médico com experiência em exames de ultrassonografia, atuando em Nova Andradina - MS e região desde 2018. Realiza exames de ultrassonografia obstétrica, morfológica, vascular e musculoesquelética, além de atuar como perito judicial nomeado pelo fórum de Batayporã. Formado em Medicina pela UNEMAT, com cursos de ultrassonografia pela FATESA e outras graduações em Fisioterapia e Educação Física.',
       'Entre os exames de ultrassom realizados em Nova Andradina - MS estão o ultrassom morfológico (1º e 2º trimestre), ultrassom obstétrico com Doppler e 3D/4D, Doppler de carótidas e vascular, tireoide, abdome e musculoesquelético, sempre com atenção individualizada a cada paciente.',
     ],
     education: [
       {
-        title: 'Cursos de Ultrassom - FATESA',
+        title: 'Cursos de ultrassonografia - FATESA — NÃO ESPECIALISTA',
         description: 'Ultrassom medicina interna, ultrassom de tireoide, ultrassom de mamas, ultrassom vascular, ultrassom obstétrico, ultrassom endovaginal, ultrassom ecocardiograma fetal, ultrassom musculoesquelético.',
       },
       {
@@ -84,7 +94,7 @@ export const doctorsData: DoctorData[] = [
         year: '2018',
         institution: 'UNEMAT - Universidade Estadual do Mato Grosso - Cáceres - MT',
       },
-      { title: '5 Pós-graduações' },
+      { title: '5 pós-graduações — NÃO ESPECIALISTA' },
       {
         title: 'Outras Graduações',
         description: 'Fisioterapia (UNOESTE - 2004) e Educação Física (FIFASUL - 2002)',
@@ -123,15 +133,15 @@ export const doctorsData: DoctorData[] = [
     photoHeight: 675,
     photoObjectPosition: 'top',
     iconName: 'Stethoscope',
-    specialtyLabel: 'Atendimento Clínico ao Adulto, Saúde do Idoso e Pequenos Procedimentos',
+    specialtyLabel: 'Clínica geral: adultos e idosos, pequenos procedimentos',
     medicalSpecialty: 'Geriatria',
     jsonLdDescription: 'Atendimento Clínico ao Adulto e Geriatria',
-    shortBio: 'Médico formado pela Faculdade de Medicina de Presidente Prudente (FAMEPP) em 2013, com mais de uma década de atuação em Clínica Médica, Urgência e Emergência, UTI e Atenção Primária à Saúde, com atenção especial à saúde do idoso em Nova Andradina - MS.',
-    seoTitle: 'Dr. Lucas Franco - Saúde do Idoso em Nova Andradina - MS',
-    seoDescription: 'Atendimento clínico ao adulto e à pessoa idosa em Nova Andradina - MS: acompanhamento geriátrico, check-up clínico, controle de doenças crônicas e pequenos procedimentos com o Dr. Lucas Duarte Franco.',
+    shortBio: 'Médico formado pela Faculdade de Medicina de Presidente Prudente (FAMEPP) em 2013, com mais de uma década de atuação em atendimento clínico, urgência e emergência, UTI e atenção primária à saúde, atendendo adultos e idosos em Nova Andradina - MS.',
+    seoTitle: 'Dr. Lucas Franco - Clínico geral em Nova Andradina',
+    seoDescription: 'Consulta de clínica geral para adultos e idosos em Nova Andradina - MS: check-up, acompanhamento clínico e pequenos procedimentos com o Dr. Lucas Duarte Franco (CRM-MS 7462).',
     longBio: [
-      'Atuo há mais de uma década na assistência médica, com experiência em Clínica Médica, Medicina de Urgência e Emergência, Unidade de Terapia Intensiva (UTI) e Atenção Primária à Saúde. Desde 2019, exerço minhas atividades na Estratégia Saúde da Família, acompanhando pacientes de forma contínua, com foco na prevenção, diagnóstico e tratamento das principais condições de saúde.',
-      'Em consultório, realizo atendimento clínico de adultos e idosos, oferecendo acompanhamento de doenças agudas e crônicas, check-up clínico, avaliação de fatores de risco cardiovascular, controle da hipertensão arterial, diabetes mellitus, dislipidemias, hipotireoidismo, obesidade e outras condições frequentes da prática clínica.',
+      'Atuo há mais de uma década na assistência médica, com experiência em atendimento clínico, urgência e emergência, Unidade de Terapia Intensiva (UTI) e atenção primária à saúde. Desde 2019, exerço minhas atividades na Estratégia Saúde da Família, acompanhando pacientes de forma contínua, com foco na prevenção, diagnóstico e tratamento das principais condições de saúde.',
+      'Em consultório, realizo atendimento clínico de adultos e idosos, oferecendo acompanhamento clínico de condições agudas e crônicas, check-up clínico e orientação preventiva.',
       'Meu compromisso é oferecer um atendimento ético, humanizado e baseado em evidências científicas, valorizando a escuta, a prevenção, o diagnóstico precoce e o acompanhamento individualizado de cada paciente.',
     ],
     education: [
@@ -145,7 +155,7 @@ export const doctorsData: DoctorData[] = [
       {
         label: 'Experiência Profissional:',
         items: [
-          'Clínica Médica, Medicina de Urgência e Emergência, UTI e Atenção Primária à Saúde (mais de uma década de atuação);',
+          'Atendimento clínico, urgência e emergência, UTI e atenção primária à saúde (mais de uma década de atuação);',
           'Estratégia Saúde da Família (ESF) - Prefeitura Municipal de Nova Andradina - MS (desde 2019).',
         ],
       },
@@ -157,13 +167,11 @@ export const doctorsData: DoctorData[] = [
       'Biópsias de pequenas lesões de pele.',
     ],
     focusAreas: [
-      'Clínica Médica',
-      'Saúde do Adulto',
-      'Saúde do Idoso e Acompanhamento Geriátrico',
-      'Medicina Preventiva',
-      'Check-up Clínico',
-      'Controle de Doenças Crônicas',
-      'Pequenas Cirurgias Ambulatoriais',
+      'Clínica geral',
+      'Atendimento a adultos e idosos',
+      'Check-up clínico',
+      'Acompanhamento de condições crônicas',
+      'Pequenos procedimentos ambulatoriais',
     ],
   },
   {
@@ -174,13 +182,14 @@ export const doctorsData: DoctorData[] = [
     photoWidth: 450,
     photoHeight: 600,
     iconName: 'Brain',
-    specialtyLabel: 'Clínica Médica e Avaliação Neurológica',
-    seoTitle: 'Dr. Guilherme Zandoná - Clínica Médica em Nova Andradina',
+    specialtyLabel: 'Clínica geral e urgência',
+    seoTitle: 'Dr. Guilherme Zandoná - Clínico geral em Nova Andradina',
+    seoDescription: 'Consulta de clínica geral em Nova Andradina - MS com o Dr. Guilherme Henrique Zandoná (CRM-MS 6347), médico com experiência em urgência e emergência.',
     medicalSpecialty: 'Neurologia',
     jsonLdDescription: 'Clínica Médica e Neurologia',
-    shortBio: 'Médico com atuação em clínica geral e avaliação neurológica, experiência consolidada em urgência e emergência em Nova Andradina e região.',
+    shortBio: 'Médico com atuação em clínica geral e experiência em urgência e emergência em Nova Andradina e região.',
     longBio: [
-      'Médico formado pela Universidade do Oeste Paulista (UNOESTE), com pós-graduação em Neurologia. Atuou no Departamento de Clínica Médica do Hospital Regional de Nova Andradina entre 2018 e 2024, e atende atualmente no Pronto Socorro e na Avaliação Neurológica do Hospital Cassems, além da Policlínica Amena.',
+      'Médico formado pela Universidade do Oeste Paulista (UNOESTE). Atuou no Departamento de Clínica Médica do Hospital Regional de Nova Andradina entre 2018 e 2024, e atende atualmente no Pronto Socorro do Hospital Cassems, além da Policlínica Amena.',
     ],
     education: [
       {
@@ -188,8 +197,7 @@ export const doctorsData: DoctorData[] = [
         institution: 'Universidade do Oeste Paulista (UNOESTE) - Presidente Prudente - SP',
       },
       {
-        title: 'Pós-graduação em Neurologia',
-        description: 'Curso de pós-graduação com ênfase em Neurologia',
+        title: 'MÉDICO com pós-graduação em Neurologia — NÃO ESPECIALISTA',
       },
     ],
     experience: [
@@ -198,12 +206,12 @@ export const doctorsData: DoctorData[] = [
         items: [
           'Departamento de Clínica Médica - Hospital Regional de Nova Andradina (2018 - 2024);',
           'Médico de Pronto Socorro (Urgência) - Hospital Cassems de Nova Andradina;',
-          'Médico de Clínica Médica e Avaliação Neurológica - Hospital Cassems de Nova Andradina;',
+          'Atendimento clínico - Hospital Cassems de Nova Andradina;',
           'Policlínica Amena.',
         ],
       },
     ],
-    focusAreas: ['Avaliação Neurológica', 'Clínica Médica', 'Urgência e Emergência'],
+    focusAreas: ['Clínica geral', 'Urgência e emergência'],
   },
   {
     id: 'tiago-wizenfad',
@@ -214,35 +222,34 @@ export const doctorsData: DoctorData[] = [
     photoHeight: 1600,
     photoObjectPosition: 'top',
     iconName: 'Baby',
-    specialtyLabel: 'Pediatria Clínica',
+    specialtyLabel: 'Clínica geral: atendimento a crianças e adolescentes',
     medicalSpecialty: 'Pediatria',
-    shortBio: 'Atendimento médico infantil com cuidado, acompanhamento e atenção em cada fase do desenvolvimento - de recém-nascidos a adolescentes, com pós-graduação em Pediatria Clínica.',
-    seoTitle: 'Dr. Tiago Wizenfad - Pediatria em Nova Andradina - MS',
-    seoDescription: 'Atendimento pediátrico em Nova Andradina - MS: puericultura, acompanhamento do crescimento e desenvolvimento, vacinação e avaliação de crianças e adolescentes com o Dr. Tiago Dantas Wizenfad.',
+    jsonLdDescription: 'Pediatria Clínica',
+    shortBio: 'Atendimento médico a crianças e adolescentes com cuidado, acompanhamento e atenção em cada fase do desenvolvimento - de recém-nascidos a adolescentes.',
+    seoTitle: 'Dr. Tiago Wizenfad - Médico em Nova Andradina - MS',
+    seoDescription: 'Consulta médica para crianças e adolescentes em Nova Andradina - MS: acompanhamento do crescimento e desenvolvimento e orientação sobre vacinação com o Dr. Tiago Dantas Wizenfad (CRM-MS 16149).',
     longBio: [
       'Dr. Tiago Dantas Wizenfad realiza atendimento médico de recém-nascidos, lactentes, crianças e adolescentes, com uma abordagem acolhedora, individualizada e voltada às necessidades específicas de cada etapa da infância.',
-      'Com pós-graduação em Pediatria Clínica, seu trabalho é direcionado à promoção da saúde infantil, prevenção de doenças, acompanhamento do crescimento e desenvolvimento e avaliação das principais condições clínicas que acometem crianças e adolescentes.',
+      'Seu trabalho é direcionado à promoção da saúde infantil, à prevenção, ao acompanhamento do crescimento e desenvolvimento e à avaliação clínica de crianças e adolescentes.',
       'Na Clínica Franco, o acompanhamento valoriza não apenas a avaliação clínica da criança, mas também a orientação clara e próxima aos pais e responsáveis, contribuindo para decisões seguras e para a continuidade do cuidado.',
-      'Entre os principais atendimentos estão a puericultura, o acompanhamento do crescimento e desenvolvimento, a avaliação de recém-nascidos, lactentes, crianças e adolescentes, orientações sobre alimentação e introdução alimentar, acompanhamento vacinal, avaliação de febre e infecções comuns da infância, queixas respiratórias (tosse, resfriados, rinite, sinusite), otalgia e otites, queixas gastrointestinais, alergias e alterações dermatológicas frequentes na infância, além da solicitação, interpretação e acompanhamento de exames quando clinicamente indicados.',
+      'Entre os principais atendimentos estão o acompanhamento do crescimento e desenvolvimento, a avaliação de recém-nascidos, lactentes, crianças e adolescentes, orientações sobre alimentação e introdução alimentar, acompanhamento vacinal e consultas por queixas comuns da infância, além da solicitação e interpretação de exames quando clinicamente indicados.',
     ],
     education: [
-      { title: 'Pós-graduação em Pediatria Clínica' },
+      { title: 'MÉDICO com pós-graduação em Pediatria Clínica — NÃO ESPECIALISTA' },
     ],
     experience: [
       {
         label: 'Atuação Atual:',
         items: [
-          'Atendimento pediátrico na Clínica Franco - Nova Andradina - MS.',
+          'Atendimento a crianças e adolescentes na Clínica Franco - Nova Andradina - MS.',
         ],
       },
     ],
     focusAreas: [
-      'Puericultura e Acompanhamento do Desenvolvimento',
-      'Avaliação de Recém-Nascidos, Lactentes, Crianças e Adolescentes',
-      'Orientação e Acompanhamento da Vacinação',
-      'Doenças Respiratórias e Infecções Comuns da Infância',
-      'Alergias e Dermatologia Infantil',
-      'Orientação aos Pais e Responsáveis',
+      'Consultas de crianças e adolescentes',
+      'Acompanhamento do crescimento e desenvolvimento',
+      'Orientação sobre vacinação',
+      'Orientação aos pais e responsáveis',
     ],
   },
   {
@@ -254,19 +261,13 @@ export const doctorsData: DoctorData[] = [
     photoHeight: 1115,
     photoObjectPosition: 'top',
     iconName: 'Sparkles',
-    // RQE de especialidade não confirmado (pós-graduação lato sensu em Dermatologia
-    // Clínica pelo IPEMED-AFYA, mas sem confirmação de Registro de Qualificação de
-    // Especialista no CFM até 2026-09-28) - por isso specialtyLabel/focusAreas/
-    // seoTitle/longBio usam linguagem descritiva de atendimento ("saúde da pele,
-    // cabelos e unhas"), nunca "Dermatologista"/"Dermatologia" como especialidade
-    // declarada. NÃO preencher medicalSpecialty/jsonLdDescription para esta médica
-    // sem confirmação explícita do Rodrigo sobre o RQE - ver checklist em HANDOFF.md.
-    specialtyLabel: 'Atendimento Clínico à Saúde da Pele, Cabelos e Unhas',
-    shortBio: 'Atendimento individualizado voltado à saúde da pele, cabelos e unhas, com foco em prevenção, diagnóstico e tratamento, unindo avaliação clínica cuidadosa a um plano terapêutico personalizado para cada paciente.',
-    seoTitle: 'Dra. Giovanna Silva - Saúde da Pele em Nova Andradina',
-    seoDescription: 'Atendimento à saúde da pele, cabelos e unhas em Nova Andradina - MS: acne, melasma e queda de cabelo, com a Dra. Giovanna Silva e Silva (CRM-MS 14686).',
+    specialtyLabel: 'Clínica geral e pequenos procedimentos',
+    jsonLdDescription: 'Atendimento Clínico à Saúde da Pele, Cabelos e Unhas',
+    shortBio: 'Atendimento clínico individualizado, com foco em prevenção, diagnóstico e acompanhamento, e realização de pequenos procedimentos ambulatoriais.',
+    seoTitle: 'Dra. Giovanna Silva - Médica em Nova Andradina - MS',
+    seoDescription: 'Consulta de clínica geral e pequenos procedimentos ambulatoriais em Nova Andradina - MS com a Dra. Giovanna Silva e Silva (CRM-MS 14686).',
     longBio: [
-      'Atendimento individualizado voltado à saúde da pele, cabelos e unhas, com foco na prevenção, no diagnóstico e no tratamento das principais queixas relacionadas à pele. A abordagem é cuidadosa e personalizada, buscando compreender as necessidades de cada paciente e estabelecer uma estratégia de tratamento adequada para cada caso.',
+      'Atendimento clínico individualizado, com foco na prevenção, no diagnóstico e no acompanhamento. A abordagem é cuidadosa e personalizada, buscando compreender as necessidades de cada paciente.',
       'Atuação com experiência no atendimento clínico e cirúrgico, sempre com acompanhamento individualizado dos pacientes. Também possui atuação na Estratégia Saúde da Família, experiência que contribui para uma visão integral do paciente e para uma abordagem médica baseada em prevenção, diagnóstico e acompanhamento.',
       'O atendimento é realizado de forma individualizada, com avaliação clínica detalhada, definição diagnóstica e planejamento terapêutico personalizado, incluindo consultas particulares e por convênios em Nova Andradina - MS.',
     ],
@@ -277,7 +278,7 @@ export const doctorsData: DoctorData[] = [
         institution: 'Universidade Brasil',
       },
       {
-        title: 'Pós-graduação em Dermatologia Clínica',
+        title: 'MÉDICA com pós-graduação em Dermatologia Clínica — NÃO ESPECIALISTA',
         institution: 'IPEMED - AFYA',
       },
     ],
@@ -285,7 +286,7 @@ export const doctorsData: DoctorData[] = [
       {
         label: 'Experiência Profissional:',
         items: [
-          'Atendimento clínico e cirúrgico voltado à saúde da pele, com acompanhamento individualizado de pacientes;',
+          'Atendimento clínico e pequenos procedimentos ambulatoriais, com acompanhamento individualizado de pacientes;',
           'Estratégia Saúde da Família (ESF), com atuação voltada à prevenção, diagnóstico e acompanhamento clínico.',
         ],
       },
@@ -295,13 +296,8 @@ export const doctorsData: DoctorData[] = [
       'Exérese de verrugas.',
     ],
     focusAreas: [
-      'Acne e Cicatrizes de Acne',
-      'Melasma e Alterações de Pigmentação',
-      'Queda de Cabelo e Doenças do Couro Cabeludo',
-      'Doenças das Unhas',
-      'Dermatites e Alergias Cutâneas',
-      'Avaliação de Lesões e Sinais da Pele',
-      'Envelhecimento Cutâneo e Cuidados Preventivos',
+      'Clínica geral',
+      'Pequenos procedimentos ambulatoriais',
     ],
   },
 ];

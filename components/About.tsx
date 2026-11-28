@@ -32,7 +32,7 @@ const About: React.FC = () => {
           <h3 className="text-3xl md:text-4xl font-serif font-semibold text-ink leading-tight">Sobre a Clínica Franco</h3>
           </div>
           <p className="lg:col-span-8 text-gray-600 leading-relaxed">
-            A Clínica Franco é o centro de diagnóstico por imagem de referência em Nova Andradina - MS, equipado com ultrassom de última geração e uma equipe dedicada a um atendimento humanizado. Além da ampla variedade de exames de ultrassonografia — com destaque para os morfológicos e os exames com Doppler — também oferecemos consultas de clínica geral, com atenção especial à saúde do idoso e à saúde neurológica, além do serviço de laudos periciais médicos.
+            A Clínica Franco é uma clínica de ultrassonografia e consultas médicas em Nova Andradina - MS, com equipe dedicada a um atendimento humanizado. Além da ampla variedade de exames de ultrassonografia — com destaque para os morfológicos e os exames com Doppler — também oferecemos consultas de clínica geral para adultos, idosos, crianças e adolescentes, além do serviço de laudos periciais médicos.
           </p>
         </div>
 

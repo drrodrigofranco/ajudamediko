@@ -23,15 +23,15 @@ const Footer: React.FC = () => {
                         <span className="text-xl font-serif font-semibold text-white">Clínica Franco</span>
                     </div>
                     <div className="flex flex-col text-xs text-teal-400 font-medium mt-1 ml-[3.8rem]">
-                        <span>Dr. Rodrigo Franco - CRM-MS 10087</span>
-                        <span>Dr. Lucas Duarte Franco - CRM-MS 7462</span>
-                        <span>Dr. Guilherme Zandoná - CRM-MS 6347</span>
-                        <span>Dr. Tiago Dantas Wizenfad - CRM-MS 16149</span>
-                        <span>Dra. Giovanna Cristina Silva e Silva - CRM-MS 14686</span>
+                        <span>Dr. Rodrigo Franco - CRM-MS 10087 - MÉDICO</span>
+                        <span>Dr. Lucas Duarte Franco - CRM-MS 7462 - MÉDICO</span>
+                        <span>Dr. Guilherme Zandoná - CRM-MS 6347 - MÉDICO</span>
+                        <span>Dr. Tiago Dantas Wizenfad - CRM-MS 16149 - MÉDICO</span>
+                        <span>Dra. Giovanna Cristina Silva e Silva - CRM-MS 14686 - MÉDICA</span>
                     </div>
                 </div>
                  <p className="text-sm leading-relaxed mb-6">
-                    Dedicados ao Ultrassom Morfológico, Doppler e 3D, Saúde do Idoso, Saúde Mental e Saúde Neurológica. Atendimento humanizado e diagnósticos precisos em Nova Andradina, atendendo também pacientes de Batayporã, Ivinhema, Anaurilândia, Angélica, Deodápolis e Rosana (SP).
+                    Exames de ultrassom (morfológico, Doppler e 3D) e consultas médicas em Nova Andradina, atendendo também pacientes de Batayporã, Ivinhema, Anaurilândia, Angélica, Deodápolis e Rosana (SP).
                 </p>
                 <div className="flex gap-4">
                     <a href="https://www.instagram.com/clinicafrancoo/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Clínica Franco" className="bg-gray-800 p-3 rounded-full hover:bg-teal-600 hover:text-white transition-all">
@@ -162,6 +162,7 @@ const Footer: React.FC = () => {
                 dúvidas sobre sua condição.
             </p>
             <p>&copy; {new Date().getFullYear()} Clínica Franco. Todos os direitos reservados.</p>
+            <p className="mt-2 text-gray-300">Diretor técnico: Dr. Rodrigo Duarte Franco — CRM-MS 10087 — MÉDICO</p>
             <p className="mt-2 text-gray-300">Nova Andradina - MS</p>
         </div>
       </div>

@@ -87,7 +87,7 @@ const Navbar: React.FC<NavbarProps> = ({
               Dr. Rodrigo (CRM 10087) | Dr. Lucas (CRM 7462) | Dr. Guilherme (CRM 6347) | Dr. Tiago (CRM 16149) | Dra. Giovanna (CRM 14686)
             </span>
             <span className="text-[10px] md:text-[11px] text-gray-600 font-medium tracking-wide leading-snug">
-              ULTRASSOM MORFOLÓGICO, DOPPLER E 3D, SAÚDE DO IDOSO, SAÚDE MENTAL, SAÚDE NEUROLÓGICA
+              ULTRASSOM MORFOLÓGICO, DOPPLER E 3D, EXAMES CARDIORRESPIRATÓRIOS E CONSULTAS MÉDICAS
             </span>
           </div>
           <button

@@ -346,6 +346,28 @@ pode ser descartada, já que o conteúdo dela foi superado pela publicação rea
 - No `sitemap.xml` entra **só** `/mulher-mae` (a página do app); política/termos/exclusão ficam fora de propósito.
 
 ## ⚠️ Armadilhas conhecidas (NÃO repetir erros)
+- **🚨 ATUALIZAÇÃO 28/11/2026 — NENHUM médico da clínica tem RQE (confirmado pelo Rodrigo).** Checagem CFM
+  (Res. 2.336/2023) do site inteiro aplicada. Ela vale acima das notas antigas abaixo que falam em "RQE dos 4
+  médicos". Regras para **qualquer texto visível novo** (página, card, título/description de busca, `alt`, app):
+  - nada de nome de especialidade como atuação ("Pediatria", "Neurologia", "Dermatologia", "Geriatria",
+    "Clínica Médica"), nem a palavra "Especialidade"/"especialista". Usar "clínica geral", "consulta clínica
+    para crianças e adolescentes" e similares;
+  - não anunciar tratamento de órgão/sistema/doença (pele, sistema neurológico, "saúde mental", acne...);
+  - pós-graduação sempre como "MÉDICO(A) com pós-graduação em X — NÃO ESPECIALISTA" (só em Formação);
+  - CRM sempre com "MÉDICO"/"MÉDICA" (`doctorTitle()` em `doctorsData.ts`);
+  - rodapé: "Diretor técnico: Dr. Rodrigo Duarte Franco — CRM-MS 10087 — MÉDICO". **Falta** o número de
+    inscrição da clínica no CRM-MS (o Rodrigo vai enviar) — entra ao lado dessa linha em todos os rodapés;
+  - nada de autopromoção ou promessa: "referência", "última geração", "tecnologia de ponta", "precisão",
+    "salvar vidas", "garantir", "o mais completo", "tem cura? Sim";
+  - imagens de exame (ilustrações) com a legenda visível "Imagem ilustrativa.";
+  - **ultrassom é o foco de busca**: anunciar o serviço ("exames de ultrassom/ultrassonografia") é permitido e
+    deve continuar em todo lugar; o proibido é "especialista em ultrassom"/"ultrassonografista".
+  - **Dados só para robôs ficam como estão (decisão do Rodrigo, 28/11):** `medicalSpecialty` e
+    `jsonLdDescription` dos médicos (o `jsonLdDescription` guarda o rótulo antigo de cada um), `medicalSpecialty`/
+    `knowsAbout`/nomes de `Service` em `index.html` e o `public/llms.txt`. Risco avisado a ele: o Bing pede que o
+    dado estruturado bata com a página, e o Google pode exibir `medicalSpecialty`.
+  - Pendências dele: número do CRM-MS da clínica; bloquear categorias sensíveis no AdMob do app; revisar a lista
+    de médicos dentro do app Mulher em Ciclos (mostra "especialidade").
 - **🚨 REGRA DO PROJETO — publicidade médica, nunca declarar especialidade sem RQE (texto visível):** o CFM
   proíbe um médico anunciar/se apresentar como especialista numa área sem ter o **RQE (Registro de Qualificação
   de Especialista)** registrado. Isso vale de forma absoluta pra qualquer **texto visível** do site: badge da
