@@ -81,20 +81,17 @@ export const doctorsData: DoctorData[] = [
     seoTitle: 'Dr. Rodrigo Franco - Ultrassom e Perícia em Nova Andradina',
     seoDescription: 'Ultrassom em Nova Andradina - MS: morfológico, 3D/4D e Doppler de carótidas, além de perícias médicas judiciais com o Dr. Rodrigo Franco (CRM-MS 10087).',
     longBio: [
-      'Médico com experiência em exames de ultrassonografia, atuando em Nova Andradina - MS e região desde 2018. Realiza exames de ultrassonografia obstétrica, morfológica, vascular e musculoesquelética, além de atuar como perito judicial nomeado pelo fórum de Batayporã. Formado em Medicina pela UNEMAT, com cursos de ultrassonografia pela FATESA e outras graduações em Fisioterapia e Educação Física.',
+      'Médico com experiência em exames de ultrassonografia, atuando em Nova Andradina - MS e região desde 2018. Realiza exames de ultrassonografia obstétrica, morfológica, vascular e musculoesquelética, além de atuar como perito judicial nomeado pelo fórum de Batayporã. Formado em Medicina pela UNEMAT, com outras graduações em Fisioterapia e Educação Física.',
       'Entre os exames de ultrassom realizados em Nova Andradina - MS estão o ultrassom morfológico (1º e 2º trimestre), ultrassom obstétrico com Doppler e 3D/4D, Doppler de carótidas e vascular, tireoide, abdome e musculoesquelético, sempre com atenção individualizada a cada paciente.',
     ],
     education: [
-      {
-        title: 'Cursos de ultrassonografia - FATESA',
-        description: 'Ultrassom medicina interna, ultrassom de tireoide, ultrassom de mamas, ultrassom vascular, ultrassom obstétrico, ultrassom endovaginal, ultrassom ecocardiograma fetal, ultrassom musculoesquelético.',
-      },
+      // Rodrigo pediu (28/11/2026) para não citar os cursos da FATESA.
       {
         title: 'Graduação em Medicina',
         year: '2018',
         institution: 'UNEMAT - Universidade Estadual do Mato Grosso - Cáceres - MT',
       },
-      // Rodrigo pediu (28/11/2026) para tirar o "NÃO ESPECIALISTA" das duas linhas dele.
+      // Rodrigo pediu (28/11/2026) para tirar o "NÃO ESPECIALISTA" desta linha.
       { title: '5 pós-graduações' },
       {
         title: 'Outras Graduações',
