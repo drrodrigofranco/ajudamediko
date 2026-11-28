@@ -91,12 +91,19 @@ export const doctorsData: DoctorData[] = [
         year: '2018',
         institution: 'UNEMAT - Universidade Estadual do Mato Grosso - Cáceres - MT',
       },
+      // Rodrigo pediu (28/11/2026): cada graduação separada, no mesmo formato da Medicina.
+      {
+        title: 'Graduação em Fisioterapia',
+        year: '2004',
+        institution: 'UNOESTE - Universidade do Oeste Paulista',
+      },
+      {
+        title: 'Graduação em Educação Física',
+        year: '2002',
+        institution: 'FIFASUL',
+      },
       // Rodrigo pediu (28/11/2026) para tirar o "NÃO ESPECIALISTA" desta linha.
       { title: '5 pós-graduações' },
-      {
-        title: 'Outras Graduações',
-        description: 'Fisioterapia (UNOESTE - 2004) e Educação Física (FIFASUL - 2002)',
-      },
     ],
     experience: [
       {
