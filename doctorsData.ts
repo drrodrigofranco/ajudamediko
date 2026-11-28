@@ -95,12 +95,12 @@ export const doctorsData: DoctorData[] = [
       {
         title: 'Graduação em Fisioterapia',
         year: '2004',
-        institution: 'UNOESTE - Universidade do Oeste Paulista',
+        institution: 'UNOESTE - Universidade do Oeste Paulista - Presidente Prudente - SP',
       },
       {
         title: 'Graduação em Educação Física',
         year: '2002',
-        institution: 'FIFASUL',
+        institution: 'FIFASUL - Faculdades Integradas de Fátima do Sul - Fátima do Sul - MS',
       },
       // Rodrigo pediu (28/11/2026) para tirar o "NÃO ESPECIALISTA" desta linha.
       { title: '5 pós-graduações' },
