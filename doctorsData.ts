@@ -86,7 +86,7 @@ export const doctorsData: DoctorData[] = [
     ],
     education: [
       {
-        title: 'Cursos de ultrassonografia - FATESA — NÃO ESPECIALISTA',
+        title: 'Cursos de ultrassonografia - FATESA',
         description: 'Ultrassom medicina interna, ultrassom de tireoide, ultrassom de mamas, ultrassom vascular, ultrassom obstétrico, ultrassom endovaginal, ultrassom ecocardiograma fetal, ultrassom musculoesquelético.',
       },
       {
@@ -94,7 +94,8 @@ export const doctorsData: DoctorData[] = [
         year: '2018',
         institution: 'UNEMAT - Universidade Estadual do Mato Grosso - Cáceres - MT',
       },
-      { title: '5 pós-graduações — NÃO ESPECIALISTA' },
+      // Rodrigo pediu (28/11/2026) para tirar o "NÃO ESPECIALISTA" das duas linhas dele.
+      { title: '5 pós-graduações' },
       {
         title: 'Outras Graduações',
         description: 'Fisioterapia (UNOESTE - 2004) e Educação Física (FIFASUL - 2002)',
