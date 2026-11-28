@@ -20,8 +20,9 @@
 
 ## 📅 Última atualização
 - **2026-11-28 — Arrumação do repositório:** fechados sem merge os PRs de curadoria de agosto (#19, #21, #27, #30,
-  #31 — nunca publicados, 140–160 commits atrás da `main`). Branches remotas apagadas (SHA para recuperar com
-  `git push origin <sha>:refs/heads/<nome>` se algum dia precisar):
+  #31 — nunca publicados, 140–160 commits atrás da `main`). Branches remotas **a apagar pelo Rodrigo no GitHub** (a sessão do Claude só pode
+  enviar para a própria branch; a exclusão deu HTTP 403). SHA de cada uma, para recuperar com
+  `git push origin <sha>:refs/heads/<nome>` se algum dia precisar:
   - `blog-update-2026-08-04` → `7a8cf6c6d8fa`
   - `blog-update-2026-08-07` → `6a7fd0a5ebf7`
   - `blog-update-2026-08-10` → `2c7dc75d9c81`
