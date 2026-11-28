@@ -19,6 +19,21 @@
 ---
 
 ## 📅 Última atualização
+- **2026-11-28 — Arrumação do repositório:** fechados sem merge os PRs de curadoria de agosto (#19, #21, #27, #30,
+  #31 — nunca publicados, 140–160 commits atrás da `main`). Branches remotas **a apagar pelo Rodrigo no GitHub** (a sessão do Claude só pode
+  enviar para a própria branch; a exclusão deu HTTP 403). SHA de cada uma, para recuperar com
+  `git push origin <sha>:refs/heads/<nome>` se algum dia precisar:
+  - `blog-update-2026-08-04` → `7a8cf6c6d8fa`
+  - `blog-update-2026-08-07` → `6a7fd0a5ebf7`
+  - `blog-update-2026-08-10` → `2c7dc75d9c81`
+  - `blog-update-2026-08-16` → `a3e82c900658`
+  - `blog-update-2026-08-19` → `02959969bf3b`
+  - `blog-update-2026-08-25` → `01a783deb9a9`
+  - `seo-v3` → `f7c597a0bec3`
+  - `seo-v3-fix-exam-titles` → `fce86e34f8ba`
+  - `claude/site-access-up3heu` → `51aeab7f7d03`
+  `/mulher-mae` incluída no `sitemap.xml` (só a página principal do app). Documentado o app Mulher em Ciclos em
+  "Caminhos e arquivos críticos" (abaixo, seção própria).
 - **2026-11-21 — SEO v3 (branch `seo-v3`):** auditoria externa (skill seo-local-optimizer) achou 25 `<title>` acima de 60 caracteres.
   Corrigido: limite do título de exame (`examTitle` em `ExamDetailPage.tsx`) de 65 → 60; novos `seoTitle` nos 5 artigos
   assinados (`articlesData.ts`) e nas 5 matérias curadas (`curatedNewsData.ts` ganhou o campo `seoTitle`, lido em
@@ -313,6 +328,22 @@ atualizações de documentação, anterior à publicação real) ficou no GitHub
 pode ser descartada, já que o conteúdo dela foi superado pela publicação real em `main` (commit `4080c41`).
 
 ---
+
+## 📱 App "Mulher em Ciclos" (antes "Mulher Mãe") — páginas no mesmo domínio
+- **O que é:** páginas públicas do app de celular da clínica (ciclo menstrual, gravidez, consultas e exames),
+  publicadas a partir de 11/11/2026 (PR #65 e commits diretos na `main` até 27/11).
+- **Onde estão:** `public/mulher-mae/` — `index.html` (página do app, canonical `https://ajudamediko.com.br/mulher-mae`),
+  `politica-de-privacidade.html`, `termos-de-uso.html`, `excluir-conta.html`, `logo-ciclos.png`,
+  `logo-clinica-franco.jpg` e as capturas em `telas/*.webp`. São **HTML estático isolado**, fora do React, do
+  `App.tsx` e do `prerender.mjs` (mesmo esquema das páginas legais da clínica): editar os arquivos diretamente.
+- **Não mudar os endereços** de `politica-de-privacidade.html`, `termos-de-uso.html` e `excluir-conta.html`: são os
+  links que a loja (Google Play) pede para privacidade e exclusão de conta — confirmar com o Rodrigo quais estão
+  cadastrados antes de mexer; mudar/apagar pode quebrar a ficha do app.
+- **`public/app-ads.txt`** (AdMob) precisa ficar na **raiz** do domínio (`/app-ads.txt`); não confundir com
+  `public/ads.txt` (AdSense do site).
+- `/mulher-mae/` (com barra) redireciona 308 para `/mulher-mae` por causa do `"trailingSlash": false` em
+  `vercel.json`; a Vercel serve `index.html` da pasta normalmente.
+- No `sitemap.xml` entra **só** `/mulher-mae` (a página do app); política/termos/exclusão ficam fora de propósito.
 
 ## ⚠️ Armadilhas conhecidas (NÃO repetir erros)
 - **🚨 REGRA DO PROJETO — publicidade médica, nunca declarar especialidade sem RQE (texto visível):** o CFM
