@@ -5,6 +5,7 @@ import { useSEO } from '../hooks/useSEO';
 import { useJsonLd } from '../hooks/useJsonLd';
 import { curatedNews } from '../curatedNewsData';
 import { articlesData } from '../articlesData';
+import MorfologicoGuide from './MorfologicoGuide';
 
 interface BlogPageProps {
   navigateTo: (path: string, e: React.MouseEvent) => void;
@@ -99,6 +100,11 @@ const BlogPage: React.FC<BlogPageProps> = ({ navigateTo }) => {
             Curadoria de Saúde
           </div>
         </div>
+      </section>
+
+      {/* Destaque: os 3 morfologicos (pedido do Rodrigo, 03/12/2026) */}
+      <section className="pt-16 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+        <MorfologicoGuide navigateTo={navigateTo} />
       </section>
 
       {/* Feed unico: artigos originais + curadoria de noticias, do mais recente pro mais antigo */}

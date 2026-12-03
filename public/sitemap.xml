@@ -94,6 +94,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ajudamediko.com.br/blog/morfologico-1-trimestre-quando-agendar-nova-andradina</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ajudamediko.com.br/blog/morfologico-3-trimestre-quando-agendar-nova-andradina</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ajudamediko.com.br/blog/morfologico-2-trimestre-quando-agendar-nova-andradina</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>yearly</changefreq>
@@ -203,6 +215,15 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://ajudamediko.com.br/images/exams/morfologico2.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ajudamediko.com.br/exame/morfologico3</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://ajudamediko.com.br/images/exams/obstetrico_doppler.jpg</image:loc>
     </image:image>
   </url>
   <url>

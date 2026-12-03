@@ -31,6 +31,68 @@ export const articlesData: OriginalArticle[] = [
   {
     // Criado em 03/12/2026. Pedido medico (nao precisa) e laudo (sai na hora)
     // confirmados pelo Rodrigo em 03/12/2026. publishedOn = data da aprovacao.
+    id: 'morfologico-1-trimestre-quando-agendar-nova-andradina',
+    title: 'Morfológico do 1º trimestre: quando agendar em Nova Andradina',
+    authorName: 'Dr. Rodrigo Franco',
+    authorCrm: 'CRM-MS 10087',
+    publishedOn: '2026-12-03',
+    relatedExamId: 'morfologico1',
+    seoTitle: 'Morfológico do 1º trimestre: quando agendar',
+    seoDescription: 'Quando marcar o ultrassom morfológico do 1º trimestre, o que ele avalia e como se preparar. Exame em Nova Andradina - MS, sem pedido médico.',
+    body: [
+      'A resposta curta: o morfológico do 1º trimestre deve ser feito entre 11 semanas e 13 semanas e 6 dias de gestação. É uma janela de menos de três semanas. Por isso, o melhor é agendar assim que você estiver chegando na 11ª semana, para ter folga caso a agenda tenha alguns dias de espera.',
+      'Para saber em que semana você está, use a data do primeiro ultrassom da gestação, que costuma ser mais confiável do que a data da última menstruação. Se o primeiro ultrassom foi feito com 7 semanas, por exemplo, a 11ª semana começa quatro semanas depois daquele exame.',
+      'Nesse período a medida da translucência nucal — um pequeno espaço com líquido na nuca do bebê — tem valor para o rastreamento. Fora da janela, essa medida perde parte do seu valor. Se você já passou de 13 semanas e 6 dias, converse com o médico do seu pré-natal sobre o melhor exame para o momento.',
+      'Além da translucência nucal, o médico avalia o osso nasal, o fluxo de sangue no ducto venoso e procura malformações físicas que já podem ser vistas nessa fase. Com essas informações é feita uma triagem estatística dos riscos de alterações cromossômicas, como a síndrome de Down. É um exame de rastreamento: ele aponta quem precisa de mais investigação, e não substitui o morfológico do 2º trimestre, que avalia os órgãos do bebê em detalhe mais adiante.',
+      'O exame não exige jejum. Beber de 2 a 3 copos de água cerca de 30 minutos antes ajuda, porque a bexiga cheia facilita a visualização pelo abdome. Em alguns casos o exame é complementado pela via transvaginal para ver detalhes com mais nitidez. Traga os exames anteriores da gestação.',
+      'Na Clínica Franco, em Nova Andradina, não é preciso pedido médico para fazer o morfológico: você agenda direto pelo WhatsApp (67) 99844-6674. O exame dura em média 45 minutos, o laudo é entregue ao final, e as imagens são explicadas na própria sala. Veja os detalhes na página do [Ultrassom Morfológico do 1º Trimestre](/exame/morfologico1).',
+      'Recebemos gestantes de Nova Andradina e da região — Batayporã, Ivinhema, Anaurilândia, Deodápolis, Angélica e Rosana (SP). Atendemos de segunda a sábado, das 06h às 22h, na Rua Melvin Jones, 1243 - Centro.',
+    ],
+    sectionHeadings: [
+      'Quando agendar',
+      'Como contar as semanas',
+      'Por que a janela é tão curta',
+      'O que o exame olha',
+      'Como se preparar',
+      'O morfológico na Clínica Franco',
+      null,
+    ],
+    disclaimer: 'Este conteúdo é informativo e não substitui uma consulta médica. O momento dos exames de cada gestante deve ser definido com o profissional que acompanha o pré-natal.',
+  },
+  {
+    // Criado em 03/12/2026. Janela, Doppler, duracao, preparo, pedido e laudo
+    // confirmados pelo Rodrigo em 03/12/2026. publishedOn = data da aprovacao.
+    id: 'morfologico-3-trimestre-quando-agendar-nova-andradina',
+    title: 'Morfológico do 3º trimestre: quando agendar em Nova Andradina',
+    authorName: 'Dr. Rodrigo Franco',
+    authorCrm: 'CRM-MS 10087',
+    publishedOn: '2026-12-03',
+    relatedExamId: 'morfologico3',
+    seoTitle: 'Morfológico do 3º trimestre: quando agendar',
+    seoDescription: 'Quando marcar o ultrassom morfológico do 3º trimestre, com Doppler, o que ele avalia e o que levar. Exame em Nova Andradina - MS, sem pedido médico.',
+    body: [
+      'A resposta curta: o morfológico do 3º trimestre é feito entre a 28ª e a 36ª semana de gestação. É uma janela mais larga que a dos outros morfológicos, e o momento exato dentro dela pode ser combinado com o médico que acompanha o seu pré-natal.',
+      'Na reta final da gestação, as perguntas mudam. A formação dos órgãos já foi avaliada nos morfológicos anteriores; agora interessa também saber se o bebê está crescendo bem, se a quantidade de líquido amniótico está adequada e se o sangue está circulando bem entre a mãe e o bebê.',
+      'Durante cerca de uma hora, o médico revê a anatomia do bebê, faz as medidas para calcular o peso estimado, avalia o líquido amniótico e a placenta. Com o Doppler, estuda o fluxo de sangue no cordão umbilical, nas artérias uterinas da mãe e na artéria cerebral média do bebê.',
+      'Os dois exames usam o Doppler para avaliar o crescimento e a circulação. A diferença é que, no morfológico, a anatomia do bebê também é revista em detalhe. Ele complementa — e não substitui — o morfológico do 1º trimestre (11 semanas a 13 semanas e 6 dias) e o do 2º trimestre (20ª a 24ª semana).',
+      'O exame não exige jejum. Comer algo doce cerca de 20 minutos antes costuma deixar o bebê mais ativo, o que ajuda a ver diferentes ângulos. Traga todos os ultrassons anteriores, principalmente os morfológicos de 1º e 2º trimestre, e a carteira de pré-natal.',
+      'Na Clínica Franco, em Nova Andradina, não é preciso pedido médico: você agenda direto pelo WhatsApp (67) 99844-6674. O exame dura em média 60 minutos, o laudo é entregue ao final, e as imagens são explicadas na própria sala. Acompanhantes são bem-vindos. Veja os detalhes na página do [Ultrassom Morfológico do 3º Trimestre](/exame/morfologico3).',
+      'Recebemos gestantes de Nova Andradina e da região — Batayporã, Ivinhema, Anaurilândia, Deodápolis, Angélica e Rosana (SP). Atendemos de segunda a sábado, das 06h às 22h, na Rua Melvin Jones, 1243 - Centro.',
+    ],
+    sectionHeadings: [
+      'Quando agendar',
+      'O que muda no fim da gestação',
+      'O que o exame olha',
+      'Diferença para o obstétrico com Doppler',
+      'O que levar no dia',
+      'O morfológico na Clínica Franco',
+      null,
+    ],
+    disclaimer: 'Este conteúdo é informativo e não substitui uma consulta médica. O momento dos exames de cada gestante deve ser definido com o profissional que acompanha o pré-natal.',
+  },
+  {
+    // Criado em 03/12/2026. Pedido medico (nao precisa) e laudo (sai na hora)
+    // confirmados pelo Rodrigo em 03/12/2026. publishedOn = data da aprovacao.
     id: 'morfologico-2-trimestre-quando-agendar-nova-andradina',
     title: 'Morfológico do 2º trimestre: quando agendar em Nova Andradina',
     authorName: 'Dr. Rodrigo Franco',

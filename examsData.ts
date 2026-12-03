@@ -1,4 +1,4 @@
-// Centralized data file for all 22 exams
+// Centralized data file for all 23 exams
 
 export interface FAQItem {
   question: string;
@@ -167,7 +167,50 @@ export const examsData: ExamData[] = [
       {
         question: 'O exame de sangue NIPT substitui este ultrassom?',
         answer: 'Não. O NIPT avalia o DNA fetal no sangue materno para risco genético, mas o morfológico avalia malformações físicas precoces e fluxo sanguíneo uterino (risco de pré-eclâmpsia) que o exame de sangue não detecta.'
+      },
+      // 4 FAQs abaixo: pedido medico e laudo confirmados pelo Rodrigo em 03/12/2026.
+      {
+        question: 'Quando fazer o morfológico do 1º trimestre?',
+        answer: 'Entre 11 semanas e 13 semanas e 6 dias de gestação. Como a janela é curta, vale agendar assim que você chegar perto da 11ª semana.'
+      },
+      {
+        question: 'Qual a diferença entre o morfológico do 1º e do 2º trimestre?',
+        answer: 'O do 1º trimestre é feito entre 11 semanas e 13 semanas e 6 dias e mede a translucência nucal, avalia o osso nasal e o ducto venoso. O do 2º trimestre, entre a 20ª e a 24ª semana, avalia em detalhe os órgãos do bebê, o cordão umbilical, a placenta e o colo do útero. Um não substitui o outro.'
+      },
+      {
+        question: 'Precisa de pedido médico para fazer o morfológico do 1º trimestre?',
+        answer: 'Não. Na Clínica Franco você pode agendar o ultrassom morfológico direto pelo WhatsApp (67) 99844-6674, sem pedido médico.'
+      },
+      {
+        question: 'Quanto tempo demora e quando sai o resultado?',
+        answer: 'O exame dura em média 45 minutos. O laudo é entregue ao final do exame, e as imagens são explicadas na própria sala.'
       }
+    ],
+    extraSections: [
+      {
+        heading: 'Quando agendar o ultrassom morfológico do 1º trimestre?',
+        paragraphs: [
+          'A janela vai de 11 semanas a 13 semanas e 6 dias de gestação, e é curta. O melhor é marcar assim que você estiver perto da 11ª semana, para o exame cair dentro desse período mesmo que a agenda tenha alguns dias de espera.',
+          'Se você já passou da janela, converse com o médico do seu pré-natal sobre o melhor exame para o momento. O próximo morfológico é o [Ultrassom Morfológico do 2º Trimestre](/exame/morfologico2), entre a 20ª e a 24ª semana.',
+        ],
+      },
+      {
+        heading: 'O que o ultrassom morfológico do 1º trimestre avalia?',
+        items: [
+          'Translucência nucal (TN)',
+          'Osso nasal',
+          'Fluxo sanguíneo no ducto venoso',
+          'Malformações físicas precoces',
+          'Triagem estatística de riscos cromossômicos',
+        ],
+      },
+      {
+        heading: 'Resultado e pedido médico',
+        paragraphs: [
+          'O laudo do ultrassom morfológico é entregue ao final do exame, e as imagens são explicadas na própria sala.',
+          'Não é preciso pedido médico para agendar: basta chamar no WhatsApp (67) 99844-6674. Leia também: [Morfológico do 1º trimestre: quando agendar em Nova Andradina](/blog/morfologico-1-trimestre-quando-agendar-nova-andradina).',
+        ],
+      },
     ],
     instagramReels: [
       { url: 'https://www.instagram.com/reel/DfqkXPIsdvC/', caption: 'Morfológico do 1º e do 2º trimestre: qual a diferença' },
@@ -262,6 +305,86 @@ export const examsData: ExamData[] = [
       { url: 'https://www.instagram.com/reel/DfqkXPIsdvC/', caption: 'Morfológico do 1º e do 2º trimestre: qual a diferença' },
       // 03/12/2026: o Rodrigo trocou o "tour da sala" (reel/Dejj49FRnb0) pela panorâmica.
       { url: 'https://www.instagram.com/reel/DfaEModxhAx/', caption: 'Panorâmica da sala de ultrassom da Clínica Franco' },
+    ],
+  },
+  {
+    // Pagina criada em 03/12/2026. Janela (28-36 sem), com Doppler, 60 min, preparo
+    // igual ao morfologico2, sem pedido medico e laudo na hora: tudo confirmado pelo
+    // Rodrigo em 03/12/2026. Imagem: reaproveita a ilustracao do obstetrico com Doppler.
+    id: 'morfologico3',
+    name: 'Ultrassom Morfológico do 3º Trimestre',
+    searchName: 'o ultrassom morfológico do 3º trimestre',
+    shortDesc: 'Avaliação da anatomia, do crescimento e da circulação do bebê na reta final da gestação.',
+    longDesc: 'O morfológico do 3º trimestre revê a anatomia do bebê, acompanha o crescimento e o peso estimado e, com o Doppler, avalia a circulação de sangue entre a mãe e o bebê. Ele complementa os morfológicos do 1º e do 2º trimestre.',
+    iconName: 'Baby',
+    preparation: [
+      'Não exige jejum.',
+      'Comer algo doce cerca de 20 minutos antes do exame (ajuda a deixar o bebê ativo, facilitando a visualização de diferentes ângulos).',
+      'Trazer todos os ultrassons anteriores, principalmente os morfológicos de 1º e 2º trimestre.'
+    ],
+    duration: '60 minutos',
+    price: 'Consultar equipe',
+    howItIsDone: 'Realizado por via abdominal. O médico revê a anatomia do bebê, faz as medidas para o peso estimado, avalia o líquido amniótico e a placenta e, com o Doppler, estuda o fluxo de sangue no cordão umbilical, nas artérias uterinas e na artéria cerebral média do bebê.',
+    whenItIsDone: 'Indicado entre a 28ª e a 36ª semana de gestação.',
+    purpose: 'Rever a anatomia do bebê, acompanhar o crescimento e o peso estimado, avaliar o líquido amniótico, a posição da placenta e o fluxo de sangue entre a mãe e o bebê.',
+    imageUrl: '/images/exams/obstetrico_doppler.jpg',
+    faqs: [
+      {
+        question: 'Quando fazer o morfológico do 3º trimestre?',
+        answer: 'Entre a 28ª e a 36ª semana de gestação. O momento exato dentro dessa janela pode ser combinado com o médico do seu pré-natal.'
+      },
+      {
+        question: 'O morfológico do 3º trimestre é diferente do obstétrico com Doppler?',
+        answer: 'Sim. Os dois avaliam o crescimento e a circulação do bebê com o Doppler, mas no morfológico a anatomia do bebê também é revista em detalhe.'
+      },
+      {
+        question: 'Precisa de pedido médico para fazer o morfológico do 3º trimestre?',
+        answer: 'Não. Na Clínica Franco você pode agendar direto pelo WhatsApp (67) 99844-6674, sem pedido médico.'
+      },
+      {
+        question: 'Quanto tempo demora e quando sai o resultado?',
+        answer: 'O exame dura em média 60 minutos. O laudo é entregue ao final do exame, e as imagens são explicadas na própria sala.'
+      },
+      {
+        question: 'O morfológico do 3º trimestre substitui os anteriores?',
+        answer: 'Não. Cada morfológico tem sua janela e seu foco: o do 1º trimestre (11 a 13 semanas e 6 dias), o do 2º trimestre (20ª a 24ª semana) e o do 3º trimestre (28ª a 36ª semana) se complementam.'
+      }
+    ],
+    extraSections: [
+      {
+        heading: 'Quando agendar o ultrassom morfológico do 3º trimestre?',
+        paragraphs: [
+          'A janela vai da 28ª à 36ª semana de gestação. Vale agendar com alguns dias de antecedência para o exame cair dentro desse período. Se tiver dúvida sobre o melhor momento, converse com o médico do seu pré-natal.',
+        ],
+      },
+      {
+        heading: 'O que o ultrassom morfológico do 3º trimestre avalia?',
+        items: [
+          'Anatomia do bebê',
+          'Crescimento e peso estimado',
+          'Líquido amniótico',
+          'Placenta',
+          'Doppler do cordão umbilical',
+          'Doppler das artérias uterinas',
+          'Doppler da artéria cerebral média do bebê',
+        ],
+      },
+      {
+        heading: 'Diferença para os outros morfológicos',
+        paragraphs: [
+          'O [Ultrassom Morfológico do 1º Trimestre](/exame/morfologico1), entre 11 semanas e 13 semanas e 6 dias, mede a translucência nucal e avalia o osso nasal e o ducto venoso. O [Ultrassom Morfológico do 2º Trimestre](/exame/morfologico2), entre a 20ª e a 24ª semana, avalia em detalhe os órgãos do bebê. O do 3º trimestre revê a anatomia e acrescenta o crescimento e a circulação na reta final da gestação.',
+        ],
+      },
+      {
+        heading: 'Resultado e pedido médico',
+        paragraphs: [
+          'O laudo do ultrassom morfológico é entregue ao final do exame, e as imagens são explicadas na própria sala.',
+          'Não é preciso pedido médico para agendar: basta chamar no WhatsApp (67) 99844-6674. Leia também: [Morfológico do 3º trimestre: quando agendar em Nova Andradina](/blog/morfologico-3-trimestre-quando-agendar-nova-andradina).',
+        ],
+      },
+    ],
+    instagramReels: [
+      { url: 'https://www.instagram.com/reel/DeaWbd8RT0w/', caption: 'Agenda aberta: morfológico de 1º, 2º e 3º trimestre e Doppler obstétrico' },
     ],
   },
   {
