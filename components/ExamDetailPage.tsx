@@ -20,6 +20,7 @@ import { curatedNews } from '../curatedNewsData';
 import { useSEO } from '../hooks/useSEO';
 import { useJsonLd } from '../hooks/useJsonLd';
 import { renderBodyWithLinks } from './renderBodyWithLinks';
+import InstagramEmbeds from './InstagramEmbeds';
 
 interface ExamDetailPageProps {
   examId: string;
@@ -313,27 +314,7 @@ const ExamDetailPage: React.FC<ExamDetailPageProps> = ({ examId, navigateTo }) =
             {exam.instagramReels && exam.instagramReels.length > 0 && (
               <div className="space-y-4 border-t border-gray-200 pt-10">
                 <h2 className="text-2xl font-serif font-semibold text-ink text-left">Vídeos da Clínica Franco</h2>
-                <div className="grid sm:grid-cols-2 gap-6">
-                  {exam.instagramReels.map((reel) => (
-                    <figure key={reel.url} className="space-y-2">
-                      <div className="relative w-full overflow-hidden rounded-lg border border-gray-200 bg-white" style={{ aspectRatio: '9 / 16' }}>
-                        <iframe
-                          src={`${reel.url}embed`}
-                          title={reel.caption}
-                          loading="lazy"
-                          className="absolute inset-0 w-full h-full"
-                          allow="encrypted-media; picture-in-picture"
-                        />
-                      </div>
-                      <figcaption className="text-xs text-gray-500 leading-relaxed">
-                        {reel.caption} ·{' '}
-                        <a href={reel.url} target="_blank" rel="noopener noreferrer" className="font-bold text-brand hover:text-brand-hover">
-                          Ver no Instagram
-                        </a>
-                      </figcaption>
-                    </figure>
-                  ))}
-                </div>
+                <InstagramEmbeds items={exam.instagramReels} />
               </div>
             )}
 

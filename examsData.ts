@@ -168,7 +168,10 @@ export const examsData: ExamData[] = [
         question: 'O exame de sangue NIPT substitui este ultrassom?',
         answer: 'Não. O NIPT avalia o DNA fetal no sangue materno para risco genético, mas o morfológico avalia malformações físicas precoces e fluxo sanguíneo uterino (risco de pré-eclâmpsia) que o exame de sangue não detecta.'
       }
-    ]
+    ],
+    instagramReels: [
+      { url: 'https://www.instagram.com/reel/DfqkXPIsdvC/', caption: 'Morfológico do 1º e do 2º trimestre: qual a diferença' },
+    ],
   },
   {
     id: 'morfologico2',
@@ -256,7 +259,9 @@ export const examsData: ExamData[] = [
     ],
     instagramReels: [
       { url: 'https://www.instagram.com/reel/DeaWbd8RT0w/', caption: 'Agenda aberta: morfológico de 1º, 2º e 3º trimestre e Doppler obstétrico' },
-      { url: 'https://www.instagram.com/reel/Dejj49FRnb0/', caption: 'Conheça a sala de ultrassom da Clínica Franco' },
+      { url: 'https://www.instagram.com/reel/DfqkXPIsdvC/', caption: 'Morfológico do 1º e do 2º trimestre: qual a diferença' },
+      // 03/12/2026: o Rodrigo trocou o "tour da sala" (reel/Dejj49FRnb0) pela panorâmica.
+      { url: 'https://www.instagram.com/reel/DfaEModxhAx/', caption: 'Panorâmica da sala de ultrassom da Clínica Franco' },
     ],
   },
   {

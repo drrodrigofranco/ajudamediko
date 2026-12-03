@@ -1,6 +1,7 @@
 
 import React from 'react';
 import { MapPin, Phone, CheckCircle, Globe } from 'lucide-react';
+import InstagramEmbeds from './InstagramEmbeds';
 
 interface ContactProps {
   formName: string;
@@ -129,6 +130,18 @@ const Contact: React.FC<ContactProps> = ({
             </button>
           </div>
         </div>
+      </div>
+
+      {/* Conheca a clinica: posts do Instagram (pedido do Rodrigo, 03/12/2026) */}
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-20 lg:pb-24 text-left">
+        <h2 className="text-2xl md:text-3xl font-serif font-semibold text-white mb-6">Conheça a Clínica Franco</h2>
+        <InstagramEmbeds
+          dark
+          items={[
+            { url: 'https://www.instagram.com/reel/DfaEModxhAx/', caption: 'Panorâmica da sala de ultrassom' },
+            { url: 'https://www.instagram.com/p/DatTfBVkUCP/', caption: 'Imagens da clínica, na Rua Melvin Jones, 1243' },
+          ]}
+        />
       </div>
     </section>
   );
