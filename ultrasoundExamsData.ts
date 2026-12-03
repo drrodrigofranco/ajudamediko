@@ -19,6 +19,7 @@ export const ultrasoundExams: UltrasoundExam[] = [
   { id: 'obstetrico_sem_doppler', name: "Obstétrico sem Doppler", Icon: Baby, desc: "Acompanhamento de rotina" },
   { id: 'morfologico1', name: "Morfológico 1º Trimestre", Icon: Baby, desc: "Rastreamento de malformações" },
   { id: 'morfologico2', name: "Morfológico 2º Trimestre", Icon: Baby, desc: "Avaliação detalhada da anatomia" },
+  { id: 'morfologico3', name: "Morfológico 3º Trimestre", Icon: Baby, desc: "Anatomia, crescimento e Doppler" },
   { id: 'abdometotal', name: "Abdome Total", Icon: ScanLine, desc: "Avaliação de órgãos internos" },
   { id: 'pelvico', name: "Pélvico", Icon: ScanLine, desc: "Útero, ovários e bexiga" },
   { id: 'prostata', name: "Próstata", Icon: User, desc: "Via abdominal" },

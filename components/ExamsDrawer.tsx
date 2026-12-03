@@ -93,6 +93,16 @@ const examsData: ExamDetail[] = [
     image: 'https://picsum.photos/seed/morphology2/600/400'
   },
   {
+    id: 'morfologico3',
+    name: 'Morfológico 3º Trimestre',
+    icon: Baby,
+    description: 'Anatomia, crescimento e Doppler na reta final da gestação.',
+    howItIsDone: 'Ultrassonografia abdominal com revisão da anatomia, peso estimado e Doppler.',
+    whenItIsDone: 'Entre 28 e 36 semanas de gestação.',
+    purpose: 'Rever a anatomia, acompanhar o crescimento e avaliar a circulação entre a mãe e o bebê.',
+    image: 'https://picsum.photos/seed/morphology3/600/400'
+  },
+  {
     id: 'pelvico',
     name: 'Ultrassom Pélvico (Via Abdominal)',
     icon: ScanLine,

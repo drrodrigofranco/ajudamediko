@@ -45,7 +45,7 @@ const EXAM_ICONS: Record<string, React.ComponentType<{ className?: string }>> = 
 
 // Grupos de exames afins, usados no bloco "Veja também" da lateral.
 const EXAM_GROUPS: string[][] = [
-  ['morfologico1', 'morfologico2', 'ecofetal', 'obstetrico_doppler', 'obstetrico_sem_doppler'],
+  ['morfologico1', 'morfologico2', 'morfologico3', 'ecofetal', 'obstetrico_doppler', 'obstetrico_sem_doppler'],
   ['abdometotal', 'pelvico', 'transvaginal', 'prostata'],
   ['tireoide', 'mama', 'carotidas', 'vascular'],
   ['articulacao_ombro', 'articulacao_cotovelo', 'articulacao_punho', 'articulacao_joelho', 'articulacao_tornozelo'],
