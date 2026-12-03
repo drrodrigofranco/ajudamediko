@@ -1,3 +1,17 @@
+# Segredos e credenciais — NUNCA versionar
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+secrets.env
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
 # Logs
 logs
 *.log

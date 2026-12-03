@@ -131,9 +131,27 @@
   </url>
   <url>
     <loc>https://ajudamediko.com.br/mulher-mae</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://ajudamediko.com.br/mulher-mae/telas/escolha-da-fase-4.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ajudamediko.com.br/mulher-mae/telas/ciclo.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ajudamediko.com.br/mulher-mae/telas/gestacao.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ajudamediko.com.br/mulher-mae/telas/crescimento.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ajudamediko.com.br/mulher-mae/telas/climaterio.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ajudamediko.com.br/mulher-mae/telas/lembrete-de-remedio.webp</image:loc>
+    </image:image>
   </url>
   <!-- Exames Dedicados -->
   <url>
