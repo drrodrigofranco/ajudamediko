@@ -29,6 +29,37 @@ export interface OriginalArticle {
 
 export const articlesData: OriginalArticle[] = [
   {
+    // Criado em 03/12/2026. Pedido medico (nao precisa) e laudo (sai na hora)
+    // confirmados pelo Rodrigo em 03/12/2026. publishedOn = data da aprovacao.
+    id: 'morfologico-2-trimestre-quando-agendar-nova-andradina',
+    title: 'Morfológico do 2º trimestre: quando agendar em Nova Andradina',
+    authorName: 'Dr. Rodrigo Franco',
+    authorCrm: 'CRM-MS 10087',
+    publishedOn: '2026-12-03',
+    relatedExamId: 'morfologico2',
+    seoTitle: 'Morfológico do 2º trimestre: quando agendar',
+    seoDescription: 'Quando marcar o ultrassom morfológico do 2º trimestre, o que ele avalia e o que levar no dia. Exame em Nova Andradina - MS, sem pedido médico.',
+    body: [
+      'A resposta curta: o morfológico do 2º trimestre deve ser feito entre a 20ª e a 24ª semana de gestação. Na prática, o melhor é agendar quando você estiver chegando na 19ª ou 20ª semana. Assim, mesmo que a agenda tenha alguns dias de espera, o exame ainda cai dentro da janela.',
+      'Para saber em que semana você está, use a data do primeiro ultrassom da gestação, que é mais confiável do que a data da última menstruação. Um exemplo: se no ultrassom de 8 semanas a data provável do parto ficou para 20 de abril, a 20ª semana começa por volta de 1º de dezembro, e a 24ª semana, no fim de dezembro. Quem descobriu a gravidez mais tarde e já está perto da 22ª ou 23ª semana deve marcar logo, sem esperar a próxima consulta do pré-natal.',
+      'Nessa fase o bebê já tem os órgãos formados e um tamanho que permite ver cada estrutura com detalhe, e ainda há bastante líquido e espaço para ele se mexer. Se você já passou da janela, converse com o médico do seu pré-natal sobre o melhor exame para o momento.',
+      'Durante cerca de uma hora, o médico percorre o corpo do bebê com calma: o cérebro, o rosto, a coluna, o coração, os rins, o estômago, a bexiga, os braços, as pernas e os dedos. Também olha onde o cordão umbilical se liga ao bebê, onde a placenta está e mede o colo do útero, o que ajuda a avaliar o risco de parto prematuro. Ele é diferente do morfológico do 1º trimestre, feito entre 11 semanas e 13 semanas e 6 dias, que tem outro foco, como a translucência nucal. Os dois se complementam, e um não substitui o outro.',
+      'O exame não exige jejum. Comer algo doce cerca de 20 minutos antes costuma deixar o bebê mais ativo, o que ajuda a ver diferentes ângulos. Traga todos os ultrassons anteriores, principalmente o morfológico do 1º trimestre, e a carteira de pré-natal. Se o bebê estiver de costas ou dormindo, o exame pode demorar um pouco mais.',
+      'Na Clínica Franco, em Nova Andradina, não é preciso pedido médico para fazer o morfológico: você agenda direto pelo WhatsApp (67) 99844-6674. O laudo é entregue ao final do exame, e as imagens são explicadas na própria sala. Acompanhantes são bem-vindos. Veja os detalhes e o preparo na página do [Ultrassom Morfológico do 2º Trimestre](/exame/morfologico2).',
+      'Recebemos gestantes de Nova Andradina e da região — Batayporã, Ivinhema, Anaurilândia, Deodápolis, Angélica e Rosana (SP). Atendemos de segunda a sábado, das 06h às 22h, na Rua Melvin Jones, 1243 - Centro.',
+    ],
+    sectionHeadings: [
+      'Quando agendar',
+      'Como contar as semanas',
+      'Por que essa janela',
+      'O que o exame olha',
+      'O que levar no dia',
+      'O morfológico na Clínica Franco',
+      null,
+    ],
+    disclaimer: 'Este conteúdo é informativo e não substitui uma consulta médica. O momento dos exames de cada gestante deve ser definido com o profissional que acompanha o pré-natal.',
+  },
+  {
     id: 'quantos-ultrassons-gestante-tem-direito-sus',
     title: 'Quantos ultrassons a gestante tem direito pelo SUS? O que diz a lei',
     authorName: 'Dr. Rodrigo Franco',

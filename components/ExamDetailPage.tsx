@@ -19,6 +19,7 @@ import { articlesData } from '../articlesData';
 import { curatedNews } from '../curatedNewsData';
 import { useSEO } from '../hooks/useSEO';
 import { useJsonLd } from '../hooks/useJsonLd';
+import { renderBodyWithLinks } from './renderBodyWithLinks';
 
 interface ExamDetailPageProps {
   examId: string;
@@ -108,7 +109,12 @@ const ExamDetailPage: React.FC<ExamDetailPageProps> = ({ examId, navigateTo }) =
     about: {
       '@type': 'MedicalTest',
       name: exam.name,
-      description: exam.longDesc,
+      description: [
+        exam.longDesc,
+        ...(exam.extraSections ?? [])
+          .filter(s => s.items?.length)
+          .map(s => `${s.heading} ${s.items!.join(', ')}.`),
+      ].join(' '),
       usedToDiagnose: exam.purpose,
     },
     provider: { '@id': 'https://ajudamediko.com.br/#medicalbusiness' },
@@ -276,7 +282,60 @@ const ExamDetailPage: React.FC<ExamDetailPageProps> = ({ examId, navigateTo }) =
                   </div>
                 </>
               )}
+
+              {exam.extraSections?.map((section) => (
+                <React.Fragment key={section.heading}>
+                  <hr className="border-gray-200" />
+                  <div className="space-y-3">
+                    <h2 className="text-lg font-serif font-semibold text-ink flex items-center gap-2">
+                      <Icons.Info className="text-brand w-5 h-5 flex-shrink-0" />
+                      {section.heading}
+                    </h2>
+                    {section.paragraphs?.map((p, i) => (
+                      <p key={i} className="text-gray-600 text-sm leading-relaxed">{renderBodyWithLinks(p, navigateTo)}</p>
+                    ))}
+                    {section.items && (
+                      <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-2">
+                        {section.items.map((item) => (
+                          <li key={item} className="flex items-start text-sm text-gray-600">
+                            <Icons.Check className="w-4 h-4 text-teal-500 mr-2 flex-shrink-0 mt-0.5" />
+                            <span>{item}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </div>
+                </React.Fragment>
+              ))}
             </div>
+
+            {/* Videos do Instagram da clinica (iframe /embed, sem o embed.js externo) */}
+            {exam.instagramReels && exam.instagramReels.length > 0 && (
+              <div className="space-y-4 border-t border-gray-200 pt-10">
+                <h2 className="text-2xl font-serif font-semibold text-ink text-left">Vídeos da Clínica Franco</h2>
+                <div className="grid sm:grid-cols-2 gap-6">
+                  {exam.instagramReels.map((reel) => (
+                    <figure key={reel.url} className="space-y-2">
+                      <div className="relative w-full overflow-hidden rounded-lg border border-gray-200 bg-white" style={{ aspectRatio: '9 / 16' }}>
+                        <iframe
+                          src={`${reel.url}embed`}
+                          title={reel.caption}
+                          loading="lazy"
+                          className="absolute inset-0 w-full h-full"
+                          allow="encrypted-media; picture-in-picture"
+                        />
+                      </div>
+                      <figcaption className="text-xs text-gray-500 leading-relaxed">
+                        {reel.caption} ·{' '}
+                        <a href={reel.url} target="_blank" rel="noopener noreferrer" className="font-bold text-brand hover:text-brand-hover">
+                          Ver no Instagram
+                        </a>
+                      </figcaption>
+                    </figure>
+                  ))}
+                </div>
+              </div>
+            )}
 
             {/* Onde fazer: endereco, horario e cidades atendidas, visivel em todo exame */}
             <div className="space-y-4 border-t border-gray-200 pt-10">
