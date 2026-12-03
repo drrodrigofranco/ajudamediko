@@ -225,7 +225,7 @@ export const examsData: ExamData[] = [
         heading: 'Quando agendar o ultrassom morfológico do 2º trimestre?',
         paragraphs: [
           'A janela ideal vai da 20ª à 24ª semana de gestação. Como a agenda pode ter fila, o melhor é marcar assim que você entrar na 19ª ou 20ª semana, para o exame cair dentro desse período.',
-          'Depois da 24ª semana o bebê fica maior e com menos espaço, e algumas estruturas ficam mais difíceis de ver. Se você já passou da janela, converse com o médico que acompanha o seu pré-natal sobre o melhor exame para o momento.',
+          'Se você já passou da 24ª semana, converse com o médico do seu pré-natal sobre o melhor exame para o momento.',
           'Ele é diferente do [Ultrassom Morfológico do 1º Trimestre](/exame/morfologico1), feito entre 11 semanas e 13 semanas e 6 dias, que mede a translucência nucal e avalia o osso nasal e o ducto venoso. Os dois exames se complementam.',
         ],
       },
