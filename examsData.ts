@@ -26,6 +26,11 @@ export interface ExamData {
   purpose: string;
   imageUrl: string;
   faqs: FAQItem[];
+  // Opcionais (03/12/2026, so no morfologico2 por enquanto): secoes extras com H2
+  // proprio, exibidas depois de "Quando fazer". Paragrafos aceitam "[texto](/link)".
+  extraSections?: { heading: string; paragraphs?: string[]; items?: string[] }[];
+  // Reels do Instagram da clinica exibidos na pagina (iframe /embed, sem embed.js).
+  instagramReels?: { url: string; caption: string }[];
 }
 
 export const examsData: ExamData[] = [
@@ -196,8 +201,63 @@ export const examsData: ExamData[] = [
       {
         question: 'Posso gravar o exame ou levar acompanhantes?',
         answer: 'Sim, a presença de acompanhantes é permitida e incentivada. Entre em contato para verificar as políticas locais de gravação/fotos de tela.'
+      },
+      // 4 FAQs abaixo: pedido medico e laudo confirmados pelo Rodrigo em 03/12/2026.
+      {
+        question: 'Quando fazer o morfológico do 2º trimestre?',
+        answer: 'O ideal é entre a 20ª e a 24ª semana de gestação. Vale agendar com alguns dias de antecedência para o exame cair dentro dessa janela.'
+      },
+      {
+        question: 'Qual a diferença entre o morfológico do 1º e do 2º trimestre?',
+        answer: 'O do 1º trimestre é feito entre 11 semanas e 13 semanas e 6 dias e mede a translucência nucal, avalia o osso nasal e o ducto venoso. O do 2º trimestre, entre a 20ª e a 24ª semana, avalia em detalhe os órgãos do bebê, o cordão umbilical, a placenta e o colo do útero. Um não substitui o outro.'
+      },
+      {
+        question: 'Precisa de pedido médico para fazer o morfológico?',
+        answer: 'Não. Na Clínica Franco você pode agendar o ultrassom morfológico direto pelo WhatsApp (67) 99844-6674, sem pedido médico.'
+      },
+      {
+        question: 'Quanto tempo demora e quando sai o resultado?',
+        answer: 'O exame dura em média 60 minutos. O laudo é entregue ao final do exame, e as imagens são explicadas na própria sala.'
       }
-    ]
+    ],
+    extraSections: [
+      {
+        heading: 'Quando agendar o ultrassom morfológico do 2º trimestre?',
+        paragraphs: [
+          'A janela ideal vai da 20ª à 24ª semana de gestação. Como a agenda pode ter fila, o melhor é marcar assim que você entrar na 19ª ou 20ª semana, para o exame cair dentro desse período.',
+          'Depois da 24ª semana o bebê fica maior e com menos espaço, e algumas estruturas ficam mais difíceis de ver. Se você já passou da janela, converse com o médico que acompanha o seu pré-natal sobre o melhor exame para o momento.',
+          'Ele é diferente do [Ultrassom Morfológico do 1º Trimestre](/exame/morfologico1), feito entre 11 semanas e 13 semanas e 6 dias, que mede a translucência nucal e avalia o osso nasal e o ducto venoso. Os dois exames se complementam.',
+        ],
+      },
+      {
+        heading: 'O que o ultrassom morfológico do 2º trimestre avalia?',
+        items: [
+          'Cérebro',
+          'Face',
+          'Coluna vertebral',
+          'Coração',
+          'Rins',
+          'Estômago',
+          'Bexiga',
+          'Membros superiores e inferiores',
+          'Dedos',
+          'Inserção do cordão umbilical',
+          'Localização da placenta',
+          'Medida do colo do útero (avaliação de risco de parto prematuro)',
+        ],
+      },
+      {
+        heading: 'Resultado e pedido médico',
+        paragraphs: [
+          'O laudo do ultrassom morfológico é entregue ao final do exame, e as imagens são explicadas na própria sala.',
+          'Não é preciso pedido médico para agendar: basta chamar no WhatsApp (67) 99844-6674. Leia também: [Morfológico do 2º trimestre: quando agendar em Nova Andradina](/blog/morfologico-2-trimestre-quando-agendar-nova-andradina).',
+        ],
+      },
+    ],
+    instagramReels: [
+      { url: 'https://www.instagram.com/reel/DeaWbd8RT0w/', caption: 'Agenda aberta: morfológico de 1º, 2º e 3º trimestre e Doppler obstétrico' },
+      { url: 'https://www.instagram.com/reel/Dejj49FRnb0/', caption: 'Conheça a sala de ultrassom da Clínica Franco' },
+    ],
   },
   {
     id: 'abdometotal',
