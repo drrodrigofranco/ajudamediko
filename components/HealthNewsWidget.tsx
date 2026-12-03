@@ -40,7 +40,7 @@ const HealthNewsWidget: React.FC<HealthNewsWidgetProps> = ({ navigateTo }) => {
             </div>
 
             <div className="divide-y divide-gray-100">
-                {articlesData.map((article) => (
+                {[...articlesData].sort((a, b) => b.publishedOn.localeCompare(a.publishedOn)).map((article) => (
                     <article key={article.id} className="p-6">
                         <h4 className="text-lg font-bold text-gray-800 mb-1">{article.title}</h4>
                         <p className="text-xs font-semibold text-teal-700 mb-4">
