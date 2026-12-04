@@ -100,7 +100,7 @@ export const examsData: ExamData[] = [
         question: 'É necessário jejum para realizar o exame?',
         answer: 'Não. Não há necessidade de jejum. Recomenda-se comer normalmente antes do exame, pois o açúcar da alimentação estimula a movimentação do bebê, o que ajuda na avaliação.'
       },
-      // 3 FAQs abaixo: criadas em 03/12/2026, aguardando revisao do Rodrigo.
+      // 3 FAQs abaixo (03/12/2026): pedido medico e laudo confirmados pelo Rodrigo.
       {
         question: 'Quando fazer o obstétrico com Doppler?',
         answer: 'Geralmente a partir do terceiro trimestre (28ª semana), ou antes se houver indicação médica específica.'
@@ -111,7 +111,7 @@ export const examsData: ExamData[] = [
       },
       {
         question: 'Precisa de pedido médico para o Doppler?',
-        answer: '[A CONFIRMAR PELO RODRIGO]'
+        answer: 'Não. Na Clínica Franco você pode agendar direto pelo WhatsApp (67) 99844-6674, sem pedido médico.'
       }
     ],
     extraSections: [
@@ -137,8 +137,8 @@ export const examsData: ExamData[] = [
       {
         heading: 'Resultado e pedido médico',
         paragraphs: [
-          'Precisa de pedido médico? [A CONFIRMAR PELO RODRIGO]',
-          'Quando sai o laudo? [A CONFIRMAR PELO RODRIGO]',
+          'Não é preciso pedido médico para agendar: basta chamar no WhatsApp (67) 99844-6674.',
+          'O laudo é entregue ao final do exame.',
           'Leia também: [Ultrassom obstétrico com Doppler: quando fazer em Nova Andradina](/blog/obstetrico-doppler-quando-fazer-nova-andradina).',
         ],
       },
