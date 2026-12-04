@@ -29,6 +29,37 @@ export interface OriginalArticle {
 
 export const articlesData: OriginalArticle[] = [
   {
+    // Criado em 03/12/2026, AGUARDANDO revisao do Rodrigo (publishedOn provisorio:
+    // trocar pela data da aprovacao antes do merge).
+    id: 'obstetrico-doppler-quando-fazer-nova-andradina',
+    title: 'Ultrassom obstétrico com Doppler: quando fazer em Nova Andradina',
+    authorName: 'Dr. Rodrigo Franco',
+    authorCrm: 'CRM-MS 10087',
+    publishedOn: '2026-12-03',
+    relatedExamId: 'obstetrico_doppler',
+    seoTitle: 'Ultrassom com Doppler na gestação: quando fazer',
+    seoDescription: 'Quando fazer o ultrassom obstétrico com Doppler, o que ele avalia e o que levar no dia. Atendimento na Clínica Franco, em Nova Andradina - MS.',
+    body: [
+      'Em geral, o ultrassom obstétrico com Doppler é solicitado a partir da 28ª semana de gestação, já no terceiro trimestre. Ele também pode ser feito antes, quando o médico do pré-natal vê uma indicação específica. Se você está chegando a essa fase, vale conversar na próxima consulta sobre o momento do seu exame e já deixar o horário reservado. Para saber em que semana você está, a data do primeiro ultrassom da gestação costuma ser a referência mais confiável.',
+      'Ele é recomendado principalmente quando a gestação tem fatores de risco, como pressão alta, diabetes ou restrição de crescimento do bebê. Também é usado para acompanhar de perto a vitalidade do bebê no final da gravidez. Isso não quer dizer que quem recebe o pedido do exame tenha um problema: muitas vezes o objetivo é justamente confirmar que está tudo caminhando bem.',
+      'A palavra Doppler se refere à forma como o aparelho mostra o sangue em movimento. Na tela aparecem imagens coloridas, e o aparelho também converte o fluxo em sinais sonoros. Com isso, o médico observa a velocidade e a resistência da circulação no cordão umbilical, nas artérias uterinas da mãe e nas artérias cerebrais do bebê.',
+      'Juntas, essas informações ajudam a entender se o bebê está recebendo oxigênio e nutrientes de forma adequada e se a placenta está funcionando bem. O exame também ajuda a identificar cedo o sofrimento fetal ou a restrição de crescimento, para que o médico do pré-natal decida os próximos passos. A interpretação depende do histórico de cada gestante, por isso o resultado deve ser sempre levado à consulta.',
+      'Não é preciso jejum. Pode comer normalmente antes de sair de casa, porque o açúcar da alimentação costuma deixar o bebê mais ativo, o que ajuda na avaliação. Tomar água antes também é recomendado: no início da gravidez, a bexiga confortavelmente cheia melhora as imagens.',
+      'Na bolsa, leve a carteira de pré-natal e os ultrassons anteriores. Eles permitem comparar o crescimento do bebê e conferir a idade gestacional. Reserve cerca de 45 minutos para o exame, que é feito pela barriga, com gel e o transdutor deslizando sobre a pele.',
+      'A Clínica Franco fica na Rua Melvin Jones, 1243 - Centro, em Nova Andradina, e atende de segunda a sábado, das 06h às 22h. O agendamento pode ser feito pelo WhatsApp (67) 99844-6674. Veja os detalhes na página do [Ultrassom Obstétrico com Doppler](/exame/obstetrico_doppler). Se o seu pedido for de anatomia completa na reta final, confira também o [Ultrassom Morfológico do 3º Trimestre](/exame/morfologico3).',
+    ],
+    sectionHeadings: [
+      'Quando fazer',
+      'Para quem costuma ser pedido',
+      'Como o exame funciona',
+      'O que o resultado ajuda a entender',
+      'Como se preparar',
+      'O que levar no dia',
+      'Onde fazer',
+    ],
+    disclaimer: 'Este conteúdo é informativo e não substitui uma consulta médica. O momento dos exames de cada gestante deve ser definido com o profissional que acompanha o pré-natal.',
+  },
+  {
     // Criado em 03/12/2026. Pedido medico (nao precisa) e laudo (sai na hora)
     // confirmados pelo Rodrigo em 03/12/2026. publishedOn = data da aprovacao.
     id: 'morfologico-1-trimestre-quando-agendar-nova-andradina',

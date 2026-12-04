@@ -18,7 +18,7 @@ const About: React.FC = () => {
 
   const maternalFetalExams = [
     'Ultrassom Obstétrico',
-    'Morfológico (1º e 2º trimestre)',
+    'Ultrassom Obstétrico Morfológico (1º, 2º e 3º trimestre)',
     '3D/4D',
     'Ecocardiograma Fetal',
   ];

@@ -114,6 +114,7 @@ const DOCTOR_IDS = [
 // mesma razao pela qual EXAM_IDS/DOCTOR_IDS acima tambem sao copias fixas. Ao
 // adicionar um artigo novo em articlesData.ts, adicionar o id aqui tambem.
 const ARTICLE_IDS = [
+  'obstetrico-doppler-quando-fazer-nova-andradina',
   'morfologico-1-trimestre-quando-agendar-nova-andradina',
   'morfologico-3-trimestre-quando-agendar-nova-andradina',
   'morfologico-2-trimestre-quando-agendar-nova-andradina',

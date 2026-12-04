@@ -99,8 +99,50 @@ export const examsData: ExamData[] = [
       {
         question: 'É necessário jejum para realizar o exame?',
         answer: 'Não. Não há necessidade de jejum. Recomenda-se comer normalmente antes do exame, pois o açúcar da alimentação estimula a movimentação do bebê, o que ajuda na avaliação.'
+      },
+      // 3 FAQs abaixo: criadas em 03/12/2026, aguardando revisao do Rodrigo.
+      {
+        question: 'Quando fazer o obstétrico com Doppler?',
+        answer: 'Geralmente a partir do terceiro trimestre (28ª semana), ou antes se houver indicação médica específica.'
+      },
+      {
+        question: 'Qual a diferença entre o Doppler e o morfológico do 3º trimestre?',
+        answer: 'Os dois usam o Doppler para avaliar a circulação. O morfológico do 3º trimestre, feito entre a 28ª e a 36ª semana, também revê em detalhe a anatomia do bebê.'
+      },
+      {
+        question: 'Precisa de pedido médico para o Doppler?',
+        answer: '[A CONFIRMAR PELO RODRIGO]'
       }
-    ]
+    ],
+    extraSections: [
+      {
+        heading: 'Quando agendar o ultrassom obstétrico com Doppler?',
+        paragraphs: [
+          'Geralmente a partir da 28ª semana de gestação, no terceiro trimestre. Pode ser feito antes se houver indicação médica específica.',
+          'Ele não é o mesmo exame que o [Ultrassom Morfológico do 3º Trimestre](/exame/morfologico3), feito entre a 28ª e a 36ª semana, que revê a anatomia do bebê e também usa o Doppler.',
+          'Já o [Ultrassom Obstétrico sem Doppler](/exame/obstetrico_sem_doppler) acompanha o crescimento, o peso estimado, o líquido amniótico e a anatomia, sem medir o fluxo de sangue.',
+        ],
+      },
+      {
+        heading: 'O que o ultrassom obstétrico com Doppler avalia?',
+        items: [
+          'Circulação no cordão umbilical',
+          'Circulação nas artérias uterinas da mãe',
+          'Circulação nas artérias cerebrais do bebê (artéria cerebral média)',
+          'Oxigenação e nutrição do bebê',
+          'Funcionamento da placenta',
+          'Sinais de sofrimento ou de restrição de crescimento fetal',
+        ],
+      },
+      {
+        heading: 'Resultado e pedido médico',
+        paragraphs: [
+          'Precisa de pedido médico? [A CONFIRMAR PELO RODRIGO]',
+          'Quando sai o laudo? [A CONFIRMAR PELO RODRIGO]',
+          'Leia também: [Ultrassom obstétrico com Doppler: quando fazer em Nova Andradina](/blog/obstetrico-doppler-quando-fazer-nova-andradina).',
+        ],
+      },
+    ],
   },
   {
     id: 'obstetrico_sem_doppler',
