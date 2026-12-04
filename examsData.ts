@@ -72,7 +72,7 @@ export const examsData: ExamData[] = [
     id: 'obstetrico_doppler',
     name: 'Ultrassom Obstétrico com Doppler',
     searchName: 'o ultrassom obstétrico com Doppler',
-    reviewedOn: '2026-10-08',
+    reviewedOn: '2026-12-03',
     shortDesc: 'Avaliação detalhada do fluxo sanguíneo materno-fetal.',
     longDesc: 'O ultrassom obstétrico com Doppler colorido estuda a circulação de sangue no cordão umbilical, nas artérias uterinas da mãe e nas artérias cerebrais do feto. É um exame vital para monitoramento do bem-estar fetal no terceiro trimestre.',
     iconName: 'Baby',

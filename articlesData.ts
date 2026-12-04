@@ -29,8 +29,7 @@ export interface OriginalArticle {
 
 export const articlesData: OriginalArticle[] = [
   {
-    // Criado em 03/12/2026, AGUARDANDO revisao do Rodrigo (publishedOn provisorio:
-    // trocar pela data da aprovacao antes do merge).
+    // Criado e aprovado pelo Rodrigo em 03/12/2026. publishedOn = data da aprovacao.
     id: 'obstetrico-doppler-quando-fazer-nova-andradina',
     title: 'Ultrassom obstétrico com Doppler: quando fazer em Nova Andradina',
     authorName: 'Dr. Rodrigo Franco',
