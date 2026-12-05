@@ -1,6 +1,7 @@
 
 import React, { useState } from 'react';
 import MorfologicoGuide from './MorfologicoGuide';
+import AppMulherCard from './AppMulherCard';
 import { Baby, FileText, Scale, Search, LucideIcon, Stethoscope, HeartPulse, ChevronRight } from 'lucide-react';
 
 // Navegacao real (nao so o modal de busca do catalogo abaixo) para os exames com
@@ -226,6 +227,9 @@ const Services: React.FC<ServicesProps> = ({ ultrasoundExams }) => {
 
       <div id="morfologicos" className="mb-20 scroll-mt-24">
         <MorfologicoGuide navigateTo={goTo} />
+        <div className="mt-4">
+          <AppMulherCard />
+        </div>
       </div>
 
       <div className="text-center mb-12">

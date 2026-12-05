@@ -16,7 +16,8 @@ export const renderBodyWithLinks = (text: string, navigateTo: (path: string, e: 
       <a
         key={key++}
         href={href}
-        onClick={(e) => navigateTo(href, e)}
+        // /mulher-mae e HTML estatico fora do React: deixa o navegador abrir.
+        onClick={href.startsWith('/mulher-mae') ? undefined : (e) => navigateTo(href, e)}
         className="text-brand-hover font-bold underline underline-offset-2 hover:text-brand-hover"
       >
         {label}
