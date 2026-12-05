@@ -3,6 +3,7 @@ import LogoMark from './LogoMark';
 import * as Icons from 'lucide-react';
 import { articlesData } from '../articlesData';
 import { renderBodyWithLinks } from './renderBodyWithLinks';
+import AppMulherCard, { APP_CARD_EXAM_IDS } from './AppMulherCard';
 import { examsData } from '../examsData';
 import { useSEO } from '../hooks/useSEO';
 import { useJsonLd } from '../hooks/useJsonLd';
@@ -168,6 +169,12 @@ const ArticleDetailPage: React.FC<ArticleDetailPageProps> = ({ articleId, naviga
         <p className="text-xs text-gray-400 italic mt-6 leading-relaxed">
           {article.disclaimer}
         </p>
+
+        {article.relatedExamId && APP_CARD_EXAM_IDS.includes(article.relatedExamId) && (
+          <div className="mt-10">
+            <AppMulherCard />
+          </div>
+        )}
 
         {relatedExam && (
           <div className="mt-10 bg-ink text-white rounded-lg p-8 flex flex-col sm:flex-row items-center gap-6">

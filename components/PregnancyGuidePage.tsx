@@ -3,6 +3,7 @@ import LogoMark from './LogoMark';
 import * as Icons from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
 import { useJsonLd } from '../hooks/useJsonLd';
+import AppMulherCard from './AppMulherCard';
 
 interface PregnancyGuidePageProps {
   navigateTo: (path: string, e: React.MouseEvent) => void;
@@ -558,6 +559,10 @@ const PregnancyGuidePage: React.FC<PregnancyGuidePageProps> = ({ navigateTo }) =
             </table>
           </div>
         </div>
+      </section>
+
+      <section className="pt-16 max-w-4xl mx-auto px-4 w-full">
+        <AppMulherCard />
       </section>
 
       {/* CTA Section */}
