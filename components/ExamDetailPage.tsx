@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import { examsData, ExamData } from '../examsData';
 import { articlesData } from '../articlesData';
+import AppMulherCard, { APP_CARD_EXAM_IDS } from './AppMulherCard';
 import { curatedNews } from '../curatedNewsData';
 import { useSEO } from '../hooks/useSEO';
 import { useJsonLd } from '../hooks/useJsonLd';
@@ -468,6 +469,8 @@ const ExamDetailPage: React.FC<ExamDetailPageProps> = ({ examId, navigateTo }) =
                 ))}
               </div>
             </div>
+
+            {APP_CARD_EXAM_IDS.includes(examId) && <AppMulherCard />}
 
             {/* Other exams navigation */}
             <div className="border-t border-gray-300 pt-6">
