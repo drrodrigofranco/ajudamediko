@@ -50,7 +50,7 @@ export const homeFaqs = [
   },
   {
     question: 'Quando realizar o Morfológico de 1º Trimestre?',
-    answer: 'O ultrassom morfológico de 1º trimestre é indicado entre a 11ª e a 14ª semana de gestação. Nessa janela é possível medir a translucência nucal e outros marcadores que ajudam a avaliar o risco de alterações genéticas (como síndrome de Down) e malformações precoces, além de confirmar a idade gestacional com maior precisão.',
+    answer: 'O ultrassom morfológico de 1º trimestre é indicado entre 11 semanas e 13 semanas e 6 dias de gestação. Nessa janela é possível medir a translucência nucal e outros marcadores que ajudam a avaliar o risco de alterações genéticas (como síndrome de Down) e malformações precoces, além de confirmar a idade gestacional com maior precisão.',
   },
   {
     question: 'Qual a diferença entre Ultrassom Pélvico e Transvaginal?',
