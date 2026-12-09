@@ -162,6 +162,11 @@ const Footer: React.FC = () => {
                 tratamento médico. Sempre procure orientação de um profissional de saúde qualificado para
                 dúvidas sobre sua condição.
             </p>
+            <p className="mb-4">
+                <a href="/mulher-mae" className="inline-flex items-center gap-2 font-semibold text-teal-400 hover:text-teal-300 transition-colors">
+                    Conheça o aplicativo Mulher em Ciclos: controle menstrual, gestação e menopausa →
+                </a>
+            </p>
             <p>&copy; {new Date().getFullYear()} Clínica Franco. Todos os direitos reservados.</p>
             <p className="mt-2 text-gray-300">Clínica inscrita no CRM-MS sob o nº 2570 (PJ). Diretor técnico: Dr. Rodrigo Duarte Franco — CRM-MS 10087 — MÉDICO</p>
             <p className="mt-2 text-gray-300">Nova Andradina - MS</p>

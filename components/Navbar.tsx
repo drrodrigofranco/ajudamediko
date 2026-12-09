@@ -4,7 +4,8 @@ import LogoMark from './LogoMark';
 import {
   Instagram,
   Facebook,
-  Youtube
+  Youtube,
+  Smartphone
 } from 'lucide-react';
 
 interface NavbarProps {
@@ -24,7 +25,15 @@ const Navbar: React.FC<NavbarProps> = ({
     <header className="bg-white sticky top-0 z-50 border-b border-gray-200">
       {/* Top Bar com Redes Sociais */}
       <div className="bg-ink text-white py-2.5">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-end items-center gap-8">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-end items-center gap-4 sm:gap-8">
+          {/* App Mulher em Ciclos: <a> comum, /mulher-mae e HTML estatico fora do React */}
+          <a
+            href="/mulher-mae"
+            className="mr-auto flex items-center gap-1.5 text-xs font-semibold tracking-wide text-white bg-brand/90 hover:bg-brand px-2.5 py-1 rounded-full transition-colors whitespace-nowrap"
+          >
+            <Smartphone size={14} />
+            <span>Aplicativo Mulher em Ciclos</span>
+          </a>
           {/* Instagram */}
           <div className="flex items-center gap-2">
             <span className="hidden md:inline text-xs font-medium text-brand-light">
