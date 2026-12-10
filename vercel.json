@@ -6,6 +6,17 @@
       "has": [
         {
           "type": "host",
+          "value": "calculadora.ajudamediko.com.br"
+        }
+      ],
+      "destination": "https://ajudamediko.com.br/calculadoras",
+      "permanent": false
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
           "value": "www.ajudamediko.com.br"
         }
       ],

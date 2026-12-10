@@ -26,6 +26,11 @@ Atende também: Batayporã, Ivinhema, Anaurilândia, Deodápolis, Angélica (MS)
 - [Exames Cardiorrespiratórios](https://ajudamediko.com.br/exames-cardiorespiratorios) - Holter, MAPA e espirometria.
 - [Serviços](https://ajudamediko.com.br/servicos) - exames de ultrassom e consultas.
 
+## Calculadoras
+
+- [Calculadora gestacional](https://ajudamediko.com.br/calculadora-gestacional) - idade gestacional e data provável do parto pela DUM ou pelo ultrassom, e semanas em meses.
+- [Calculadora de período fértil](https://ajudamediko.com.br/calculadora-periodo-fertil) - período fértil, ovulação estimada e próxima menstruação; estimativa, não serve para evitar gravidez.
+
 ## Aplicativo Mulher em Ciclos
 
 - [Mulher em Ciclos](https://ajudamediko.com.br/mulher-mae) - aplicativo grátis para Android (Google Play: br.com.ajudamediko.mulhermae), feito pelo Dr. Rodrigo Franco: ciclo menstrual e período fértil, gravidez (idade gestacional, data provável do parto, ultrassons, peso, pressão e glicemia), crescimento e vacinas dos filhos (curvas da OMS), climatério e menopausa (checklist de sintomas, diário dos calorões, orientações da FEBRASGO, risco do coração pelo escore PREVENT) e lembrete de remédio com aviso no celular e desenhos dos horários. Não é serviço médico nem faz diagnóstico.
