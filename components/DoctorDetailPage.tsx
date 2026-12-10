@@ -168,7 +168,16 @@ const DoctorDetailPage: React.FC<DoctorDetailPageProps> = ({ doctorId, navigateT
                   {doctor.education.map((edu, i) => (
                     <div key={i} className="relative">
                       <div className="absolute -left-[37px] top-1.5 w-4 h-4 bg-brand rounded-full border-4 border-white"></div>
-                      <h4 className="font-bold text-gray-900 text-base">{edu.title}</h4>
+                      <h4 className="font-bold text-gray-900 text-base">
+                        {edu.title.includes(' — NÃO ESPECIALISTA') ? (
+                          <>
+                            {edu.title.replace(' — NÃO ESPECIALISTA', '')}
+                            <span className="block mt-1 text-lg md:text-xl font-extrabold uppercase tracking-wide text-red-700">NÃO ESPECIALISTA</span>
+                          </>
+                        ) : (
+                          edu.title
+                        )}
+                      </h4>
                       {edu.year && <span className="text-brand font-bold text-xs block mt-1">{edu.year}</span>}
                       {edu.institution && <p className="text-gray-500 text-sm mt-1">{edu.institution}</p>}
                       {edu.description && <p className="text-gray-500 text-sm mt-1 leading-relaxed">{edu.description}</p>}
