@@ -70,7 +70,7 @@ const GuidelineFirstTrimesterPage: React.FC<GuidelineFirstTrimesterPageProps> = 
             Entenda as recomendações oficiais da Associação Médica Brasileira (AMB) para exames de ultrassonografia realizados até a 13ª semana de gestação.
           </p>
           <p className="text-xs text-teal-200/50 mb-8 max-w-xl mx-auto">
-            Atendimento em Nova Andradina - MS, recebendo também pacientes de Batayporã, Ivinhema, Anaurilândia, Deodápolis, Angélica e Rosana (SP).
+            Atendimento em Nova Andradina - MS, recebendo também pacientes de Batayporã, Bataguassu, Taquarussu, Ivinhema, Anaurilândia, Deodápolis, Angélica e Rosana (SP).
           </p>
           <div className="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-ink-3 text-brand-pale text-xs font-bold tracking-wide">
             <Icons.BookOpen className="w-4 h-4 text-teal-300" />
@@ -207,7 +207,7 @@ const GuidelineFirstTrimesterPage: React.FC<GuidelineFirstTrimesterPageProps> = 
             <h3 className="font-serif font-semibold text-xl mb-6">Clínica Franco</h3>
             <p className="text-teal-50/70 text-xs leading-relaxed max-w-xs mb-4">
               Rua Melvin Jones, 1243 (Antigo Hospital Santa Helena, Sala 3)<br />Nova Andradina - MS
-              <br /><br />Atendemos também pacientes de Batayporã, Ivinhema, Anaurilândia, Angélica, Deodápolis e Rosana (SP).
+              <br /><br />Atendemos também pacientes de Batayporã, Bataguassu, Taquarussu, Ivinhema, Anaurilândia, Angélica, Deodápolis e Rosana (SP).
             </p>
             <a href="https://maps.app.goo.gl/aMkRNzPYtTe6jwQJ8" target="_blank" rel="noopener noreferrer" className="text-teal-300 hover:text-teal-400 font-semibold text-xs inline-flex items-center gap-1.5 transition-colors">
               Ver no Google Maps

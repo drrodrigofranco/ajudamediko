@@ -184,7 +184,7 @@ export const articlesData: OriginalArticle[] = [
       'Além da translucência nucal, o médico avalia o osso nasal, o fluxo de sangue no ducto venoso e procura malformações físicas que já podem ser vistas nessa fase. Com essas informações é feita uma triagem estatística dos riscos de alterações cromossômicas, como a síndrome de Down. É um exame de rastreamento: ele aponta quem precisa de mais investigação, e não substitui o morfológico do 2º trimestre, que avalia os órgãos do bebê em detalhe mais adiante.',
       'O exame não exige jejum. Beber de 2 a 3 copos de água cerca de 30 minutos antes ajuda, porque a bexiga cheia facilita a visualização pelo abdome. Em alguns casos o exame é complementado pela via transvaginal para ver detalhes com mais nitidez. Traga os exames anteriores da gestação.',
       'Na Clínica Franco, em Nova Andradina, não é preciso pedido médico para fazer o morfológico: você agenda direto pelo WhatsApp (67) 99844-6674. O exame dura em média 45 minutos, o laudo é entregue ao final, e as imagens são explicadas na própria sala. Veja os detalhes na página do [Ultrassom Morfológico do 1º Trimestre](/exame/morfologico1).',
-      'Recebemos gestantes de Nova Andradina e da região — Batayporã, Ivinhema, Anaurilândia, Deodápolis, Angélica e Rosana (SP). Atendemos de segunda a sábado, das 06h às 22h, na Rua Melvin Jones, 1243 - Centro.',
+      'Recebemos gestantes de Nova Andradina e da região — Batayporã, Bataguassu, Taquarussu, Ivinhema, Anaurilândia, Deodápolis, Angélica e Rosana (SP). Atendemos de segunda a sábado, das 06h às 22h, na Rua Melvin Jones, 1243 - Centro.',
     ],
     sectionHeadings: [
       'Quando agendar',
@@ -215,7 +215,7 @@ export const articlesData: OriginalArticle[] = [
       'Os dois exames usam o Doppler para avaliar o crescimento e a circulação. A diferença é que, no morfológico, a anatomia do bebê também é revista em detalhe. Ele complementa — e não substitui — o morfológico do 1º trimestre (11 semanas a 13 semanas e 6 dias) e o do 2º trimestre (20ª a 24ª semana).',
       'O exame não exige jejum. Comer algo doce cerca de 20 minutos antes costuma deixar o bebê mais ativo, o que ajuda a ver diferentes ângulos. Traga todos os ultrassons anteriores, principalmente os morfológicos de 1º e 2º trimestre, e a carteira de pré-natal.',
       'Na Clínica Franco, em Nova Andradina, não é preciso pedido médico: você agenda direto pelo WhatsApp (67) 99844-6674. O exame dura em média 60 minutos, o laudo é entregue ao final, e as imagens são explicadas na própria sala. Acompanhantes são bem-vindos. Veja os detalhes na página do [Ultrassom Morfológico do 3º Trimestre](/exame/morfologico3).',
-      'Recebemos gestantes de Nova Andradina e da região — Batayporã, Ivinhema, Anaurilândia, Deodápolis, Angélica e Rosana (SP). Atendemos de segunda a sábado, das 06h às 22h, na Rua Melvin Jones, 1243 - Centro.',
+      'Recebemos gestantes de Nova Andradina e da região — Batayporã, Bataguassu, Taquarussu, Ivinhema, Anaurilândia, Deodápolis, Angélica e Rosana (SP). Atendemos de segunda a sábado, das 06h às 22h, na Rua Melvin Jones, 1243 - Centro.',
     ],
     sectionHeadings: [
       'Quando agendar',
@@ -246,7 +246,7 @@ export const articlesData: OriginalArticle[] = [
       'Durante cerca de uma hora, o médico percorre o corpo do bebê com calma: o cérebro, o rosto, a coluna, o coração, os rins, o estômago, a bexiga, os braços, as pernas e os dedos. Também olha onde o cordão umbilical se liga ao bebê, onde a placenta está e mede o colo do útero, o que ajuda a avaliar o risco de parto prematuro. Ele é diferente do morfológico do 1º trimestre, feito entre 11 semanas e 13 semanas e 6 dias, que tem outro foco, como a translucência nucal. Os dois se complementam, e um não substitui o outro.',
       'O exame não exige jejum. Comer algo doce cerca de 20 minutos antes costuma deixar o bebê mais ativo, o que ajuda a ver diferentes ângulos. Traga todos os ultrassons anteriores, principalmente o morfológico do 1º trimestre, e a carteira de pré-natal. Se o bebê estiver de costas ou dormindo, o exame pode demorar um pouco mais.',
       'Na Clínica Franco, em Nova Andradina, não é preciso pedido médico para fazer o morfológico: você agenda direto pelo WhatsApp (67) 99844-6674. O laudo é entregue ao final do exame, e as imagens são explicadas na própria sala. Acompanhantes são bem-vindos. Veja os detalhes e o preparo na página do [Ultrassom Morfológico do 2º Trimestre](/exame/morfologico2).',
-      'Recebemos gestantes de Nova Andradina e da região — Batayporã, Ivinhema, Anaurilândia, Deodápolis, Angélica e Rosana (SP). Atendemos de segunda a sábado, das 06h às 22h, na Rua Melvin Jones, 1243 - Centro.',
+      'Recebemos gestantes de Nova Andradina e da região — Batayporã, Bataguassu, Taquarussu, Ivinhema, Anaurilândia, Deodápolis, Angélica e Rosana (SP). Atendemos de segunda a sábado, das 06h às 22h, na Rua Melvin Jones, 1243 - Centro.',
     ],
     sectionHeadings: [
       'Quando agendar',
@@ -276,7 +276,7 @@ export const articlesData: OriginalArticle[] = [
       'A Organização Mundial da Saúde recomenda, desde 2016, que toda gestante faça pelo menos um ultrassom antes da 24ª semana. Esse exame ajuda a estimar a idade gestacional com precisão, identificar gestações múltiplas e detectar malformações. A orientação foi reafirmada em 2022. Na prática clínica no Brasil, o calendário costuma ir além desse mínimo. Expliquei os exames, semana a semana, no artigo [Ultrassons na Gestação: quais são, quando fazer e o que avaliam](/blog/ultrassons-na-gestacao-quais-e-quando-fazer).',
       'O caminho começa pelo pré-natal na Unidade Básica de Saúde mais perto da sua casa. É o médico ou o enfermeiro que acompanha a gestação quem solicita os exames, e o agendamento passa pela regulação do município. Se tiver dificuldade para conseguir um exame indicado, procure a Secretaria Municipal de Saúde ou a Ouvidoria do SUS, pelo Disque Saúde 136.',
       'Aqui na Clínica Franco, em Nova Andradina, o atendimento é particular e por convênios (Prover Saúde, Oeste Saúde, MaterDei, PAX e AMENA). Não somos credenciados ao SUS. Realizamos os ultrassons do pré-natal, com laudo e conversa sobre os achados: [Ultrassom Obstétrico](/exame/obstetrico_sem_doppler), [Ultrassom Obstétrico com Doppler](/exame/obstetrico_doppler), [Ultrassom Transvaginal](/exame/transvaginal), [Ultrassom Morfológico do 1º Trimestre](/exame/morfologico1), [Ultrassom Morfológico do 2º Trimestre](/exame/morfologico2) e [Ecocardiograma Fetal](/exame/ecofetal).',
-      'Recebemos gestantes de Nova Andradina e da região — Batayporã, Ivinhema, Anaurilândia, Deodápolis, Angélica e Rosana (SP). O agendamento é feito pelo WhatsApp (67) 99844-6674.',
+      'Recebemos gestantes de Nova Andradina e da região — Batayporã, Bataguassu, Taquarussu, Ivinhema, Anaurilândia, Deodápolis, Angélica e Rosana (SP). O agendamento é feito pelo WhatsApp (67) 99844-6674.',
     ],
     sectionHeadings: [
       'A resposta curta',

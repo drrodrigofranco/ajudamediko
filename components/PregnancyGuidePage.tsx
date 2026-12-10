@@ -240,7 +240,7 @@ const PregnancyGuidePage: React.FC<PregnancyGuidePageProps> = ({ navigateTo }) =
             Dicas essenciais, cuidados recomendados a cada trimestre e o cronograma ideal de exames para uma gestação tranquila e saudável.
           </p>
           <p className="text-xs text-teal-200/50 mb-8 max-w-xl mx-auto">
-            Atendimento em Nova Andradina - MS, recebendo também gestantes de Batayporã, Ivinhema, Anaurilândia, Deodápolis, Angélica e Rosana (SP).
+            Atendimento em Nova Andradina - MS, recebendo também gestantes de Batayporã, Bataguassu, Taquarussu, Ivinhema, Anaurilândia, Deodápolis, Angélica e Rosana (SP).
           </p>
 
           {/* Trimester selection buttons */}
@@ -594,7 +594,7 @@ const PregnancyGuidePage: React.FC<PregnancyGuidePageProps> = ({ navigateTo }) =
             <h3 className="font-serif font-semibold text-xl mb-6">Clínica Franco</h3>
             <p className="text-teal-50/70 text-xs leading-relaxed max-w-xs mb-4">
               Rua Melvin Jones, 1243 (Antigo Hospital Santa Helena, Sala 3)<br />Nova Andradina - MS
-              <br /><br />Atendemos também pacientes de Batayporã, Ivinhema, Anaurilândia, Angélica, Deodápolis e Rosana (SP).
+              <br /><br />Atendemos também pacientes de Batayporã, Bataguassu, Taquarussu, Ivinhema, Anaurilândia, Angélica, Deodápolis e Rosana (SP).
             </p>
             <a href="https://maps.app.goo.gl/aMkRNzPYtTe6jwQJ8" target="_blank" rel="noopener noreferrer" className="text-teal-300 hover:text-teal-400 font-semibold text-xs inline-flex items-center gap-1.5 transition-colors">
               Ver no Google Maps

@@ -338,7 +338,7 @@ const ExamDetailPage: React.FC<ExamDetailPageProps> = ({ examId, navigateTo }) =
                 pelo WhatsApp (67) 99844-6674.
               </p>
               <p className="text-gray-600 text-sm leading-relaxed">
-                Recebemos pacientes de Nova Andradina e da região: Batayporã, Ivinhema, Anaurilândia,
+                Recebemos pacientes de Nova Andradina e da região: Batayporã, Bataguassu, Taquarussu, Ivinhema, Anaurilândia,
                 Deodápolis, Angélica e Rosana (SP).
               </p>
               <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm font-bold">
