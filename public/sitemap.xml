@@ -201,6 +201,24 @@
       <image:loc>https://ajudamediko.com.br/mulher-mae/telas/lembrete-de-remedio.webp</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://ajudamediko.com.br/calculadoras</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ajudamediko.com.br/calculadora-gestacional</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ajudamediko.com.br/calculadora-periodo-fertil</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <!-- Exames Dedicados -->
   <url>
     <loc>https://ajudamediko.com.br/exame/ecofetal</loc>

@@ -151,6 +151,7 @@ const Footer: React.FC = () => {
                     <li><a href="/exame/mapa" onClick={(e) => goTo(e, '/exame/mapa')} className="hover:text-teal-400 transition-colors">MAPA 24h</a></li>
                     <li><a href="/exame/eletrocardiograma" onClick={(e) => goTo(e, '/exame/eletrocardiograma')} className="hover:text-teal-400 transition-colors">Eletrocardiograma (ECG)</a></li>
                     <li><a href="/pericia-medica" onClick={(e) => goTo(e, '/pericia-medica')} className="hover:text-teal-400 transition-colors">Perícia Médica</a></li>
+                    <li><a href="/calculadoras" className="hover:text-teal-400 transition-colors">Calculadoras de gravidez e período fértil</a></li>
                     <li><a href="/mulher-mae" className="hover:text-teal-400 transition-colors">Aplicativo Mulher em Ciclos (controle menstrual, gestação e menopausa)</a></li>
                 </ul>
             </div>
