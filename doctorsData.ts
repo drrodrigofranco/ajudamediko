@@ -102,7 +102,7 @@ export const doctorsData: DoctorData[] = [
         year: '2002',
         institution: 'FIFASUL - Faculdades Integradas de Fátima do Sul - Fátima do Sul - MS',
       },
-      // Rodrigo pediu (28/11/2026) para tirar o "NÃO ESPECIALISTA" desta linha.
+      // Rodrigo pediu (10/12/2026) para manter a pós-graduação em Neurologia com "NÃO ESPECIALISTA".
       { title: '5 pós-graduações' },
     ],
     experience: [
@@ -202,7 +202,7 @@ export const doctorsData: DoctorData[] = [
         institution: 'Universidade do Oeste Paulista (UNOESTE) - Presidente Prudente - SP',
       },
       {
-        title: 'Pós-graduação (lato sensu)',
+        title: 'MÉDICO com pós-graduação em Neurologia — NÃO ESPECIALISTA',
       },
     ],
     experience: [
