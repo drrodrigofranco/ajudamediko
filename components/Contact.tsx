@@ -77,7 +77,7 @@ const Contact: React.FC<ContactProps> = ({
               <div className="bg-ink-3 p-3 rounded-lg h-fit"><Globe className="text-brand-pale" /></div>
               <div>
                 <h3 className="font-semibold mb-1 text-base">Região de Atendimento</h3>
-                <p className="text-xs text-white/70">Pacientes de Nova Andradina, Rosana (SP), Ivinhema, Anaurilândia, Batayporã, Deodápolis, Angélica e região.</p>
+                <p className="text-xs text-white/70">Pacientes de Nova Andradina, Rosana (SP), Ivinhema, Anaurilândia, Batayporã, Bataguassu, Taquarussu, Deodápolis, Angélica e região.</p>
               </div>
             </div>
           </div>

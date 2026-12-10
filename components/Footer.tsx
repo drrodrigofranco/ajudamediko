@@ -31,7 +31,7 @@ const Footer: React.FC = () => {
                     </div>
                 </div>
                  <p className="text-sm leading-relaxed mb-6">
-                    Exames de ultrassom (morfológico, Doppler e 3D) e consultas médicas em Nova Andradina, atendendo também pacientes de Batayporã, Ivinhema, Anaurilândia, Angélica, Deodápolis e Rosana (SP).
+                    Exames de ultrassom (morfológico, Doppler e 3D) e consultas médicas em Nova Andradina, atendendo também pacientes de Batayporã, Bataguassu, Taquarussu, Ivinhema, Anaurilândia, Angélica, Deodápolis e Rosana (SP).
                 </p>
                 <div className="flex gap-4">
                     <a href="https://www.instagram.com/clinicafrancoo/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Clínica Franco" className="bg-gray-800 p-3 rounded-full hover:bg-teal-600 hover:text-white transition-all">
