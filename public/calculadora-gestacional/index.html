@@ -309,5 +309,6 @@ document.getElementById('p-usg').addEventListener('submit',function(e){e.prevent
 document.getElementById('p-mes').addEventListener('submit',function(e){e.preventDefault();var w=parseInt(document.getElementById('mes-sem').value,10);
  if(isNaN(w)||w<0)return show('r-mes','<p class="err">Informe as semanas.</p>');show('r-mes','<p><strong class="big">'+sem(w)+'</strong> = '+mes(w)+' de gravidez.</p>');});
 </script>
+<script src="/favoritos.js" defer></script>
 </body>
 </html>
