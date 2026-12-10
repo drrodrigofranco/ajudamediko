@@ -115,7 +115,7 @@ const GestationalCalculator: React.FC = () => {
                     <Calculator className="w-6 h-6 text-teal-300" />
                     <h3 className="text-xl font-serif font-semibold">Calculadora Gestacional</h3>
                 </div>
-                <p className="text-teal-100 text-sm mt-1">Ferramenta de apoio para estimativa de idade gestacional.</p>
+                <p className="text-teal-100 text-sm mt-1">Ferramenta de apoio para estimativa de idade gestacional. Veja também a <a href="/calculadora-gestacional" className="underline">página da calculadora gestacional</a> e a <a href="/calculadora-periodo-fertil" className="underline">calculadora de período fértil</a>.</p>
             </div>
 
             {/* Tabs */}
