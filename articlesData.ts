@@ -144,7 +144,7 @@ export const articlesData: OriginalArticle[] = [
     authorCrm: 'CRM-MS 10087',
     publishedOn: '2026-12-03',
     relatedExamId: 'obstetrico_doppler',
-    seoTitle: 'Ultrassom com Doppler na gestação: quando fazer',
+    seoTitle: 'Ultrassom com Doppler em Nova Andradina: quando fazer',
     seoDescription: 'Quando fazer o ultrassom obstétrico com Doppler, o que ele avalia e o que levar no dia. Atendimento na Clínica Franco, em Nova Andradina - MS.',
     body: [
       'Em geral, o ultrassom obstétrico com Doppler é solicitado a partir da 28ª semana de gestação, já no terceiro trimestre. Ele também pode ser feito antes, quando o médico do pré-natal vê uma indicação específica. Se você está chegando a essa fase, vale conversar na próxima consulta sobre o momento do seu exame e já deixar o horário reservado. Para saber em que semana você está, a data do primeiro ultrassom da gestação costuma ser a referência mais confiável.',
@@ -175,7 +175,7 @@ export const articlesData: OriginalArticle[] = [
     authorCrm: 'CRM-MS 10087',
     publishedOn: '2026-12-03',
     relatedExamId: 'morfologico1',
-    seoTitle: 'Morfológico do 1º trimestre: quando agendar',
+    seoTitle: 'Morfológico 1º trimestre em Nova Andradina: quando',
     seoDescription: 'Quando marcar o ultrassom morfológico do 1º trimestre, o que ele avalia e como se preparar. Exame em Nova Andradina - MS, sem pedido médico.',
     body: [
       'A resposta curta: o morfológico do 1º trimestre deve ser feito entre 11 semanas e 13 semanas e 6 dias de gestação. É uma janela de menos de três semanas. Por isso, o melhor é agendar assim que você estiver chegando na 11ª semana, para ter folga caso a agenda tenha alguns dias de espera.',
@@ -206,7 +206,7 @@ export const articlesData: OriginalArticle[] = [
     authorCrm: 'CRM-MS 10087',
     publishedOn: '2026-12-03',
     relatedExamId: 'morfologico3',
-    seoTitle: 'Morfológico do 3º trimestre: quando agendar',
+    seoTitle: 'Morfológico 3º trimestre em Nova Andradina: quando',
     seoDescription: 'Quando marcar o ultrassom morfológico do 3º trimestre, com Doppler, o que ele avalia e o que levar. Exame em Nova Andradina - MS, sem pedido médico.',
     body: [
       'A resposta curta: o morfológico do 3º trimestre é feito entre a 28ª e a 36ª semana de gestação. É uma janela mais larga que a dos outros morfológicos, e o momento exato dentro dela pode ser combinado com o médico que acompanha o seu pré-natal.',
@@ -237,7 +237,7 @@ export const articlesData: OriginalArticle[] = [
     authorCrm: 'CRM-MS 10087',
     publishedOn: '2026-12-03',
     relatedExamId: 'morfologico2',
-    seoTitle: 'Morfológico do 2º trimestre: quando agendar',
+    seoTitle: 'Morfológico 2º trimestre em Nova Andradina: quando',
     seoDescription: 'Quando marcar o ultrassom morfológico do 2º trimestre, o que ele avalia e o que levar no dia. Exame em Nova Andradina - MS, sem pedido médico.',
     body: [
       'A resposta curta: o morfológico do 2º trimestre deve ser feito entre a 20ª e a 24ª semana de gestação. Na prática, o melhor é agendar quando você estiver chegando na 19ª ou 20ª semana. Assim, mesmo que a agenda tenha alguns dias de espera, o exame ainda cai dentro da janela.',
@@ -352,7 +352,8 @@ export const articlesData: OriginalArticle[] = [
   },
   {
     id: 'ecocardiograma-fetal-quando-fazer',
-    seoTitle: 'Ecocardiograma Fetal: quando e por que fazer',
+    seoTitle: 'Ecocardiograma Fetal em Nova Andradina: quando fazer',
+    seoDescription: 'Quando fazer o ecocardiograma fetal, o que ele avalia e como é o exame. Atendimento na Clínica Franco, em Nova Andradina - MS.',
     title: 'Ecocardiograma Fetal: quando e por que fazer',
     authorName: 'Dr. Rodrigo Franco',
     authorCrm: 'CRM-MS 10087',
@@ -380,7 +381,8 @@ export const articlesData: OriginalArticle[] = [
   },
   {
     id: 'translucencia-nucal-o-que-e',
-    seoTitle: 'Translucência Nucal: o que é e quando fazer | Clínica Franco',
+    seoTitle: 'Translucência Nucal em Nova Andradina: o que é',
+    seoDescription: 'O que é a translucência nucal, quando é medida no 1º trimestre e o que o resultado indica. Exame na Clínica Franco, em Nova Andradina - MS.',
     title: 'Translucência Nucal: o que é e por que é medida no 1º trimestre',
     authorName: 'Dr. Rodrigo Franco',
     authorCrm: 'CRM-MS 10087',
@@ -434,7 +436,8 @@ export const articlesData: OriginalArticle[] = [
   },
   {
     id: 'ultrassons-na-gestacao-quais-e-quando-fazer',
-    seoTitle: 'Ultrassons na Gestação: quais fazer e quando',
+    seoTitle: 'Ultrassons na Gestação em Nova Andradina: quais fazer',
+    seoDescription: 'Quais ultrassons fazer na gestação, quando fazer cada um e o que avaliam. Exames na Clínica Franco, em Nova Andradina - MS.',
     title: 'Ultrassons na Gestação: quais são, quando fazer e o que avaliam',
     authorName: 'Dr. Rodrigo Franco',
     authorCrm: 'CRM-MS 10087',

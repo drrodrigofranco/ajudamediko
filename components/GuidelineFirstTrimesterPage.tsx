@@ -10,7 +10,7 @@ interface GuidelineFirstTrimesterPageProps {
 
 const GuidelineFirstTrimesterPage: React.FC<GuidelineFirstTrimesterPageProps> = ({ navigateTo }) => {
   useSEO({
-    title: 'Diretriz AMB: Ultrassom no 1º Trimestre | Clínica Franco',
+    title: 'Ultrassom no 1º Trimestre em Nova Andradina: Diretriz AMB',
     description: 'Recomendações oficiais da AMB para ultrassonografia até a 13ª semana de gestação, com a Clínica Franco em Nova Andradina - MS.',
     path: '/diretriz-primeiro-trimestre',
   });
@@ -64,7 +64,7 @@ const GuidelineFirstTrimesterPage: React.FC<GuidelineFirstTrimesterPageProps> = 
             Voltar para o Comparativo
           </a>
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-serif font-semibold leading-tight mb-8">
-            Diretriz AMB: Ultrassom no 1º Trimestre
+            Ultrassom no 1º Trimestre em Nova Andradina: Diretriz AMB
           </h1>
           <p className="text-lg text-teal-50/80 mb-4 leading-relaxed max-w-2xl mx-auto">
             Entenda as recomendações oficiais da Associação Médica Brasileira (AMB) para exames de ultrassonografia realizados até a 13ª semana de gestação.

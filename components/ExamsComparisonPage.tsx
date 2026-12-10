@@ -10,7 +10,7 @@ interface ExamsComparisonPageProps {
 
 const ExamsComparisonPage: React.FC<ExamsComparisonPageProps> = ({ navigateTo }) => {
   useSEO({
-    title: 'Ultrassom, Raio-X ou Tomografia: Qual a Diferença?',
+    title: 'Ultrassom, Raio-X ou Tomografia: Diferença | Nova Andradina',
     description: 'Qual a diferença entre ultrassom, raio-x e tomografia? Entenda como cada exame funciona e quando é indicado, na Clínica Franco em Nova Andradina - MS.',
     path: '/entenda-exames',
   });
@@ -63,7 +63,7 @@ const ExamsComparisonPage: React.FC<ExamsComparisonPageProps> = ({ navigateTo })
             Voltar para a Home
           </a>
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-serif font-semibold leading-tight mb-8">
-            Qual a Diferença entre Ultrassom, Raio-X e Tomografia?
+            Ultrassom, Raio-X e Tomografia: qual a diferença? Exames em Nova Andradina
           </h1>
           <p className="text-lg text-teal-50/80 mb-4 leading-relaxed max-w-2xl mx-auto">
             Ultrassom, Raio-X, Tomografia Computadorizada e Ressonância Magnética. Descubra como cada tecnologia funciona e quando cada uma é indicada.
