@@ -106,7 +106,7 @@ const TeamPage: React.FC<TeamPageProps> = ({ navigateTo }) => {
                 </div>
                 <h2 className="text-xl font-serif font-semibold text-ink mb-1">{doctor.name}</h2>
                 <p className="text-brand-hover font-bold tracking-wide text-xs mb-1">{doctor.crm} · {doctorTitle(doctor)}</p>
-                <p className="text-gray-400 text-xs font-semibold tracking-wide mb-4">{doctor.specialtyLabel}</p>
+                <p className="text-gray-400 text-xs font-semibold tracking-wide mb-4">{doctor.specialtyLabel}{doctor.areaAtuacao ? ` · ${doctor.areaAtuacao}` : ''}</p>
                 <p className={`text-gray-500 text-sm leading-relaxed mb-6${doctor.featuredPhoto ? ' max-w-xl' : ''}`}>
                   {doctor.shortBio}
                 </p>

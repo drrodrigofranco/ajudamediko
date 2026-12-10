@@ -37,6 +37,12 @@ export interface DoctorData {
   shortBio: string;
   longBio: string[];
   specialtyLabel: string;
+  // Texto livre curto mostrado logo depois do tipo de atendimento (specialtyLabel), ex.:
+  // "atendimento a crianças e adolescentes". Opcional. Como ninguém na clínica tem RQE (CFM),
+  // descreva o público/tipo de atendimento e não use nome de especialidade como atuação.
+  areaAtuacao?: string;
+  // Texto livre sobre o médico, mostrado na página dele (/medico/:id). Opcional.
+  observacao?: string;
   education: DoctorEducationItem[];
   experience: DoctorExperienceGroup[];
   procedures?: string[];

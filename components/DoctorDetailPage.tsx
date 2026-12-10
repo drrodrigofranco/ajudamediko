@@ -155,6 +155,9 @@ const DoctorDetailPage: React.FC<DoctorDetailPageProps> = ({ doctorId, navigateT
                 {doctor.longBio.map((paragraph, i) => (
                   <p key={i} className="text-gray-600 text-sm leading-relaxed">{paragraph}</p>
                 ))}
+                {doctor.observacao && (
+                  <p className="text-gray-600 text-sm leading-relaxed">{doctor.observacao}</p>
+                )}
               </div>
 
               <hr className="border-gray-200" />
@@ -237,7 +240,7 @@ const DoctorDetailPage: React.FC<DoctorDetailPageProps> = ({ doctorId, navigateT
                   </div>
                   <div>
                     <h4 className="text-xs tracking-wide text-teal-300 font-bold">Atendimento</h4>
-                    <p className="font-bold text-sm">{doctor.specialtyLabel}</p>
+                    <p className="font-bold text-sm">{doctor.specialtyLabel}{doctor.areaAtuacao ? ` · ${doctor.areaAtuacao}` : ''}</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-4">

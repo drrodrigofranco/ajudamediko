@@ -51,7 +51,7 @@ const Curriculum: React.FC<CurriculumProps> = ({ navigateTo }) => {
                 <div className="text-center md:text-left">
                   <h3 className="text-3xl md:text-4xl font-serif font-semibold text-ink mb-2">{doctor.name}</h3>
                   <p className="text-brand-hover font-semibold text-sm tracking-wide mb-1">{doctor.crm} · {doctorTitle(doctor)}</p>
-                  <p className="text-gray-700 font-medium text-sm mb-4">{doctor.specialtyLabel}</p>
+                  <p className="text-gray-700 font-medium text-sm mb-4">{doctor.specialtyLabel}{doctor.areaAtuacao ? ` · ${doctor.areaAtuacao}` : ''}</p>
                   <p className="text-gray-600 max-w-xl leading-relaxed">
                     {doctor.shortBio}
                   </p>
