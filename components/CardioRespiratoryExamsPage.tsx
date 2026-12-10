@@ -69,8 +69,8 @@ const CardioRespiratoryExamsPage: React.FC<CardioRespiratoryExamsPageProps> = ({
       ],
       faqs: [
         {
-          q: "Por que o MAPA é melhor que medir a pressão na farmácia?",
-          a: "Uma única medição de pressão isolada sofre influência de fatores como estresse momentâneo (síndrome do jaleco branco). O MAPA avalia dezenas de medições nas atividades de rotina e durante o sono, dando um diagnóstico preciso."
+          q: "Qual a diferença entre o MAPA e medir a pressão na farmácia?",
+          a: "Uma única medição de pressão isolada sofre influência de fatores como estresse momentâneo (síndrome do jaleco branco). O MAPA avalia dezenas de medições nas atividades de rotina e durante o sono, dando uma visão mais completa do comportamento da pressão."
         },
         {
           q: "O aparelho machuca?",
@@ -85,7 +85,7 @@ const CardioRespiratoryExamsPage: React.FC<CardioRespiratoryExamsPageProps> = ({
     espirometria: {
       title: "Espirometria",
       subtitle: "Prova de Função Pulmonar",
-      desc: "Conhecido como teste do sopro, a espirometria é um exame pulmonar rápido e preciso que avalia a quantidade de ar que uma pessoa consegue inspirar e expirar e a velocidade com que realiza esses sopros.",
+      desc: "Conhecido como teste do sopro, a espirometria é um exame pulmonar rápido que avalia a quantidade de ar que uma pessoa consegue inspirar e expirar e a velocidade com que realiza esses sopros.",
       purpose: "Diagnosticar e acompanhar o tratamento de doenças obstrutivas ou restritivas como asma, bronquite crônica, enfisema pulmonar (DPOC), fibrose pulmonar e realizar exames de risco cirúrgico pré-operatório.",
       duration: "20 a 30 minutos",
       preparations: [

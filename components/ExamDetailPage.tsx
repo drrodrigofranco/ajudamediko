@@ -467,7 +467,7 @@ const ExamDetailPage: React.FC<ExamDetailPageProps> = ({ examId, navigateTo }) =
                 Convênios Aceitos
               </h3>
               <p className="text-xs text-gray-500 leading-relaxed mb-3">
-                Atendemos particular e os seguintes convênios/planos de desconto:
+                Atendemos particular e os seguintes convênios/planos:
               </p>
               <div className="flex flex-wrap gap-2">
                 {['Prover Saúde', 'Oeste Saúde', 'MaterDei', 'PAX', 'AMENA'].map((nome) => (

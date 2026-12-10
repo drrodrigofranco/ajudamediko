@@ -60,7 +60,7 @@ export const examsData: ExamData[] = [
       },
       {
         question: 'O ecocardiograma fetal oferece riscos ao bebê?',
-        answer: 'Não. Assim como a ultrassonografia obstétrica convencional, o ecocardiograma utiliza ondas sonoras de alta frequência (ultrassom) e é totalmente isento de radiação, não apresentando qualquer risco para a mãe ou para o bebê.'
+        answer: 'Não. Assim como a ultrassonografia obstétrica convencional, o ecocardiograma utiliza ondas sonoras de alta frequência (ultrassom) não usa radiação e é considerado seguro na gestação.'
       },
       {
         question: 'Aceitam convênios para este exame?',
@@ -170,7 +170,7 @@ export const examsData: ExamData[] = [
       },
       {
         question: 'O exame consegue identificar o sexo do bebê?',
-        answer: 'Sim, dependendo da posição do bebê e da idade gestacional (geralmente a partir da 16ª semana de gestação com alta precisão).'
+        answer: 'Sim, dependendo da posição do bebê e da idade gestacional (geralmente a partir da 16ª semana de gestação).'
       },
       {
         question: 'Este exame detecta malformações?',
@@ -502,8 +502,8 @@ export const examsData: ExamData[] = [
     name: 'Ultrassom Transvaginal',
     searchName: 'o ultrassom transvaginal',
     reviewedOn: '2026-10-08',
-    shortDesc: 'Exame ginecológico interno de alta resolução.',
-    longDesc: 'O ultrassom transvaginal é o exame ginecológico interno mais preciso para a avaliação do útero e ovários. O transdutor fica muito próximo dos órgãos, proporcionando imagens de excelente nitidez e resolução.',
+    shortDesc: 'Exame ginecológico por via interna.',
+    longDesc: 'O ultrassom transvaginal permite avaliar o útero e os ovários de perto. O transdutor fica próximo dos órgãos, proporcionando imagens detalhadas.',
     iconName: 'ScanLine',
     preparation: [
       'Não exige jejum.',
@@ -661,7 +661,7 @@ export const examsData: ExamData[] = [
       },
       {
         question: 'Posso fazer o exame grávida ou amamentando?',
-        answer: 'Sim, o ultrassom é totalmente seguro na gestação e lactação, sendo a primeira escolha para investigar alterações mamárias nesses períodos.'
+        answer: 'Sim, o ultrassom é considerado seguro na gestação e lactação, sendo uma boa opção para investigar alterações mamárias nesses períodos.'
       }
     ]
   },
@@ -990,7 +990,7 @@ export const examsData: ExamData[] = [
     name: 'Eletrocardiograma (ECG)',
     searchName: 'o eletrocardiograma (ECG)',
     reviewedOn: '2026-10-08',
-    shortDesc: 'Registro rápido e indolor da atividade elétrica do coração em repouso.',
+    shortDesc: 'Registro rápido da atividade elétrica do coração em repouso.',
     longDesc: 'O eletrocardiograma (ECG) convencional registra, em poucos minutos, a atividade elétrica do coração em repouso por meio de eletrodos colados na pele. É um exame diferente do Holter 24h: enquanto o Holter monitora continuamente por um dia inteiro, o ECG captura um retrato pontual do ritmo cardíaco no momento do exame.',
     iconName: 'Activity',
     preparation: [
@@ -1007,7 +1007,7 @@ export const examsData: ExamData[] = [
     faqs: [
       {
         question: 'O ECG dói ou dá choque?',
-        answer: 'Não. O eletrocardiograma apenas registra a atividade elétrica que o próprio coração já produz — não aplica nenhuma corrente elétrica no paciente. É totalmente indolor.'
+        answer: 'Não. O eletrocardiograma apenas registra a atividade elétrica que o próprio coração já produz — não aplica nenhuma corrente elétrica no paciente. Em geral não causa dor.'
       },
       {
         question: 'Qual a diferença entre o ECG e o Holter 24h?',

@@ -45,7 +45,7 @@ const PregnancyGuidePage: React.FC<PregnancyGuidePageProps> = ({ navigateTo }) =
         },
         {
           title: "Ultrassom Inicial (Datador)",
-          text: "Realizado por via transvaginal entre a 6ª e 9ª semana para confirmar a viabilidade gestacional, batimentos cardíacos fetais e datar com máxima precisão a Idade Gestacional (IG)."
+          text: "Realizado por via transvaginal entre a 6ª e 9ª semana para confirmar a viabilidade gestacional, batimentos cardíacos fetais e datar a Idade Gestacional (IG)."
         },
         {
           title: "Ultrassom Morfológico de 1º Trimestre",
@@ -456,7 +456,7 @@ const PregnancyGuidePage: React.FC<PregnancyGuidePageProps> = ({ navigateTo }) =
           <div className="text-center mb-16">
             <h2 className="text-3xl font-serif font-semibold text-ink mb-4">Dicas de Ouro para a Saúde da Mãe e do Bebê</h2>
             <p className="text-gray-500 text-sm max-w-2xl mx-auto text-center leading-relaxed">
-              Conselhos fundamentais recomendados por médicos obstetras para garantir bem-estar e segurança nos 9 meses de gestação.
+              Conselhos fundamentais recomendados por médicos obstetras para contribuir com o bem-estar e a segurança nos 9 meses de gestação.
             </p>
           </div>
 
@@ -497,7 +497,7 @@ const PregnancyGuidePage: React.FC<PregnancyGuidePageProps> = ({ navigateTo }) =
               </div>
               <h4 className="font-bold text-sm text-ink mb-2">Calendário de Vacinas</h4>
               <p className="text-xs text-gray-500 leading-relaxed">
-                Garanta a proteção do seu bebê ainda no útero mantendo as vacinas em dia: Influenza (qualquer período), dTpa (coqueluche, tétano e difteria) a partir da 20ª semana, e Hepatite B.
+                Ajude a proteger seu bebê ainda no útero mantendo as vacinas em dia: Influenza (qualquer período), dTpa (coqueluche, tétano e difteria) a partir da 20ª semana, e Hepatite B.
               </p>
             </div>
           </div>

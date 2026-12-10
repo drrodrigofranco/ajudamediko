@@ -5,10 +5,6 @@ import { Tag } from 'lucide-react';
 const Partners: React.FC = () => {
   const partners = [
     {
-      name: 'Planos de Descontos',
-      isCustom: true,
-    },
-    {
       name: 'Prover Saúde',
       logo: '/images/logo-prover-saude.png',
     },

@@ -1,3 +1,4 @@
+import { TECHNICAL_DIRECTOR_LINE } from '../doctorsData';
 import React from 'react';
 import LogoMark from './LogoMark';
 import * as Icons from 'lucide-react';
@@ -200,6 +201,7 @@ const ArticleDetailPage: React.FC<ArticleDetailPageProps> = ({ articleId, naviga
       <footer className="bg-ink text-white pt-16 pb-12 border-t border-teal-500/10 mt-auto">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-teal-500/10 pt-8 text-center text-[10px] text-teal-50/40">
           <p>&copy; {new Date().getFullYear()} Clínica Franco. Todos os direitos reservados. Este conteúdo é educativo e não substitui consulta médica.</p>
+          <p className="mt-1">{TECHNICAL_DIRECTOR_LINE}</p>
         </div>
       </footer>
     </div>

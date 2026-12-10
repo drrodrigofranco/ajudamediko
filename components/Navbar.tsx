@@ -93,7 +93,7 @@ const Navbar: React.FC<NavbarProps> = ({
           </p>
           <div className="col-span-3 row-start-2 mt-2 md:mt-0 md:col-span-1 md:col-start-2 flex flex-col gap-0.5">
             <span className="text-[11px] md:text-xs font-medium text-gray-600 leading-snug">
-              Dr. Rodrigo (CRM 10087) | Dr. Lucas (CRM 7462) | Dr. Guilherme (CRM 6347) | Dr. Tiago (CRM 16149) | Dra. Giovanna (CRM 14686)
+              Dr. Rodrigo (CRM-MS 10087) | Dr. Lucas (CRM-MS 7462) | Dr. Guilherme (CRM-MS 6347) | Dr. Tiago (CRM-MS 16149) | Dra. Giovanna (CRM-MS 14686) — MÉDICOS
             </span>
             <span className="text-[10px] md:text-[11px] text-gray-600 font-medium tracking-wide leading-snug">
               ULTRASSOM MORFOLÓGICO, DOPPLER E 3D, EXAMES CARDIORRESPIRATÓRIOS E CONSULTAS MÉDICAS
