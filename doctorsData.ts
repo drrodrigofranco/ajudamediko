@@ -33,7 +33,7 @@ export interface DoctorData {
   // Foto em tamanho maior (retrato) na página do médico e cartão em destaque,
   // ocupando a largura toda, em /equipe. Pedido do Dr. Rodrigo para o perfil dele.
   featuredPhoto?: boolean;
-  iconName: 'HeartPulse' | 'Stethoscope' | 'Brain' | 'Baby' | 'Sparkles';
+  iconName: 'Stethoscope' | 'Stethoscope' | 'Brain' | 'Baby' | 'Sparkles';
   shortBio: string;
   longBio: string[];
   specialtyLabel: string;
@@ -73,7 +73,7 @@ export const doctorsData: DoctorData[] = [
     photoHeight: 599,
     photoObjectPosition: 'top',
     featuredPhoto: true,
-    iconName: 'HeartPulse',
+    iconName: 'Stethoscope',
     specialtyLabel: 'Exames de ultrassonografia (ultrassom), clínica geral e perícias médicas judiciais',
     medicalSpecialty: ['Ultrassonografia', 'Perícia Médica'],
     jsonLdDescription: 'Ultrassonografia Diagnóstica e Perícia Médica',
@@ -186,13 +186,13 @@ export const doctorsData: DoctorData[] = [
     photo: '/images/dr-guilherme-zandona.jpg',
     photoWidth: 450,
     photoHeight: 600,
-    iconName: 'Brain',
+    iconName: 'Stethoscope',
     specialtyLabel: 'Clínica geral e urgência',
     seoTitle: 'Dr. Guilherme Zandoná - Clínico geral em Nova Andradina',
     seoDescription: 'Consulta de clínica geral em Nova Andradina - MS com o Dr. Guilherme Henrique Zandoná (CRM-MS 6347), médico com experiência em urgência e emergência.',
     medicalSpecialty: 'Neurologia',
     jsonLdDescription: 'Clínica Médica e Neurologia',
-    shortBio: 'Médico com atuação em clínica geral e experiência em urgência e emergência em Nova Andradina e região.',
+    shortBio: 'Médico formado pela Universidade do Oeste Paulista (UNOESTE), com atuação em clínica geral e experiência em urgência e emergência em Nova Andradina e região. Atuou no Hospital Regional de Nova Andradina entre 2018 e 2024.',
     longBio: [
       'Médico formado pela Universidade do Oeste Paulista (UNOESTE). Atuou no Departamento de Clínica Médica do Hospital Regional de Nova Andradina entre 2018 e 2024, e atende atualmente no Pronto Socorro do Hospital Cassems, além da Policlínica Amena.',
     ],
@@ -202,7 +202,7 @@ export const doctorsData: DoctorData[] = [
         institution: 'Universidade do Oeste Paulista (UNOESTE) - Presidente Prudente - SP',
       },
       {
-        title: 'MÉDICO com pós-graduação em Neurologia — NÃO ESPECIALISTA',
+        title: 'Pós-graduação (lato sensu)',
       },
     ],
     experience: [
@@ -226,7 +226,7 @@ export const doctorsData: DoctorData[] = [
     photoWidth: 900,
     photoHeight: 1600,
     photoObjectPosition: 'top',
-    iconName: 'Baby',
+    iconName: 'Stethoscope',
     specialtyLabel: 'Clínica geral: atendimento a crianças e adolescentes',
     medicalSpecialty: 'Pediatria',
     jsonLdDescription: 'Pediatria Clínica',
@@ -265,7 +265,7 @@ export const doctorsData: DoctorData[] = [
     photoWidth: 669,
     photoHeight: 1115,
     photoObjectPosition: 'top',
-    iconName: 'Sparkles',
+    iconName: 'Stethoscope',
     specialtyLabel: 'Clínica geral e pequenos procedimentos',
     jsonLdDescription: 'Atendimento Clínico à Saúde da Pele, Cabelos e Unhas',
     shortBio: 'Atendimento clínico individualizado, com foco em prevenção, diagnóstico e acompanhamento, e realização de pequenos procedimentos ambulatoriais.',
