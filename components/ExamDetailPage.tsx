@@ -93,7 +93,15 @@ const ExamDetailPage: React.FC<ExamDetailPageProps> = ({ examId, navigateTo }) =
   useSEO({
     title: examTitle,
     description: exam
-      ? `${exam.shortDesc} Agende seu ${exam.name} em Nova Andradina - MS com a Clínica Franco.`.slice(0, 160)
+      ? (() => {
+          const tail = ` Agende seu ${exam.name} em Nova Andradina - MS com a Clínica Franco.`;
+          const room = 160 - tail.length;
+          // Corta a descricao curta (nao a parte com a cidade), para o local nunca sumir.
+          const head = exam.shortDesc.length <= room
+            ? exam.shortDesc
+            : exam.shortDesc.slice(0, Math.max(0, room - 1)).replace(/\s+\S*$/, '') + '…';
+          return room > 20 ? head + tail : `${exam.name} em Nova Andradina - MS. Agende com a Clínica Franco.`;
+        })()
       : 'Exame não encontrado. Veja todos os exames disponíveis na Clínica Franco em Nova Andradina - MS.',
     path: `/exame/${examId}`,
     image: exam ? `https://ajudamediko.com.br${exam.imageUrl}` : undefined,

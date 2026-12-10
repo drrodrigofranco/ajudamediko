@@ -157,7 +157,7 @@ const CardioRespiratoryExamsPage: React.FC<CardioRespiratoryExamsPageProps> = ({
             Voltar para a Home
           </a>
           <h1 className="text-4xl sm:text-5xl font-serif font-semibold leading-tight mb-6">
-            Exames Cardiorrespiratórios
+            Exames Cardiorrespiratórios em Nova Andradina
           </h1>
           <p className="text-base text-teal-50/80 mb-4 leading-relaxed max-w-2xl mx-auto">
             Além do ultrassom, também realizamos exames para avaliar a função pulmonar, pressão arterial de 24h e ritmos elétricos do coração.
