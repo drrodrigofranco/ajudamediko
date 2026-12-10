@@ -20,6 +20,15 @@ const ArticleDetailPage: React.FC<ArticleDetailPageProps> = ({ articleId, naviga
   const article = articlesData.find(a => a.id === articleId);
   const relatedExam = article?.relatedExamId ? examsData.find(e => e.id === article.relatedExamId) : undefined;
 
+  // Artigos do aplicativo sao nacionais: tira os metadados de local (cidade/coordenadas)
+  // que o index.html poe em todas as paginas, e devolve ao sair da pagina.
+  React.useEffect(() => {
+    if (!articleId.startsWith('aplicativo-')) return;
+    const removed = Array.from(document.head.querySelectorAll('meta[name^="geo."], meta[name="ICBM"]'));
+    removed.forEach(m => m.remove());
+    return () => { removed.forEach(m => document.head.appendChild(m)); };
+  }, [articleId]);
+
   useSEO({
     title: article
       ? article.seoTitle || `${article.title} | Clínica Franco`
