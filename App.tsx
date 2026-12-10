@@ -8,6 +8,7 @@ import Partners from './components/Partners';
 import Services from './components/Services';
 import MapModal from './components/MapModal';
 import ExamsDrawer from './components/ExamsDrawer';
+import { Calculator, ArrowRight } from 'lucide-react';
 import { useSEO } from './hooks/useSEO';
 import { ultrasoundExams } from './ultrasoundExamsData';
 import { articlesData } from './articlesData';
@@ -32,7 +33,6 @@ const PericiaMedicaPage = lazy(() => import('./components/PericiaMedicaPage'));
 // no mesmo chunk da Home, mesmo as que o usuario so ve depois de rolar a pagina).
 // Separando em chunks proprios, o JS que precisa rodar ate a Home ficar interativa
 // (LCP/TTI) diminui - o navegador so busca esses chunks depois do essencial.
-const GestationalCalculator = lazy(() => import('./components/GestationalCalculator'));
 const Curriculum = lazy(() => import('./components/Curriculum'));
 const FAQ = lazy(() => import('./components/FAQ'));
 const HealthNewsWidget = lazy(() => import('./components/HealthNewsWidget'));
@@ -345,9 +345,25 @@ const App: React.FC = () => {
 
                 <section id="calculadoras" className="py-24 bg-gray-50 scroll-mt-24">
                     <div className="max-w-4xl mx-auto px-4">
-                        <Suspense fallback={null}>
-                            <GestationalCalculator />
-                        </Suspense>
+                        <a
+                            href="/calculadoras"
+                            className="group block bg-white rounded-lg border border-teal-100 overflow-hidden shadow-sm hover:shadow-md transition-shadow"
+                        >
+                            <div className="bg-teal-700 p-6 text-white">
+                                <div className="flex items-center gap-3">
+                                    <Calculator className="w-6 h-6 text-teal-300" />
+                                    <h3 className="text-xl font-serif font-semibold">Calculadoras de gravidez e período fértil</h3>
+                                </div>
+                                <p className="text-teal-100 text-sm mt-1">Idade gestacional, data provável do parto, período fértil e ovulação. Grátis e em português.</p>
+                            </div>
+                            <div className="p-6 flex items-center justify-between gap-4">
+                                <p className="text-gray-600 text-sm">Escolha a calculadora, preencha os dados e veja o resultado na hora.</p>
+                                <span className="inline-flex items-center gap-2 bg-teal-700 group-hover:bg-teal-800 text-white text-sm font-bold px-5 py-3 rounded-md whitespace-nowrap transition-colors">
+                                    Abrir as calculadoras
+                                    <ArrowRight className="w-4 h-4" />
+                                </span>
+                            </div>
+                        </a>
                     </div>
                 </section>
 
