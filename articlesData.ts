@@ -444,7 +444,7 @@ export const articlesData: OriginalArticle[] = [
     publishedOn: '2026-08-23',
     relatedExamId: 'obstetrico_doppler',
     body: [
-      'Veja quais ultrassons são feitos durante a gestação, quando fazer cada um e o que avaliam — do exame inicial ao Doppler do terceiro trimestre. Cada exame tem uma janela ideal, e fazer no momento certo é o que garante seu valor diagnóstico. Veja abaixo o calendário na ordem em que costuma acontecer.',
+      'Veja quais ultrassons são feitos durante a gestação, quando fazer cada um e o que avaliam — do exame inicial ao Doppler do terceiro trimestre. Cada exame tem uma janela ideal, e fazer no momento certo é o que preserva seu valor diagnóstico. Veja abaixo o calendário na ordem em que costuma acontecer.',
       'O primeiro é o Ultrassom Inicial (Datador), feito por via transvaginal entre a 6ª e a 9ª semana. Ele confirma que a gravidez está implantada no útero, verifica os batimentos cardíacos fetais e data com a maior precisão possível a idade gestacional — referência usada para todo o resto do pré-natal.',
       'Entre a 11ª e a 13ª semana e 6 dias vem o [Ultrassom Morfológico de 1º Trimestre](/exame/morfologico1), um dos mais importantes da gestação. Ele mede a translucência nucal, avalia a presença do osso nasal e o fluxo do ducto venoso, permitindo o rastreamento precoce de síndromes genéticas (como a Síndrome de Down) e de malformações.',
       'Da 20ª à 24ª semana é feito o [Ultrassom Morfológico de 2º Trimestre](/exame/morfologico2), que mapeia detalhadamente a anatomia do bebê — órgãos, membros, placenta e quantidade de líquido amniótico — em busca de alterações estruturais.',
@@ -463,21 +463,21 @@ export const articlesData: OriginalArticle[] = [
   },
   {
     id: 'sinais-de-alerta-na-infancia-quando-procurar-o-pediatra',
-    seoTitle: 'Sinais de Alerta na Infância: Quando ir ao Pediatra',
-    title: 'Sinais de Alerta na Infância: Quando Levar Seu Filho ao Pediatra',
+    seoTitle: 'Sinais de Alerta na Infância: Quando ir ao Médico',
+    title: 'Sinais de Alerta na Infância: Quando Levar Seu Filho ao Médico',
     authorName: 'Dr. Tiago Dantas Wizenfad',
     authorCrm: 'CRM-MS 16149',
     publishedOn: '2026-09-04',
     body: [
-      'Algumas situações merecem uma consulta pediátrica sem demora: febre em recém-nascidos e bebês pequenos, dificuldade para respirar ou respiração muito rápida, recusa persistente em se alimentar, vômitos ou diarreia que não melhoram, manchas na pele que se espalham rapidamente, ou qualquer mudança brusca no comportamento habitual da criança (sonolência excessiva, irritabilidade fora do comum).',
-      'Fora dessas situações mais agudas, o acompanhamento pediátrico regular — a puericultura — tem um papel igualmente importante: consultas periódicas para acompanhar o crescimento e o desenvolvimento, atualizar o calendário vacinal, orientar sobre alimentação e introdução alimentar, e esclarecer dúvidas dos pais em cada fase, do recém-nascido à adolescência.',
+      'Algumas situações merecem uma consulta médica sem demora: febre em recém-nascidos e bebês pequenos, dificuldade para respirar ou respiração muito rápida, recusa persistente em se alimentar, vômitos ou diarreia que não melhoram, manchas na pele que se espalham rapidamente, ou qualquer mudança brusca no comportamento habitual da criança (sonolência excessiva, irritabilidade fora do comum).',
+      'Fora dessas situações mais agudas, o acompanhamento médico regular da criança — tem um papel igualmente importante: consultas periódicas para acompanhar o crescimento e o desenvolvimento, atualizar o calendário vacinal, orientar sobre alimentação e introdução alimentar, e esclarecer dúvidas dos pais em cada fase, do recém-nascido à adolescência.',
       'Queixas respiratórias (tosse, resfriados, rinite), otalgias, questões gastrointestinais e alergias ou alterações de pele são motivos frequentes de consulta na infância — na maioria das vezes de resolução simples quando avaliadas cedo, mas que merecem olhar médico para descartar algo mais sério.',
     ],
     sectionHeadings: [
-      'Sinais que pedem consulta pediátrica sem demora',
-      'A importância do acompanhamento pediátrico regular',
+      'Sinais que pedem consulta médica sem demora',
+      'A importância do acompanhamento médico regular',
       'Queixas comuns que merecem avaliação médica',
     ],
-    disclaimer: 'Este conteúdo é educativo e não substitui uma consulta médica. Febre em bebês com menos de 3 meses, dificuldade respiratória, ou qualquer sinal de piora rápida são urgência pediátrica — procure atendimento imediato nesses casos.',
+    disclaimer: 'Este conteúdo é educativo e não substitui uma consulta médica. Febre em bebês com menos de 3 meses, dificuldade respiratória, ou qualquer sinal de piora rápida são urgência médica — procure atendimento imediato nesses casos.',
   },
 ];

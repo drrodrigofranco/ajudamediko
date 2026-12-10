@@ -58,7 +58,7 @@ export const homeFaqs = [
   },
   {
     question: 'Quais convênios a Clínica Franco aceita?',
-    answer: 'Atendemos particular e os convênios/planos de desconto Prover Saúde, Oeste Saúde, MaterDei, PAX e AMENA. Para outros convênios não listados aqui, entre em contato pelo WhatsApp antes de agendar para confirmarmos a cobertura do seu plano.',
+    answer: 'Atendemos particular e os convênios/planos Prover Saúde, Oeste Saúde, MaterDei, PAX e AMENA. Para outros convênios não listados aqui, entre em contato pelo WhatsApp antes de agendar para confirmarmos a cobertura do seu plano.',
   },
   {
     question: 'Como funciona a Perícia Médica?',

@@ -84,10 +84,10 @@ const ExamsComparisonPage: React.FC<ExamsComparisonPageProps> = ({ navigateTo })
           <div className="lg:w-1/2 space-y-6">
             <h2 className="text-3xl font-serif font-semibold text-ink">O que é a Ultrassonografia (Ultrassom)?</h2>
             <p className="text-gray-600 text-sm leading-relaxed">
-              O ultrassom é um método de diagnóstico por imagem totalmente seguro, baseado no princípio físico do eco (ondas sonoras de alta frequência). O transdutor emite ondas mecânicas inaudíveis que ricocheteiam nas estruturas internas do corpo e retornam como eco, sendo decodificados em tempo real na tela do médico.
+              O ultrassom é um método de diagnóstico por imagem considerado seguro, baseado no princípio físico do eco (ondas sonoras de alta frequência). O transdutor emite ondas mecânicas inaudíveis que ricocheteiam nas estruturas internas do corpo e retornam como eco, sendo decodificados em tempo real na tela do médico.
             </p>
             <p className="text-gray-600 text-sm leading-relaxed">
-              Diferente do Raio-X e da Tomografia, <strong>o ultrassom não utiliza radiação ionizante</strong>. Por isso, é o exame padrão de escolha para monitorar gestações e realizar avaliações repetidas sem qualquer risco biológico.
+              Diferente do Raio-X e da Tomografia, <strong>o ultrassom não utiliza radiação ionizante</strong>. Por isso, é o exame padrão de escolha para monitorar gestações e realizar avaliações repetidas sem os riscos da radiação ionizante.
             </p>
             
             <div className="space-y-4 pt-4">
@@ -96,7 +96,7 @@ const ExamsComparisonPage: React.FC<ExamsComparisonPageProps> = ({ navigateTo })
                   <Icons.Check className="w-5 h-5" />
                 </div>
                 <div>
-                  <h4 className="font-bold text-sm text-ink">Segurança Absoluta</h4>
+                  <h4 className="font-bold text-sm text-ink">Sem radiação ionizante</h4>
                   <p className="text-xs text-gray-500 mt-1">Livre de radiação ionizante, ideal para gestantes, crianças e exames repetitivos.</p>
                 </div>
               </div>
@@ -136,6 +136,7 @@ const ExamsComparisonPage: React.FC<ExamsComparisonPageProps> = ({ navigateTo })
           <div className="lg:w-1/2 relative w-full">
             <div className="absolute inset-0 bg-ink rounded-lg transform rotate-3 scale-95 opacity-10"></div>
             <img src="https://picsum.photos/seed/ultrasoundexplain/600/400" alt="Explicando o Ultrassom" className="relative z-10 w-full h-auto object-cover rounded-lg border border-gray-200" />
+            <p className="relative z-10 text-[10px] text-gray-500 mt-1 text-center">Imagem ilustrativa.</p>
           </div>
         </div>
       </section>
@@ -280,7 +281,7 @@ const ExamsComparisonPage: React.FC<ExamsComparisonPageProps> = ({ navigateTo })
               </span>
             </summary>
             <p className="mt-4 text-xs leading-relaxed text-gray-500">
-              O ultrassom é considerado o exame mais inofensivo por usar apenas ondas sonoras (ecos mecânicos), não interferindo em nível molecular nos tecidos. A ressonância magnética também é extremamente segura por não usar radiação, mas exige cuidados estritos com metais (como marcapassos e pinos metálicos) devido ao campo magnético intenso.
+              O ultrassom não usa radiação, apenas ondas sonoras (ecos mecânicos), não interferindo em nível molecular nos tecidos. A ressonância magnética também não usa radiação, mas exige cuidados estritos com metais (como marcapassos e pinos metálicos) devido ao campo magnético intenso.
             </p>
           </details>
 

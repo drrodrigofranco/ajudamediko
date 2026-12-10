@@ -119,7 +119,7 @@ const examsData: ExamDetail[] = [
     description: 'Exame ginecológico interno para visualização detalhada.',
     howItIsDone: 'Um transdutor fino e protegido é inserido no canal vaginal.',
     whenItIsDone: 'Rotina ginecológica, início da gravidez ou investigação de dores e sangramentos.',
-    purpose: 'Avaliar útero, endométrio e ovários com alta precisão.',
+    purpose: 'Avaliar útero, endométrio e ovários.',
     image: 'https://picsum.photos/seed/transvaginal/600/400'
   },
   {
@@ -256,7 +256,7 @@ const examsData: ExamDetail[] = [
     id: 'eletrocardiograma',
     name: 'Eletrocardiograma (ECG)',
     icon: Activity,
-    description: 'Registro rápido e indolor da atividade elétrica do coração em repouso.',
+    description: 'Registro rápido da atividade elétrica do coração em repouso.',
     howItIsDone: 'Eletrodos adesivos são posicionados no tórax, pulsos e tornozelos por poucos minutos.',
     whenItIsDone: 'Check-up de rotina, exames pré-operatórios ou investigação de palpitações.',
     purpose: 'Identificar arritmias, sobrecargas cardíacas e alterações de condução elétrica.',
@@ -398,6 +398,7 @@ const ExamsDrawer: React.FC = () => {
                   {/* Detail View */}
                   <div className="relative h-56 w-full">
                     <img src={selectedExam.image} alt={selectedExam.name} className="w-full h-full object-cover" />
+                    <span className="absolute top-2 right-2 z-10 text-[10px] text-white bg-black/50 rounded px-1.5 py-0.5">Imagem ilustrativa.</span>
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-6">
                       <div className="flex items-center gap-3">
                         <div className="bg-brand p-2 rounded-xl text-white">
