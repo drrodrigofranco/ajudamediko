@@ -122,6 +122,7 @@ const App: React.FC = () => {
     const handleScheduleClick = () => {
         const phone = "5567998446674";
         const message = `Olá Clínica Franco, gostaria de solicitar um agendamento pelo site.\n\n*Paciente:* ${formName || 'Não informado'}\n*Contato:* ${formPhone || 'Não informado'}\n*Serviço/Exame Desejado:* ${formExam || 'Não selecionado'}`;
+        (window as any).trackWhatsAppClick?.();
         window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`, '_blank');
     };
 

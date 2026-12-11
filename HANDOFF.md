@@ -19,6 +19,7 @@
 ---
 
 ## 📅 Última atualização
+- **2026-12-11 — Conversão de WhatsApp no Google Ads (aprovado pelo Dr. Rodrigo):** `public/whatsapp-conversion.js` registra a conversão "Agendamento Clínica Franco" no clique em links wa.me da clínica (SPA, calculadoras) e no botão do formulário (`App.tsx`). `/pericia-medica` e `/mulher-mae` ficam de fora.
 - **2026-11-28 — Arrumação do repositório:** fechados sem merge os PRs de curadoria de agosto (#19, #21, #27, #30,
   #31 — nunca publicados, 140–160 commits atrás da `main`). Branches remotas **a apagar pelo Rodrigo no GitHub** (a sessão do Claude só pode
   enviar para a própria branch; a exclusão deu HTTP 403). SHA de cada uma, para recuperar com
