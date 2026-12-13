@@ -19,6 +19,7 @@
 ---
 
 ## 📅 Última atualização
+- **2026-12-13 — Remoção do Dr. Tiago Dantas Wizenfad do site:** removido de `doctorsData.ts`, `Navbar.tsx`, `Footer.tsx`, `Hero.tsx` (textos; foto de grupo atual mantida por enquanto), `Services.tsx`/`ServicesPage.tsx` (card de atendimento infantil), `articlesData.ts` (artigo `sinais-de-alerta-na-infancia-quando-procurar-o-pediatra`), `index.html`, `prerender.mjs`, `public/sitemap.xml` (com `lastmod` atualizado), `public/llms.txt` e removida a foto `public/images/dr-tiago-wizenfad.jpg`. Redirects 301 adicionados em `vercel.json` (`/medico/tiago-wizenfad` → `/equipe` e `/blog/sinais-de-alerta-na-infancia-quando-procurar-o-pediatra` → `/blog`).
 - **2026-12-11 — Conversão de WhatsApp no Google Ads (aprovado pelo Dr. Rodrigo):** `public/whatsapp-conversion.js` registra a conversão "Agendamento Clínica Franco" no clique em links wa.me da clínica (SPA, calculadoras) e no botão do formulário (`App.tsx`). `/pericia-medica` e `/mulher-mae` ficam de fora.
 - **2026-11-28 — Arrumação do repositório:** fechados sem merge os PRs de curadoria de agosto (#19, #21, #27, #30,
   #31 — nunca publicados, 140–160 commits atrás da `main`). Branches remotas **a apagar pelo Rodrigo no GitHub** (a sessão do Claude só pode
@@ -123,9 +124,7 @@
 ---
 
 ## 🎯 O que é e pra que serve
-Site institucional da **Clínica Franco** (Nova Andradina - MS): ultrassonografia (Dr. Rodrigo
-Franco), saúde do idoso/clínica geral (Dr. Lucas Franco), avaliação neurológica (Dr. Guilherme Zandoná),
-pediatria (Dr. Tiago Wizenfad), saúde da pele/cabelos/unhas (Dra. Giovanna Silva e Silva).
+Site institucional da **Clínica Franco** (Nova Andradina - MS): ultrassonografia (Dr. Rodrigo Franco), saúde do idoso/clínica geral (Dr. Lucas Franco), avaliação neurológica (Dr. Guilherme Zandoná), saúde da pele/cabelos/unhas (Dra. Giovanna Silva e Silva).
 
 **Objetivo de negócio (não é só "ter um site"):** divulgar a clínica na internet e trazer mais pacientes de
 verdade pros atendimentos — o site é ferramenta de captação, não vitrine institucional passiva. Visibilidade

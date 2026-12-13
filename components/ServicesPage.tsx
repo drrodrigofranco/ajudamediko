@@ -39,12 +39,6 @@ const consultationServices: ConsultationService[] = [
     links: [{ label: 'Conhecer o Dr. Lucas Franco', href: '/medico/lucas-franco' }],
   },
   {
-    title: 'Consulta clínica para crianças e adolescentes',
-    icon: 'Baby',
-    description: 'Atendimento médico de recém-nascidos, lactentes, crianças e adolescentes: acompanhamento do crescimento e desenvolvimento, orientação sobre vacinação e alimentação e consultas por queixas comuns da infância.',
-    links: [{ label: 'Conhecer o Dr. Tiago Wizenfad', href: '/medico/tiago-wizenfad' }],
-  },
-  {
     title: 'Ecocardiograma Fetal',
     icon: 'Baby',
     description: 'Exame de ultrassom detalhado do coração do bebê ainda no útero. Ajuda a identificar cardiopatias congênitas e a planejar o acompanhamento da gestação e o atendimento do bebê ao nascer.',

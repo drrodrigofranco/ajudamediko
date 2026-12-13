@@ -105,7 +105,6 @@ const DOCTOR_IDS = [
   'rodrigo-franco',
   'lucas-franco',
   'guilherme-zandona',
-  'tiago-wizenfad',
   'giovanna-silva'
 ];
 
@@ -127,8 +126,7 @@ const ARTICLE_IDS = [
   'ecocardiograma-fetal-quando-fazer',
   'translucencia-nucal-o-que-e',
   'espirometria-para-que-serve',
-  'ultrassons-na-gestacao-quais-e-quando-fazer',
-  'sinais-de-alerta-na-infancia-quando-procurar-o-pediatra'
+  'ultrassons-na-gestacao-quais-e-quando-fazer'
 ];
 
 // IDs das materias da curadoria de noticias (curatedNewsData.ts). Mesma limitacao

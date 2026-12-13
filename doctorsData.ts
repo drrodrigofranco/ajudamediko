@@ -219,45 +219,6 @@ export const doctorsData: DoctorData[] = [
     focusAreas: ['Clínica geral', 'Urgência e emergência'],
   },
   {
-    id: 'tiago-wizenfad',
-    name: 'Dr. Tiago Dantas Wizenfad',
-    crm: 'CRM-MS 16149',
-    photo: '/images/dr-tiago-wizenfad.jpg',
-    photoWidth: 900,
-    photoHeight: 1600,
-    photoObjectPosition: 'top',
-    iconName: 'Stethoscope',
-    specialtyLabel: 'Clínica geral: atendimento a crianças e adolescentes',
-    medicalSpecialty: 'Pediatria',
-    jsonLdDescription: 'Pediatria Clínica',
-    shortBio: 'Atendimento médico a crianças e adolescentes com cuidado, acompanhamento e atenção em cada fase do desenvolvimento - de recém-nascidos a adolescentes.',
-    seoTitle: 'Dr. Tiago Wizenfad - Médico em Nova Andradina - MS',
-    seoDescription: 'Consulta médica para crianças e adolescentes em Nova Andradina - MS: acompanhamento do crescimento e desenvolvimento e orientação sobre vacinação com o Dr. Tiago Dantas Wizenfad (CRM-MS 16149).',
-    longBio: [
-      'Dr. Tiago Dantas Wizenfad realiza atendimento médico de recém-nascidos, lactentes, crianças e adolescentes, com uma abordagem acolhedora, individualizada e voltada às necessidades específicas de cada etapa da infância.',
-      'Seu trabalho é direcionado à promoção da saúde infantil, à prevenção, ao acompanhamento do crescimento e desenvolvimento e à avaliação clínica de crianças e adolescentes.',
-      'Na Clínica Franco, o acompanhamento valoriza não apenas a avaliação clínica da criança, mas também a orientação clara e próxima aos pais e responsáveis, contribuindo para decisões seguras e para a continuidade do cuidado.',
-      'Entre os principais atendimentos estão o acompanhamento do crescimento e desenvolvimento, a avaliação de recém-nascidos, lactentes, crianças e adolescentes, orientações sobre alimentação e introdução alimentar, acompanhamento vacinal e consultas por queixas comuns da infância, além da solicitação e interpretação de exames quando clinicamente indicados.',
-    ],
-    education: [
-      { title: 'MÉDICO com pós-graduação em Pediatria Clínica — NÃO ESPECIALISTA' },
-    ],
-    experience: [
-      {
-        label: 'Atuação Atual:',
-        items: [
-          'Atendimento a crianças e adolescentes na Clínica Franco - Nova Andradina - MS.',
-        ],
-      },
-    ],
-    focusAreas: [
-      'Consultas de crianças e adolescentes',
-      'Acompanhamento do crescimento e desenvolvimento',
-      'Orientação sobre vacinação',
-      'Orientação aos pais e responsáveis',
-    ],
-  },
-  {
     id: 'giovanna-silva',
     name: 'Dra. Giovanna Cristina Silva e Silva',
     crm: 'CRM-MS 14686',

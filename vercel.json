@@ -53,6 +53,16 @@
       "source": "/blog/oms-sus-referencia-mundial-2026",
       "destination": "/blog",
       "permanent": true
+    },
+    {
+      "source": "/medico/tiago-wizenfad",
+      "destination": "/equipe",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sinais-de-alerta-na-infancia-quando-procurar-o-pediatra",
+      "destination": "/blog",
+      "permanent": true
     }
   ],
   "headers": [

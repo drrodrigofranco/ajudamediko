@@ -120,23 +120,6 @@ const Services: React.FC<ServicesProps> = ({ ultrasoundExams }) => {
           <div className="text-brand mb-4">
             <Baby className="w-7 h-7" />
           </div>
-          <h3 className="text-xl font-semibold text-ink mb-3">Consulta clínica para crianças e adolescentes</h3>
-          <p className="text-gray-600 text-sm mb-6 leading-relaxed">
-            Atendimento médico de recém-nascidos, lactentes, crianças e adolescentes: acompanhamento do crescimento e desenvolvimento, orientação sobre vacinação e alimentação e consultas por queixas comuns da infância.
-          </p>
-          <a
-            href="/medico/tiago-wizenfad"
-            onClick={(e) => goTo('/medico/tiago-wizenfad', e)}
-            className="flex items-center text-brand-hover border border-gray-300 text-xs font-semibold px-4 py-2 rounded-md hover:bg-brand hover:text-white hover:border-brand transition-colors"
-          >
-            Conhecer o Dr. Tiago Wizenfad
-          </a>
-        </div>
-
-        <div className="border-t border-gray-300 pt-7 pb-2 flex flex-col items-start text-left group">
-          <div className="text-brand mb-4">
-            <Baby className="w-7 h-7" />
-          </div>
           <h3 className="text-xl font-semibold text-ink mb-3">Ecocardiograma Fetal</h3>
           <p className="text-gray-600 text-sm mb-6 leading-relaxed">
             Exame de ultrassom detalhado do coração do bebê ainda no útero. Ajuda a identificar cardiopatias congênitas e a planejar o acompanhamento da gestação e o atendimento do bebê ao nascer.

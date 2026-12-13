@@ -26,7 +26,6 @@ const Footer: React.FC = () => {
                         <span>Dr. Rodrigo Franco - CRM-MS 10087 - MÉDICO</span>
                         <span>Dr. Lucas Duarte Franco - CRM-MS 7462 - MÉDICO</span>
                         <span>Dr. Guilherme Zandoná - CRM-MS 6347 - MÉDICO</span>
-                        <span>Dr. Tiago Dantas Wizenfad - CRM-MS 16149 - MÉDICO</span>
                         <span>Dra. Giovanna Cristina Silva e Silva - CRM-MS 14686 - MÉDICA</span>
                     </div>
                 </div>
