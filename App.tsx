@@ -111,6 +111,10 @@ const App: React.FC = () => {
         } else if (item === 'BLOG') {
             navigateTo('/blog');
             setIsMobileMenuOpen(false);
+        } else if (item === 'CALCULADORAS') {
+            // /calculadoras é HTML estático fora do React: precisa de navegação completa
+            setIsMobileMenuOpen(false);
+            window.location.href = '/calculadoras';
         } else if (item === 'EQUIPE') {
             navigateTo('/equipe');
             setIsMobileMenuOpen(false);
