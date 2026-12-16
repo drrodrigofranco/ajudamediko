@@ -29,6 +29,7 @@ Atende também: Batayporã, Ivinhema, Anaurilândia, Deodápolis, Angélica (MS)
 
 - [Calculadora gestacional](https://ajudamediko.com.br/calculadora-gestacional) - idade gestacional e data provável do parto pela DUM ou pelo ultrassom, e semanas em meses.
 - [Calculadora de período fértil](https://ajudamediko.com.br/calculadora-periodo-fertil) - período fértil, ovulação estimada e próxima menstruação; estimativa, não serve para evitar gravidez.
+- [Calculadora de peso fetal](https://ajudamediko.com.br/calculadora-peso-fetal) - compara o peso estimado no ultrassom com a curva de Hadlock por idade gestacional e mostra, no gráfico, se está dentro do esperado, abaixo ou acima; orientação, não é diagnóstico.
 
 ## Aplicativo Mulher em Ciclos
 

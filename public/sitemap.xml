@@ -197,7 +197,7 @@
   </url>
   <url>
     <loc>https://ajudamediko.com.br/calculadoras</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -210,6 +210,12 @@
   <url>
     <loc>https://ajudamediko.com.br/calculadora-periodo-fertil</loc>
     <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ajudamediko.com.br/calculadora-peso-fetal</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
