@@ -12,7 +12,7 @@ const AppMulherCard: React.FC = () => (
       <div>
         <h3 className="text-base font-semibold text-ink mb-1">Aplicativo Mulher em Ciclos</h3>
         <p className="text-gray-600 text-sm leading-relaxed mb-3">
-          Aplicativo grátis para Android: controle menstrual, gestação, crescimento e vacinas dos filhos e menopausa.
+          Aplicativo grátis para Android e iPhone: controle menstrual, gestação, crescimento e vacinas dos filhos e menopausa.
         </p>
         <a href="/mulher-mae" className="inline-flex items-center text-sm font-semibold text-brand hover:text-brand-hover">
           Conhecer o aplicativo <ChevronRight className="w-4 h-4 ml-1" />

@@ -43,7 +43,7 @@ export const articlesData: OriginalArticle[] = [
       'Com os registros, o calendário mostra a previsão da próxima menstruação, a duração média do ciclo, os dias férteis e a ovulação estimada. É uma ajuda para se organizar e para conhecer o próprio ritmo, seja para quem quer entender o ciclo, seja para quem quer engravidar.',
       'As datas são estimativas calculadas a partir do que você informa e não servem para evitar gravidez. O aplicativo também não faz diagnóstico. Mudanças no seu ciclo, sangramento fora do esperado, dor ou qualquer dúvida devem ser conversados com o seu médico.',
       'Dá para usar sem login, e nesse caso os dados ficam somente no seu celular. Com o login Google, uma cópia protegida fica na sua conta, para recuperar os registros ao trocar de aparelho. Os dados não são vendidos e os registros de saúde nunca são usados em anúncios.',
-      'O aplicativo foi feito pelo Dr. Rodrigo Franco, é grátis com anúncios e funciona em celulares Android. Há uma assinatura Premium opcional. Ao abrir, escolha a fase Meu ciclo menstrual. Veja as telas e o botão de download na página do [Mulher em Ciclos](/mulher-mae).',
+      'O aplicativo foi feito pelo Dr. Rodrigo Franco, é grátis com anúncios e funciona em celulares Android e iPhone. Há uma assinatura Premium opcional. Ao abrir, escolha a fase Meu ciclo menstrual. Veja as telas e o botão de download na página do [Mulher em Ciclos](/mulher-mae).',
     ],
     sectionHeadings: [
       'Para que serve',
@@ -70,7 +70,7 @@ export const articlesData: OriginalArticle[] = [
       'Você pode registrar o peso e acompanhar o gráfico com a faixa esperada para o seu IMC. Há ainda o controle da pressão arterial e da glicemia, inclusive para quem tem diabetes gestacional, com tabela para mostrar ao médico. A interpretação dos números é sempre do profissional que acompanha você.',
       'O aplicativo explica os tipos de ultrassom e permite registrar as medidas, além de guardar as consultas com lembretes. Para entender cada exame, veja também o guia sobre [quais ultrassons fazer na gestação e quando](/blog/ultrassons-na-gestacao-quais-e-quando-fazer).',
       'Também estão disponíveis as vacinas da gestante, o contador de contrações e de movimentos do bebê, o plano de parto e a mala da maternidade. Em caso de sangramento, dor, febre, redução dos movimentos do bebê ou qualquer sinal de alerta, procure atendimento sem esperar o aplicativo.',
-      'O aplicativo foi feito pelo Dr. Rodrigo Franco, é grátis com anúncios e funciona em celulares Android. Há uma assinatura Premium opcional. Veja as telas e o botão de download na página do [Mulher em Ciclos](/mulher-mae).',
+      'O aplicativo foi feito pelo Dr. Rodrigo Franco, é grátis com anúncios e funciona em celulares Android e iPhone. Há uma assinatura Premium opcional. Veja as telas e o botão de download na página do [Mulher em Ciclos](/mulher-mae).',
     ],
     sectionHeadings: [
       'Para que serve',
@@ -97,7 +97,7 @@ export const articlesData: OriginalArticle[] = [
       'A carteira de vacinação do bebê mostra o que está para tomar agora. Ela ajuda a se organizar, mas não substitui a caderneta oficial: leve sempre a caderneta ao posto e tire as dúvidas com a equipe de vacinação.',
       'É possível anotar a amamentação, o sono e as fraldas. Quem tem mais de um filho pode cadastrar todos no mesmo aplicativo, cada um com os seus próprios registros.',
       'Os gráficos e as anotações facilitam a conversa com o médico da criança. Quem interpreta o crescimento é o profissional, que considera a história de cada criança. Um ponto isolado no gráfico não é um diagnóstico.',
-      'O aplicativo foi feito pelo Dr. Rodrigo Franco, é grátis com anúncios e funciona em celulares Android. Há uma assinatura Premium opcional. Veja as telas e o botão de download na página do [Mulher em Ciclos](/mulher-mae).',
+      'O aplicativo foi feito pelo Dr. Rodrigo Franco, é grátis com anúncios e funciona em celulares Android e iPhone. Há uma assinatura Premium opcional. Veja as telas e o botão de download na página do [Mulher em Ciclos](/mulher-mae).',
     ],
     sectionHeadings: [
       'Para que serve',
@@ -124,7 +124,7 @@ export const articlesData: OriginalArticle[] = [
       'Você pode registrar os calorões, outros sintomas e o humor no diário. Com o tempo, o registro ajuda a perceber em que momentos eles aparecem com mais frequência e se algo mudou desde a última consulta.',
       'O aplicativo reúne orientações da FEBRASGO sobre calorões, sono, alimentação, exercícios, humor, saúde íntima, coração e ossos. Também faz uma estimativa do risco do coração em 10 anos pelo escore PREVENT. Essa estimativa não é diagnóstico nem indicação de tratamento.',
       'Quem precisa acompanhar a pressão e a glicemia pode registrar os valores, e o lembrete de remédio avisa no celular na hora de cada dose. Nunca comece, troque ou suspenda um medicamento por conta própria.',
-      'O aplicativo foi feito pelo Dr. Rodrigo Franco, é grátis com anúncios e funciona em celulares Android. Há uma assinatura Premium opcional. Veja as telas e o botão de download na página do [Mulher em Ciclos](/mulher-mae).',
+      'O aplicativo foi feito pelo Dr. Rodrigo Franco, é grátis com anúncios e funciona em celulares Android e iPhone. Há uma assinatura Premium opcional. Veja as telas e o botão de download na página do [Mulher em Ciclos](/mulher-mae).',
     ],
     sectionHeadings: [
       'Para que serve',
