@@ -28,3 +28,6 @@ Os dois arquivos abaixo são lidos pelo aplicativo. Edite, faça commit e push: 
 - `fases`: tentante, gestante, puerpera, climaterio. Vazio ou ausente = aparece para todas.
 - Os mais recentes (campo `data`) aparecem primeiro.
 - `"ativo": false` esconde tudo.
+
+### Vídeos
+Links do YouTube, TikTok e Instagram funcionam como qualquer link: ao tocar, abre no app da rede ou no navegador. O cartão ganha um botão de "play" sobre a miniatura e a frase "Vídeo no YouTube/TikTok/Instagram". A miniatura (`imagem`) precisa ser uma imagem salva em `public/mulher-mae/novidades/` (pode ser a capa do vídeo).
