@@ -13,8 +13,10 @@
       ],
       "itens": [
         "Pelo menos 150 minutos por semana de atividade moderada (a Caderneta da Gestante sugere 30 a 60 minutos por dia).",
-        "Intensidade certa: você consegue conversar enquanto faz.",
-        "Quem não se exercitava começa devagar."
+        "Quem já fazia atividade forte antes pode fazer pelo menos 75 minutos por semana de atividade vigorosa.",
+        "Intensidade moderada: dá para conversar com alguma dificuldade, mas não para cantar.",
+        "Quem não se exercitava começa leve e vai aumentando aos poucos.",
+        "Sem contraindicação, pode continuar até o parto, enquanto for confortável."
       ]
     },
     {
@@ -29,7 +31,8 @@
       "titulo": "Na gravidez: cuidados",
       "itens": [
         "Evite esportes de contato, risco de queda, mergulho e esforço que aperte a barriga.",
-        "Evite o sol e o calor entre 11 e 14 horas.",
+        "Se sentir enjoo, falta de ar ou tontura deitada de barriga para cima, evite essa posição.",
+        "Beba água antes, durante e depois. Evite o sol e o calor entre 11 e 14 horas.",
         "Não faça atividade com sangramento, trabalho de parto prematuro ou bolsa rompida."
       ]
     },
@@ -62,7 +65,7 @@
     },
     {
       "nome": "Ministério da Saúde, Guia de Atividade Física para a População Brasileira",
-      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf"
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps/ecv/publicacoes/guia-de-atividade-fisica-para-populacao-brasileira/view"
     },
     {
       "nome": "FEBRASGO",
