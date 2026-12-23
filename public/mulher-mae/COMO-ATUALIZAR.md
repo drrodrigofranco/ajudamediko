@@ -32,15 +32,4 @@ Os dois arquivos abaixo são lidos pelo aplicativo. Edite, faça commit e push: 
 ### Vídeos
 Links do YouTube, TikTok e Instagram funcionam como qualquer link: ao tocar, abre no app da rede ou no navegador. O cartão ganha um botão de "play" sobre a miniatura e a frase "Vídeo no YouTube/TikTok/Instagram". A miniatura (`imagem`) precisa ser uma imagem salva em `public/mulher-mae/novidades/` (pode ser a capa do vídeo).
 
-## Planejado: textos que aparecem dentro do app (decidido em 23/12/2026)
-Ainda não existem; o app passa a ler na próxima versão.
-
-| O que é | Arquivo no site (repo `drrodrigofranco/ajudamediko`) |
-|---|---|
-| Medicações e suplementos na gestação (Ministério da Saúde) | `public/mulher-mae/conteudo/medicacoes-gestacao.json` |
-| Métodos anticoncepcionais | `public/mulher-mae/conteudo/metodos-anticoncepcionais.json` |
-| Dicas para engravidar | `public/mulher-mae/conteudo/dicas-engravidar.json` |
-| Exercícios | `public/mulher-mae/conteudo/exercicios.json` |
-| Imagens desses textos | `public/mulher-mae/conteudo/imagens/` |
-
-Texto médico: citar a fonte e o mês da revisão, e só publicar depois que o Dr. Rodrigo revisar.
+Os textos de saúde (remédios na gravidez, anticoncepcionais, dicas para engravidar, exercícios) ficam DENTRO do app desde a 1.0.3 e só mudam com versão nova.

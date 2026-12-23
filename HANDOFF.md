@@ -351,8 +351,8 @@ pode ser descartada, já que o conteúdo dela foi superado pela publicação rea
 
 ### Conteúdo do app que vem deste site (23/12/2026)
 - Já lidos pelo app (1.0.2): `public/mulher-mae/achadinhos.json` e `novidades.json`.
-- Planejado: `public/mulher-mae/conteudo/` (medicações na gestação, anticoncepcionais, dicas para engravidar, exercícios e imagens).
-- Como editar e nomes dos arquivos: `public/mulher-mae/COMO-ATUALIZAR.md`. No repo do app: `docs/CONTEUDO-PELO-SITE.md`.
+- Textos de saúde: decidido em 23/12/2026 que ficam dentro do app (não no site).
+- Como editar: `public/mulher-mae/COMO-ATUALIZAR.md`.
 
 ## 🧮 Calculadoras (páginas estáticas, 10/12/2026)
 - `public/calculadoras/`, `public/calculadora-gestacional/` e `public/calculadora-periodo-fertil/` (`index.html` cada), HTML estático fora do React e do `prerender.mjs`, como `/mulher-mae`: editar os arquivos diretamente. Contas no navegador, em datas UTC; nada é enviado.
