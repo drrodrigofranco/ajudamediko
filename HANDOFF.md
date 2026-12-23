@@ -349,6 +349,11 @@ pode ser descartada, já que o conteúdo dela foi superado pela publicação rea
 - **08/12/2026 — busca "quero engravidar":** página do app ganhou a pergunta frequente "Tem aplicativo para quem quer engravidar?" (HTML + `FAQPage`), "para quem quer engravidar" no cartão do ciclo, item novo no `featureList`, `sameAs` com o link da Play e descrição com "calendário menstrual e período fértil". Ficha da loja (08/12, lida no site da Play): título só "Mulher em Ciclos", desenvolvedor Francobox, 50+ downloads, sem nota. Textos novos da ficha (nome, descrição curta e completa) entregues ao Rodrigo para colar no Play Console.
 - **Pendente:** ficha da Google Play (nome `Mulher em Ciclos: Menstruação`, descrição curta `Controle menstrual, gestação, filhos e menopausa, com lembrete de remédio.`) — a conta rodrigo@ajudamediko.com.br no Play Console mostrava identidade e telefone sem verificação e nenhum app listado; descobrir com qual login o app foi publicado.
 
+### Conteúdo do app que vem deste site (23/12/2026)
+- Já lidos pelo app (1.0.2): `public/mulher-mae/achadinhos.json` e `novidades.json`.
+- Planejado: `public/mulher-mae/conteudo/` (medicações na gestação, anticoncepcionais, dicas para engravidar, exercícios e imagens).
+- Como editar e nomes dos arquivos: `public/mulher-mae/COMO-ATUALIZAR.md`. No repo do app: `docs/CONTEUDO-PELO-SITE.md`.
+
 ## 🧮 Calculadoras (páginas estáticas, 10/12/2026)
 - `public/calculadoras/`, `public/calculadora-gestacional/` e `public/calculadora-periodo-fertil/` (`index.html` cada), HTML estático fora do React e do `prerender.mjs`, como `/mulher-mae`: editar os arquivos diretamente. Contas no navegador, em datas UTC; nada é enviado.
 - Motivo (Semrush BR, dez/2026): "calculadora gestacional" ~110 mil buscas/mês, "calcular período fértil" ~3.600; cada página termina com o botão do app Mulher em Ciclos na Play (`utm_medium=calculadora`).
