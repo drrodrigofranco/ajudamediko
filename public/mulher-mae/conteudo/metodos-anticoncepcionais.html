@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Métodos anticoncepcionais: como funcionam e quanto protegem | Mulher em Ciclos</title>
+<meta name="description" content="Todos os métodos explicados de forma simples, com a chance de gravidez em um ano.">
+<meta property="og:title" content="Métodos anticoncepcionais: como funcionam e quanto protegem">
+<meta property="og:description" content="Todos os métodos explicados de forma simples, com a chance de gravidez em um ano.">
+<meta property="og:image" content="https://ajudamediko.com.br/mulher-mae/conteudo/imagens/metodos-anticoncepcionais.jpg">
+<meta property="og:type" content="article">
+<style>
+body{margin:0;background:#fff5f8;color:#3b1228;font:18px/1.6 system-ui,Segoe UI,Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:20px 18px 56px}
+h1{font-size:30px;line-height:1.2;margin:18px 0 8px}
+h2{font-size:22px;margin:30px 0 6px;color:#8a1c4a}
+img{width:100%;height:auto;border-radius:16px;margin-top:12px}
+a{color:#a3195b}
+.aviso{background:#ffe3ec;border-radius:12px;padding:14px 16px}
+.pequeno{font-size:14px;color:#6d4a5c}
+.app{background:#8a1c4a;color:#fff;border-radius:16px;padding:20px;margin-top:34px;text-align:center}
+.app a{display:inline-block;background:#fff;color:#8a1c4a;text-decoration:none;font-weight:700;border-radius:999px;padding:12px 20px;margin:6px}
+</style>
+</head>
+<body>
+<main>
+<p class="pequeno"><a href="/mulher-mae">Mulher em Ciclos</a> · Saúde da mulher</p>
+<article id="artigo"><h1>Métodos anticoncepcionais: como funcionam e quanto protegem</h1><p>Todos os métodos explicados de forma simples, com a chance de gravidez em um ano.</p><noscript><p>Ative o JavaScript para ler a matéria.</p></noscript></article>
+<div class="app">
+<p><strong>Acompanhe tudo no aplicativo Mulher em Ciclos</strong><br>Ciclo, gravidez, filhos e climatério, com lembrete de remédio.</p>
+<a href="https://play.google.com/store/apps/details?id=br.com.ajudamediko.mulhermae">Baixar no Google Play</a>
+<a href="https://apps.apple.com/br/app/id6846788089">Baixar na App Store</a>
+</div>
+</main>
+<script>
+function el(tag, text, cls){var e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e}
+function img(src, alt){var i=el('img');i.src=src.replace('https://ajudamediko.com.br','');i.alt=alt;i.loading='lazy';return i}
+fetch('/mulher-mae/conteudo/metodos-anticoncepcionais.json').then(function(r){return r.json()}).then(function(d){
+  var a=document.getElementById('artigo');a.textContent='';
+  a.appendChild(el('h1',d.titulo));a.appendChild(el('p',d.resumo));
+  if(d.imagem)a.appendChild(img(d.imagem,d.titulo));
+  if(d.aviso)a.appendChild(el('p',d.aviso,'aviso'));
+  d.secoes.forEach(function(s){
+    a.appendChild(el('h2',s.titulo));
+    if(s.imagem)a.appendChild(img(s.imagem,s.titulo));
+    (s.texto||[]).forEach(function(t){a.appendChild(el('p',t))});
+    if(s.itens){var u=el('ul');s.itens.forEach(function(t){u.appendChild(el('li',t))});a.appendChild(u)}
+  });
+  a.appendChild(el('h2','Fontes'));
+  var u=el('ul',null,'pequeno');d.fontes.forEach(function(f){var li=el('li'),l=el('a',f.nome);l.href=f.url;l.rel='noopener';li.appendChild(l);u.appendChild(li)});
+  a.appendChild(u);
+  var p=d.revisado.split('-');a.appendChild(el('p','Revisado em '+p[1]+'/'+p[0]+'. Ilustrações geradas por inteligência artificial.','pequeno'));
+});
+</script>
+</body>
+</html>

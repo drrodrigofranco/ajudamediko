@@ -1,0 +1,70 @@
+{
+  "ativo": true,
+  "revisado": "2026-12",
+  "titulo": "Quer engravidar? O que ajuda nas tentativas",
+  "resumo": "Cuidados antes de engravidar, período fértil e quando procurar o médico.",
+  "imagem": "https://ajudamediko.com.br/mulher-mae/conteudo/imagens/dicas-engravidar.jpg",
+  "aviso": "Este texto é informativo e não substitui a consulta antes de engravidar.",
+  "secoes": [
+    {
+      "titulo": "Antes de começar",
+      "itens": [
+        "Marque uma consulta antes de engravidar.",
+        "Comece o ácido fólico (0,4 mg por dia) pelo menos 30 dias antes, com orientação.",
+        "Confira a caderneta de vacinação.",
+        "Se tem diabetes, pressão alta ou problema de tireoide, procure controlar antes.",
+        "Mostre ao médico todos os remédios que usa. Não pare nenhum por conta própria."
+      ]
+    },
+    {
+      "titulo": "Conheça o período fértil",
+      "texto": [
+        "São os dias que antecedem a ovulação e o dia em que ela acontece. A ovulação costuma ocorrer no meio do ciclo, mas isso não é regra.",
+        "Com ciclo irregular é difícil calcular. Teste de ovulação de farmácia e o muco mais elástico e transparente ajudam."
+      ]
+    },
+    {
+      "titulo": "Relações",
+      "texto": [
+        "No período fértil, ter relação a cada 1 ou 2 dias dá boas chances. Sem cobrança: manter relações regulares ao longo do mês já ajuda a não perder a janela."
+      ]
+    },
+    {
+      "titulo": "Hábitos do casal",
+      "itens": [
+        "Não fumar e evitar álcool e outras drogas, os dois.",
+        "Manter peso saudável, comer bem e dormir bem.",
+        "Fazer atividade física com regularidade."
+      ]
+    },
+    {
+      "titulo": "Quando procurar o médico",
+      "texto": [
+        "Engravidar pode levar meses, mesmo em casais saudáveis."
+      ],
+      "itens": [
+        "Menos de 35 anos: depois de 1 ano tentando.",
+        "35 anos ou mais: depois de 6 meses.",
+        "Sem esperar: mais de 40 anos, menstruação ausente, doença no útero, problema conhecido no parceiro ou abortos repetidos."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "FEBRASGO, menstruação e ovulação",
+      "url": "https://www.febrasgo.org.br/noticia/menstruacao-e-ovulacao-tem-tudo-a-ver-sim/"
+    },
+    {
+      "nome": "FEBRASGO, infertilidade e reprodução assistida (2025)",
+      "url": "https://www.febrasgo.org.br/noticia/62-cbgo-infertilidade-e-reproducao-assistida/"
+    },
+    {
+      "nome": "Ministério da Saúde, infertilidade feminina",
+      "url": "https://bvsms.saude.gov.br/infertilidade-feminina/"
+    },
+    {
+      "nome": "Ministério da Saúde, Programas de Suplementação de Micronutrientes",
+      "url": "https://nutricao.saude.ms.gov.br/wp-content/uploads/2022/11/caderno_programas_nacionais_suplementacao_micronutrientes.pdf"
+    }
+  ]
+}

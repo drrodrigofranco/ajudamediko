@@ -1,0 +1,72 @@
+{
+  "ativo": true,
+  "revisado": "2026-12",
+  "titulo": "Exercícios para cada fase da mulher",
+  "resumo": "Na gravidez, no assoalho pélvico e no climatério: quanto fazer e com que cuidado.",
+  "imagem": "https://ajudamediko.com.br/mulher-mae/conteudo/imagens/exercicios-gestacao.jpg",
+  "aviso": "Antes de começar, converse com o seu médico. Pare e procure atendimento se sentir dor, tontura, falta de ar, sangramento ou perda de líquido.",
+  "secoes": [
+    {
+      "titulo": "Na gravidez: quanto fazer",
+      "texto": [
+        "Sem contraindicação do médico, manter-se ativa faz bem."
+      ],
+      "itens": [
+        "Pelo menos 150 minutos por semana de atividade moderada (a Caderneta da Gestante sugere 30 a 60 minutos por dia).",
+        "Intensidade certa: você consegue conversar enquanto faz.",
+        "Quem não se exercitava começa devagar."
+      ]
+    },
+    {
+      "titulo": "Na gravidez: o que fazer",
+      "itens": [
+        "Caminhada, alongamento, exercícios de respiração e relaxamento.",
+        "Hidroginástica ou natação, que aliviam o peso e o inchaço.",
+        "Fortalecimento, com orientação profissional."
+      ]
+    },
+    {
+      "titulo": "Na gravidez: cuidados",
+      "itens": [
+        "Evite esportes de contato, risco de queda, mergulho e esforço que aperte a barriga.",
+        "Evite o sol e o calor entre 11 e 14 horas.",
+        "Não faça atividade com sangramento, trabalho de parto prematuro ou bolsa rompida."
+      ]
+    },
+    {
+      "titulo": "Assoalho pélvico (exercício de Kegel)",
+      "texto": [
+        "Fortalece os músculos que sustentam a bexiga e o útero. Vale na gravidez, depois do parto e no climatério."
+      ],
+      "itens": [
+        "Contraia como se fosse segurar o xixi e o gás, sem apertar barriga, nádegas nem coxas.",
+        "Segure alguns segundos e relaxe pelo mesmo tempo.",
+        "Repita algumas vezes, em vários momentos do dia, respirando normalmente.",
+        "Não faça durante o xixi, a não ser uma vez só para descobrir o músculo."
+      ]
+    },
+    {
+      "titulo": "No climatério e na menopausa",
+      "itens": [
+        "Pelo menos 150 minutos por semana de atividade moderada, como caminhada ou bicicleta.",
+        "Exercícios de força em pelo menos 2 dias na semana.",
+        "Ajuda o sono, o humor, o peso, os ossos e o coração."
+      ],
+      "imagem": "https://ajudamediko.com.br/mulher-mae/conteudo/imagens/exercicios-climaterio.jpg"
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Ministério da Saúde, Caderneta Brasileira da Gestante",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-mulher/publicacoes/caderneta-brasileira-da-gestante.pdf"
+    },
+    {
+      "nome": "Ministério da Saúde, Guia de Atividade Física para a População Brasileira",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf"
+    },
+    {
+      "nome": "FEBRASGO",
+      "url": "https://www.febrasgo.org.br/"
+    }
+  ]
+}

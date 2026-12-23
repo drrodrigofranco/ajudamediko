@@ -1,0 +1,83 @@
+{
+  "ativo": true,
+  "revisado": "2026-12",
+  "titulo": "Remédios, vitaminas e vacinas na gravidez: o que o Ministério da Saúde recomenda",
+  "resumo": "Ácido fólico, ferro, cálcio e vacinas: para que servem e até quando usar.",
+  "imagem": "https://ajudamediko.com.br/mulher-mae/conteudo/imagens/medicacoes-gestacao.jpg",
+  "aviso": "Este texto é informativo. Quem indica o remédio e a dose é a equipe do seu pré-natal. Não comece nem pare nada por conta própria.",
+  "secoes": [
+    {
+      "titulo": "Ácido fólico",
+      "texto": [
+        "Ajuda a formar o cérebro e a coluna do bebê (tubo neural)."
+      ],
+      "itens": [
+        "Quanto: 0,4 mg por dia.",
+        "Quando: pelo menos 30 dias antes de engravidar até a 12ª semana.",
+        "Algumas mulheres precisam de dose maior (5 mg), por exemplo quem já teve um bebê com defeito do tubo neural. O médico avalia."
+      ]
+    },
+    {
+      "titulo": "Ferro (sulfato ferroso)",
+      "texto": [
+        "Previne a anemia."
+      ],
+      "itens": [
+        "Quanto: 40 mg de ferro elementar por dia.",
+        "Quando: da confirmação da gravidez até o fim da gestação.",
+        "Depois do parto: continua até o 3º mês.",
+        "Pode dar enjoo, prisão de ventre e fezes escuras. Converse com a equipe antes de parar."
+      ]
+    },
+    {
+      "titulo": "Cálcio (carbonato de cálcio)",
+      "texto": [
+        "Reduz o risco de pré-eclâmpsia (pressão alta na gravidez)."
+      ],
+      "itens": [
+        "Quanto: 2 comprimidos de 1.250 mg por dia (1.000 mg de cálcio).",
+        "Quando: da 12ª semana até o parto.",
+        "Tome com pelo menos 2 horas de diferença do ferro e não em jejum."
+      ]
+    },
+    {
+      "titulo": "AAS 100 mg: só com indicação",
+      "texto": [
+        "Não é para toda gestante. É usado por quem tem risco maior de pré-eclâmpsia, como pressão alta crônica, diabetes, doença renal ou gravidez de gêmeos."
+      ],
+      "itens": [
+        "Só com receita do médico.",
+        "Em geral: à noite, começando entre a 12ª e a 16ª semana (no máximo na 20ª), até a 36ª semana."
+      ]
+    },
+    {
+      "titulo": "Vacinas da gestante",
+      "itens": [
+        "dTpa (tétano, difteria e coqueluche): a partir da 20ª semana, em toda gravidez.",
+        "VSR (vírus da bronquiolite): a partir da 28ª semana, dose única em cada gravidez.",
+        "Gripe: uma dose na temporada, em qualquer fase.",
+        "Covid-19: uma dose em cada gravidez, respeitando 6 meses da última.",
+        "Hepatite B: completar as 3 doses se o esquema não estiver completo.",
+        "Se alguma não puder ser dada na gravidez, é oferecida depois do parto."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Ministério da Saúde, Programas de Suplementação de Micronutrientes",
+      "url": "https://nutricao.saude.ms.gov.br/wp-content/uploads/2022/11/caderno_programas_nacionais_suplementacao_micronutrientes.pdf"
+    },
+    {
+      "nome": "Ministério da Saúde, Nota Técnica Conjunta 251/2024 (cálcio)",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2024/nota-tecnica-conjunta-no-251-2024-coemm-cgesmu-dgci-saps-ms-e-cgan-deppros-saps-ms.pdf"
+    },
+    {
+      "nome": "Secretaria da Saúde do RS (AAS e cálcio, conforme o Ministério da Saúde)",
+      "url": "https://saude.rs.gov.br/secretaria-da-saude-orienta-sobre-prevencao-da-pre-eclampsia-com-uso-de-calcio-e-acido-acetilsalicilico"
+    },
+    {
+      "nome": "Ministério da Saúde, Caderneta Brasileira da Gestante",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-mulher/publicacoes/caderneta-brasileira-da-gestante.pdf"
+    }
+  ]
+}

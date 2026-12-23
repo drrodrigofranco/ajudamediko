@@ -1,0 +1,156 @@
+{
+  "ativo": true,
+  "revisado": "2026-12",
+  "titulo": "Métodos anticoncepcionais: como funcionam e quanto protegem",
+  "resumo": "Todos os métodos explicados de forma simples, com a chance de gravidez em um ano.",
+  "imagem": "https://ajudamediko.com.br/mulher-mae/conteudo/imagens/metodos-anticoncepcionais.jpg",
+  "aviso": "Nem todo método serve para toda mulher. A escolha deve ser feita com um profissional de saúde. Só a camisinha protege contra infecções sexualmente transmissíveis.",
+  "secoes": [
+    {
+      "titulo": "Como ler os números",
+      "texto": [
+        "Os números mostram quantas em cada 100 mulheres engravidam em 1 ano de uso no dia a dia, com os esquecimentos e erros comuns (dados da OMS). Quanto menor, mais protege."
+      ]
+    },
+    {
+      "titulo": "Implante no braço",
+      "texto": [
+        "Uma pequena haste sob a pele que libera hormônio por até 3 anos. A fertilidade volta rápido ao retirar. O SUS passou a oferecer em 2025; pergunte na unidade de saúde."
+      ],
+      "itens": [
+        "Gravidez em 1 ano: menos de 1 em 100 (0,1)."
+      ]
+    },
+    {
+      "titulo": "DIU de cobre",
+      "texto": [
+        "Colocado dentro do útero pelo profissional. Não tem hormônio e dura vários anos. Pode aumentar o fluxo e a cólica. Disponível no SUS."
+      ],
+      "itens": [
+        "Gravidez em 1 ano: menos de 1 em 100 (0,8)."
+      ]
+    },
+    {
+      "titulo": "DIU hormonal",
+      "texto": [
+        "Também fica dentro do útero e libera levonorgestrel. Costuma diminuir o fluxo."
+      ],
+      "itens": [
+        "Gravidez em 1 ano: menos de 1 em 100 (0,7)."
+      ]
+    },
+    {
+      "titulo": "Laqueadura e vasectomia",
+      "texto": [
+        "Cirurgias para quem não quer mais ter filhos; considere definitivas. A vasectomia, no homem, é mais simples. No SUS há regras de idade e prazo: informe-se na unidade de saúde."
+      ],
+      "itens": [
+        "Laqueadura: 0,5 em 100.",
+        "Vasectomia: 0,15 em 100."
+      ]
+    },
+    {
+      "titulo": "Injeção mensal",
+      "texto": [
+        "Dois hormônios, aplicados todo mês. Disponível no SUS."
+      ],
+      "itens": [
+        "Gravidez em 1 ano: cerca de 3 em 100."
+      ]
+    },
+    {
+      "titulo": "Injeção trimestral",
+      "texto": [
+        "Só progestagênio, a cada 3 meses. A menstruação pode parar ou ficar irregular e a fertilidade pode demorar a voltar. Disponível no SUS."
+      ],
+      "itens": [
+        "Gravidez em 1 ano: cerca de 4 em 100."
+      ]
+    },
+    {
+      "titulo": "Pílula combinada",
+      "texto": [
+        "Um comprimido por dia, com dois hormônios. Não é indicada para quem fuma e tem mais de 35 anos, tem enxaqueca com aura ou já teve trombose, entre outras situações."
+      ],
+      "itens": [
+        "Gravidez em 1 ano: cerca de 7 em 100."
+      ]
+    },
+    {
+      "titulo": "Minipílula",
+      "texto": [
+        "Só progestagênio, todos os dias no mesmo horário. Muito usada na amamentação."
+      ],
+      "itens": [
+        "Gravidez em 1 ano: cerca de 7 em 100."
+      ]
+    },
+    {
+      "titulo": "Adesivo e anel vaginal",
+      "texto": [
+        "Liberam hormônios pela pele (adesivo, trocado toda semana) ou pela vagina (anel, mensal). Têm as mesmas restrições da pílula combinada."
+      ],
+      "itens": [
+        "Gravidez em 1 ano: cerca de 7 em 100."
+      ]
+    },
+    {
+      "titulo": "Camisinha externa (masculina) e interna (feminina)",
+      "texto": [
+        "A única que protege contra HIV e outras infecções. Use em todas as relações, do começo ao fim. Gratuita no SUS."
+      ],
+      "itens": [
+        "Externa: cerca de 13 em 100.",
+        "Interna: cerca de 21 em 100."
+      ]
+    },
+    {
+      "titulo": "Amamentação como método",
+      "texto": [
+        "Só vale com as três condições juntas: bebê com menos de 6 meses, mamando só no peito, dia e noite, e menstruação que ainda não voltou."
+      ],
+      "itens": [
+        "Gravidez em 6 meses: cerca de 2 em 100."
+      ]
+    },
+    {
+      "titulo": "Tabelinha, muco e temperatura",
+      "texto": [
+        "Evitam relação sem proteção nos dias férteis. Falham mais, principalmente com ciclo irregular."
+      ],
+      "itens": [
+        "Tabelinha pelo calendário: cerca de 15 em 100.",
+        "Combinar muco e temperatura com orientação (sintotérmico): cerca de 2 em 100."
+      ]
+    },
+    {
+      "titulo": "Coito interrompido",
+      "texto": [
+        "Retirar o pênis antes da ejaculação. Falha muito e não protege contra infecções."
+      ],
+      "itens": [
+        "Gravidez em 1 ano: cerca de 20 em 100."
+      ]
+    },
+    {
+      "titulo": "Pílula do dia seguinte",
+      "texto": [
+        "É para emergência, não para uso de rotina. Tome o quanto antes, até 5 dias depois da relação; quanto mais cedo, melhor. O DIU de cobre colocado em até 5 dias também serve como emergência. Disponível no SUS."
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "OMS, mecanismos de ação e eficácia dos métodos",
+      "url": "https://cdn.who.int/media/docs/default-source/reproductive-health/contraception-family-planning/mechanisms-of-action-and-effectiveness-of-contraception-methods.pdf?sfvrsn=e39a69c2"
+    },
+    {
+      "nome": "FEBRASGO, escolha do método contraceptivo (2026)",
+      "url": "https://www.febrasgo.org.br/noticia/metodo-contraceptivo-escolha-deve-considerar-seguranca-perfil-clinico-e-estilo-de-vida-da-mulher/"
+    },
+    {
+      "nome": "Ministério da Saúde, implante contraceptivo no SUS",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2025/julho/implante-contraceptivo-mais-moderno-sera-oferecido-no-sus"
+    }
+  ]
+}
