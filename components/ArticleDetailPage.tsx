@@ -3,6 +3,7 @@ import React from 'react';
 import LogoMark from './LogoMark';
 import * as Icons from 'lucide-react';
 import { articlesData } from '../articlesData';
+import ArticleIndex, { headingId } from './ArticleIndex';
 import { renderBodyWithLinks } from './renderBodyWithLinks';
 import AppMulherCard, { APP_CARD_EXAM_IDS } from './AppMulherCard';
 import { examsData } from '../examsData';
@@ -18,6 +19,11 @@ interface ArticleDetailPageProps {
 
 const ArticleDetailPage: React.FC<ArticleDetailPageProps> = ({ articleId, navigateTo }) => {
   const article = articlesData.find(a => a.id === articleId);
+  const indexItems = React.useMemo(
+    () => (article?.sectionHeadings ?? []).flatMap(h => (h ? [{ id: headingId(h), label: h }] : [])),
+    [article],
+  );
+  const hasIndex = indexItems.length > 1;
   const relatedExam = article?.relatedExamId ? examsData.find(e => e.id === article.relatedExamId) : undefined;
 
   // Artigos do aplicativo sao nacionais: tira os metadados de local (cidade/coordenadas)
@@ -116,7 +122,7 @@ const ArticleDetailPage: React.FC<ArticleDetailPageProps> = ({ articleId, naviga
 
       {/* Hero Section */}
       <section className="bg-ink text-white py-20 lg:py-28 relative overflow-hidden">
-        <div className="max-w-3xl mx-auto px-4 text-center relative z-10">
+        <div className="max-w-4xl mx-auto px-4 text-center relative z-10">
           <a
             href="/blog"
             onClick={(e) => navigateTo('/blog', e)}
@@ -125,7 +131,7 @@ const ArticleDetailPage: React.FC<ArticleDetailPageProps> = ({ articleId, naviga
             <Icons.ArrowLeft className="w-4 h-4 mr-2" />
             Voltar para o Blog
           </a>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-serif font-semibold leading-tight mb-6">
+          <h1 className="text-4xl lg:text-[58px] font-serif font-semibold leading-[1.05] mb-6">
             {article.title}
           </h1>
           <div className="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-ink-3 text-brand-pale text-xs font-bold tracking-wide">
@@ -139,22 +145,28 @@ const ArticleDetailPage: React.FC<ArticleDetailPageProps> = ({ articleId, naviga
       </section>
 
       {/* Corpo do artigo */}
-      <section className="py-16 max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 flex-grow w-full">
+      <div className={`py-16 mx-auto px-4 sm:px-6 lg:px-8 flex-grow w-full ${hasIndex ? 'max-w-6xl lg:grid lg:grid-cols-[minmax(0,1fr)_300px] lg:gap-12 lg:items-start' : 'max-w-3xl'}`}>
+        {hasIndex && (
+          <aside className="mb-8 lg:mb-0 lg:order-2 lg:sticky lg:top-28 lg:max-h-[calc(100vh-8rem)] lg:overflow-y-auto">
+            <ArticleIndex items={indexItems} />
+          </aside>
+        )}
+        <section className="min-w-0">
         <article className="bg-white p-8 sm:p-10 rounded-lg border border-gray-200 space-y-5">
           {article.body.map((paragraph, i) => (
             <React.Fragment key={i}>
               {article.sectionHeadings?.[i] && (
-                <h2 className="text-lg font-serif font-semibold text-ink pt-1">
+                <h2 id={headingId(article.sectionHeadings[i]!)} className="scroll-mt-28 text-[26px] lg:text-[32px] leading-[1.15] font-serif font-bold text-ink pt-4">
                   {article.sectionHeadings[i]}
                 </h2>
               )}
-              <p className="text-gray-600 text-sm leading-relaxed">
+              <p className="text-gray-700 text-lg lg:text-xl leading-[1.625]">
                 {renderBodyWithLinks(paragraph, navigateTo)}
               </p>
               {article.table?.after === i && (
                 <figure>
                   <div className="overflow-x-auto">
-                    <table className="w-full text-left text-xs text-gray-600">
+                    <table className="w-full text-left text-sm lg:text-base text-gray-700">
                       <thead>
                         <tr className="border-b-2 border-gray-200">
                           {article.table.headers.map((h) => (
@@ -174,7 +186,7 @@ const ArticleDetailPage: React.FC<ArticleDetailPageProps> = ({ articleId, naviga
                     </table>
                   </div>
                   {article.table.note && (
-                    <figcaption className="text-[11px] text-gray-400 mt-2">{article.table.note}</figcaption>
+                    <figcaption className="text-sm text-gray-500 mt-2">{article.table.note}</figcaption>
                   )}
                 </figure>
               )}
@@ -184,10 +196,10 @@ const ArticleDetailPage: React.FC<ArticleDetailPageProps> = ({ articleId, naviga
 
         {article.references && article.references.length > 0 && (
           <div className="mt-6 pt-6 border-t border-gray-200">
-            <h2 className="text-[10px] font-bold text-gray-400 tracking-wide mb-3">Referências Bibliográficas</h2>
+            <h2 className="text-base font-bold text-gray-500 mb-3">Referências Bibliográficas</h2>
             <ol className="space-y-2">
               {article.references.map((ref, i) => (
-                <li key={i} className="text-xs text-gray-500 leading-relaxed">
+                <li key={i} className="text-sm text-gray-600 leading-relaxed">
                   {i + 1}.{' '}
                   <a
                     href={ref.url}
@@ -203,7 +215,7 @@ const ArticleDetailPage: React.FC<ArticleDetailPageProps> = ({ articleId, naviga
           </div>
         )}
 
-        <p className="text-xs text-gray-400 italic mt-6 leading-relaxed">
+        <p className="text-sm text-gray-500 italic mt-6 leading-relaxed">
           {article.disclaimer}
         </p>
 
@@ -231,7 +243,8 @@ const ArticleDetailPage: React.FC<ArticleDetailPageProps> = ({ articleId, naviga
             </a>
           </div>
         )}
-      </section>
+        </section>
+      </div>
 
       {/* Footer */}
       <footer className="bg-ink text-white pt-16 pb-12 border-t border-teal-500/10 mt-auto">
