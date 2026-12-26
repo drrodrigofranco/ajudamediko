@@ -112,7 +112,7 @@ const BlogPage: React.FC<BlogPageProps> = ({ navigateTo }) => {
       <section className="py-16 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 flex-grow w-full">
         <div className="flex items-center gap-3 mb-8">
           <Icons.BookOpen className="w-5 h-5 text-brand" />
-          <h2 className="text-2xl font-serif font-semibold text-ink">Últimas Publicações</h2>
+          <h2 className="text-[26px] lg:text-[32px] font-serif font-bold text-ink">Últimas Publicações</h2>
         </div>
         {feed.length === 0 ? (
           <p className="text-center text-gray-500">Nenhuma matéria publicada ainda. Volte em breve.</p>
@@ -125,7 +125,7 @@ const BlogPage: React.FC<BlogPageProps> = ({ navigateTo }) => {
                 onClick={(e) => navigateTo(`/blog/${entry.id}`, e)}
                 className="block bg-white p-8 rounded-lg border border-gray-200 hover:border-brand/20 transition-all group"
               >
-                <div className="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                <div className="flex flex-wrap items-center gap-3 text-sm lg:text-base text-gray-500 mb-3">
                   <Icons.Calendar className="w-3.5 h-3.5" />
                   <time dateTime={entry.publishedOn}>
                     {new Date(entry.publishedOn + 'T00:00:00').toLocaleDateString('pt-BR', { day: '2-digit', month: 'long', year: 'numeric' })}
@@ -133,9 +133,9 @@ const BlogPage: React.FC<BlogPageProps> = ({ navigateTo }) => {
                   <span>·</span>
                   <span className="font-semibold text-brand">{entry.byline}</span>
                 </div>
-                <h3 className="text-xl font-serif font-semibold text-ink mb-2 group-hover:text-brand transition-colors">{entry.title}</h3>
-                <p className="text-gray-500 text-sm leading-relaxed line-clamp-2 mb-4">{entry.excerpt}</p>
-                <span className="inline-flex items-center gap-1.5 text-sm font-bold text-brand">
+                <h3 className="text-2xl lg:text-[28px] leading-[1.2] font-serif font-semibold text-ink mb-2 group-hover:text-brand transition-colors">{entry.title}</h3>
+                <p className="text-gray-700 text-lg leading-[1.625] line-clamp-3 mb-4">{entry.excerpt}</p>
+                <span className="inline-flex items-center gap-1.5 text-base font-bold text-brand">
                   {entry.linkLabel}
                   <Icons.ChevronRight className="w-3.5 h-3.5" />
                 </span>

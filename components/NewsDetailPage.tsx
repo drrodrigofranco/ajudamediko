@@ -1,6 +1,7 @@
 import { TECHNICAL_DIRECTOR_LINE } from '../doctorsData';
 import React from 'react';
 import LogoMark from './LogoMark';
+import ArticleIndex, { headingId } from './ArticleIndex';
 import * as Icons from 'lucide-react';
 import { curatedNews, CuratedNewsItem } from '../curatedNewsData';
 import { examsData } from '../examsData';
@@ -23,7 +24,7 @@ const NewsImage: React.FC<{ image: NonNullable<CuratedNewsItem['images']>[number
       loading="lazy"
     />
     {image.credit && (
-      <figcaption className="text-[10px] text-gray-400 mt-2 text-center">
+      <figcaption className="text-sm text-gray-500 mt-2 text-center">
         Imagem ilustrativa. Crédito:{' '}
         {image.creditUrl ? (
           <a href={image.creditUrl} target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-500">
@@ -41,6 +42,16 @@ const NewsDetailPage: React.FC<NewsDetailPageProps> = ({ newsId, navigateTo }) =
   const paragraphs = news ? news.summary.split('\n\n') : [];
   const heroImages = news?.images?.filter(img => img.afterParagraph === undefined) ?? [];
   const inlineImages = new Map((news?.images ?? []).filter(img => img.afterParagraph !== undefined).map(img => [img.afterParagraph!, img]));
+
+  // Indice lateral (so no computador), quando a materia tem subtitulos.
+  const indexItems = React.useMemo(
+    () => (news?.summary.split('\n\n') ?? [])
+      .map((_, i) => news?.sectionHeadings?.[i])
+      .filter((h): h is string => Boolean(h))
+      .map(h => ({ id: headingId(h), label: h })),
+    [news],
+  );
+  const hasIndex = indexItems.length > 1;
 
   useSEO({
     title: news
@@ -125,7 +136,7 @@ const NewsDetailPage: React.FC<NewsDetailPageProps> = ({ newsId, navigateTo }) =
 
       {/* Hero Section */}
       <section className="bg-ink text-white py-20 lg:py-28 relative overflow-hidden">
-        <div className="max-w-3xl mx-auto px-4 text-center relative z-10">
+        <div className="max-w-4xl mx-auto px-4 text-center relative z-10">
           <a
             href="/blog"
             onClick={(e) => navigateTo('/blog', e)}
@@ -134,7 +145,7 @@ const NewsDetailPage: React.FC<NewsDetailPageProps> = ({ newsId, navigateTo }) =
             <Icons.ArrowLeft className="w-4 h-4 mr-2" />
             Voltar para o Blog
           </a>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-serif font-semibold leading-tight mb-6">
+          <h1 className="text-4xl lg:text-[58px] font-serif font-semibold leading-[1.05] mb-6">
             {news.title}
           </h1>
           <div className="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-ink-3 text-brand-pale text-xs font-bold tracking-wide">
@@ -148,18 +159,24 @@ const NewsDetailPage: React.FC<NewsDetailPageProps> = ({ newsId, navigateTo }) =
       </section>
 
       {/* Corpo da materia */}
-      <section className="py-16 max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 flex-grow w-full">
+      <div className={`py-16 mx-auto px-4 sm:px-6 lg:px-8 flex-grow w-full ${hasIndex ? 'max-w-6xl lg:grid lg:grid-cols-[minmax(0,1fr)_300px] lg:gap-12 lg:items-start' : 'max-w-3xl'}`}>
+        {hasIndex && (
+          <aside className="hidden lg:block lg:order-2 lg:sticky lg:top-28 lg:max-h-[calc(100vh-8rem)] lg:overflow-y-auto">
+            <ArticleIndex items={indexItems} />
+          </aside>
+        )}
+        <section className="min-w-0">
         {heroImages.map((image, i) => <NewsImage key={i} image={image} />)}
 
         <article className="bg-white p-8 sm:p-10 rounded-lg border border-gray-200 space-y-5">
           {paragraphs.map((paragraph, i) => (
             <React.Fragment key={i}>
               {news.sectionHeadings?.[i] && (
-                <h2 className="text-lg font-serif font-semibold text-ink pt-1">
+                <h2 id={headingId(news.sectionHeadings[i]!)} className="scroll-mt-28 text-[26px] lg:text-[32px] leading-[1.15] font-serif font-bold text-ink pt-4">
                   {news.sectionHeadings[i]}
                 </h2>
               )}
-              <p className="text-gray-600 text-sm leading-relaxed">
+              <p className="text-gray-700 text-lg lg:text-xl leading-[1.625]">
                 {paragraph}
               </p>
               {inlineImages.has(i) && <NewsImage image={inlineImages.get(i)!} />}
@@ -214,10 +231,10 @@ const NewsDetailPage: React.FC<NewsDetailPageProps> = ({ newsId, navigateTo }) =
 
         {news.references && news.references.length > 0 && (
           <div className="mt-6 pt-6 border-t border-gray-200">
-            <h2 className="text-[10px] font-bold text-gray-400 tracking-wide mb-3">Referências Bibliográficas</h2>
+            <h2 className="text-base font-bold text-gray-500 mb-3">Referências Bibliográficas</h2>
             <ol className="space-y-2">
               {news.references.map((ref, i) => (
-                <li key={i} className="text-xs text-gray-500 leading-relaxed">
+                <li key={i} className="text-sm text-gray-600 leading-relaxed">
                   {i + 1}.{' '}
                   <a
                     href={ref.url}
@@ -232,7 +249,8 @@ const NewsDetailPage: React.FC<NewsDetailPageProps> = ({ newsId, navigateTo }) =
             </ol>
           </div>
         )}
-      </section>
+        </section>
+      </div>
 
       {/* Footer */}
       <footer className="bg-ink text-white pt-16 pb-12 border-t border-teal-500/10 mt-auto">
