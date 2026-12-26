@@ -29,6 +29,45 @@ export interface OriginalArticle {
 
 export const articlesData: OriginalArticle[] = [
   {
+    // Criado em 26/12/2026, AGUARDANDO revisao do Rodrigo.
+    id: 'idade-gestacional-ultrassom-ou-dum',
+    title: 'Idade gestacional: vale a última menstruação ou o ultrassom?',
+    authorName: 'Dr. Rodrigo Franco',
+    authorCrm: 'CRM-MS 10087',
+    publishedOn: '2026-12-26',
+    relatedExamId: 'obstetrico_sem_doppler',
+    seoTitle: 'Idade gestacional: ultrassom ou última menstruação?',
+    seoDescription: 'Entenda como se calcula a idade gestacional, quando o ultrassom muda a data da última menstruação e por que o exame do começo é importante.',
+    body: [
+      'É uma das dúvidas mais comuns no pré-natal: pela menstruação dá um número de semanas, o ultrassom mostra outro. Qual está certo? Na maioria das vezes os dois se completam, e o médico usa o que for mais confiável no seu caso.',
+      'A conta pela data da última menstruação (DUM) começa no primeiro dia do último sangramento, e não no dia da relação ou da concepção. Ela supõe um ciclo regular de 28 dias, com ovulação perto do 14º dia. Você pode fazer essa conta na nossa [calculadora gestacional](/calculadora-gestacional).',
+      'Muitas mulheres não se encaixam nessa regra. A conta pode errar quando o ciclo é irregular, quando não se tem certeza da data, quando a mulher parou o anticoncepcional há pouco tempo, está amamentando ou teve um sangramento no começo da gravidez que pareceu menstruação.',
+      'No primeiro trimestre, o ultrassom mede o bebê da cabeça ao bumbum (o comprimento cabeça-nádega). Nessa fase os bebês crescem num ritmo muito parecido, por isso a medida indica bem o tempo de gestação. A Sociedade Internacional de Ultrassom em Obstetrícia e Ginecologia (ISUOG) recomenda usar essa medida para estimar a idade gestacional no exame feito entre 11 e 14 semanas, com exceção das gestações por fertilização in vitro.',
+      'O médico compara a data calculada pela menstruação com a do primeiro ultrassom confiável. Se as duas são próximas, costuma valer a da menstruação. Se a diferença passa do limite aceito para aquela fase da gravidez, a data passa a ser a do ultrassom. Esse limite é menor no começo e maior quanto mais avançada está a gestação.',
+      'Definida a data provável do parto, ela deve ficar registrada e acompanhar toda a gravidez. Segundo o Colégio Americano de Obstetras e Ginecologistas (ACOG), mudanças depois disso são para situações raras. Nos ultrassons seguintes, um bebê maior ou menor que o esperado costuma ser avaliado como questão de crescimento, e não como motivo para trocar a data.',
+      'Na fertilização in vitro, a data é calculada a partir das datas do próprio tratamento, que são conhecidas com precisão.',
+      'Para o ACOG, a gestação sem nenhum ultrassom que confirme ou corrija a data antes de 22 semanas é considerada com datação insuficiente. A Organização Mundial da Saúde também tem recomendação específica sobre o ultrassom antes de 24 semanas. Por isso vale não deixar o primeiro exame para depois.',
+      'Anote o primeiro dia da sua última menstruação e conte ao médico se o ciclo é irregular. Guarde o primeiro ultrassom e leve a todas as consultas. No aplicativo [Mulher em Ciclos](/mulher-mae), você pode informar a menstruação ou o ultrassom e acompanhar as semanas. A palavra final sobre a sua data é do médico que faz o seu pré-natal.',
+    ],
+    sectionHeadings: [
+      'Uma dúvida muito comum',
+      'Como é a conta pela menstruação',
+      'Quando essa conta pode errar',
+      'O que o ultrassom mede',
+      'Quando o ultrassom muda a data',
+      'A data não muda a cada exame',
+      'Fertilização in vitro',
+      'Por que fazer o ultrassom cedo',
+      'O que levar para a consulta',
+    ],
+    references: [
+      { label: 'ACOG, AIUM e SMFM. Committee Opinion nº 700: Methods for Estimating the Due Date. Obstetrics & Gynecology, 2017;129:e150-e154.', url: 'https://doi.org/10.1097/AOG.0000000000002046' },
+      { label: 'ISUOG Practice Guidelines: performance of 11-14-week ultrasound scan. Ultrasound in Obstetrics & Gynecology, 2023;61:127-143.', url: 'https://doi.org/10.1002/uog.26106' },
+      { label: 'Organização Mundial da Saúde. Maternal and fetal assessment update: imaging ultrasound before 24 weeks of pregnancy. 2022.', url: 'https://www.who.int/publications/i/item/9789240046009' },
+    ],
+    disclaimer: 'Este conteúdo é educativo e não substitui uma consulta médica. A idade gestacional e a data provável do parto devem ser definidas pelo médico que acompanha o seu pré-natal.',
+  },
+  {
     // Criado em 04/12/2026, AGUARDANDO revisao do Rodrigo (publishedOn provisorio).
     id: 'aplicativo-controle-menstrual',
     title: 'Aplicativo de controle menstrual: como usar no dia a dia',
