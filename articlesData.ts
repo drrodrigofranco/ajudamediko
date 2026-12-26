@@ -29,7 +29,7 @@ export interface OriginalArticle {
 
 export const articlesData: OriginalArticle[] = [
   {
-    // Criado em 26/12/2026, AGUARDANDO revisao do Rodrigo.
+    // Criado e aprovado pelo Rodrigo em 26/12/2026.
     id: 'idade-gestacional-ultrassom-ou-dum',
     title: 'Idade gestacional: vale a última menstruação ou o ultrassom?',
     authorName: 'Dr. Rodrigo Franco',
