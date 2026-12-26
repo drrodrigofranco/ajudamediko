@@ -20,6 +20,8 @@ export interface OriginalArticle {
   // Bibliografia opcional - cada item vira um link clicavel no rodape. So incluir
   // estudos reais e verificados (ex: conferidos no PubMed), nunca inventados.
   references?: { label: string; url: string }[];
+  // Tabela opcional, mostrada logo depois do paragrafo de indice `after`.
+  table?: { after: number; headers: string[]; rows: string[][]; note?: string };
   // Opcionais: sobrescrevem title/meta description gerados automaticamente (que
   // truncam o titulo/1o paragrafo). Titulo final <= ~60 chars, descricao <= 155.
   seoTitle?: string;
@@ -49,6 +51,19 @@ export const articlesData: OriginalArticle[] = [
       'Para o ACOG, a gestação sem nenhum ultrassom que confirme ou corrija a data antes de 22 semanas é considerada com datação insuficiente. A Organização Mundial da Saúde também tem recomendação específica sobre o ultrassom antes de 24 semanas. Por isso vale não deixar o primeiro exame para depois.',
       'Anote o primeiro dia da sua última menstruação e conte ao médico se o ciclo é irregular. Guarde o primeiro ultrassom e leve a todas as consultas. No aplicativo [Mulher em Ciclos](/mulher-mae), você pode informar a menstruação ou o ultrassom e acompanhar as semanas. A palavra final sobre a sua data é do médico que faz o seu pré-natal.',
     ],
+    table: {
+      after: 4,
+      headers: ['Semana do ultrassom (pela DUM)', 'Medida usada', 'A data muda se a diferença for maior que'],
+      rows: [
+        ['Até 8 semanas e 6 dias', 'CCN', '5 dias'],
+        ['De 9 semanas a 13 semanas e 6 dias', 'CCN', '7 dias'],
+        ['De 14 semanas a 15 semanas e 6 dias', 'Cabeça, barriga e fêmur', '7 dias'],
+        ['De 16 semanas a 21 semanas e 6 dias', 'Cabeça, barriga e fêmur', '10 dias'],
+        ['De 22 semanas a 27 semanas e 6 dias', 'Cabeça, barriga e fêmur', '14 dias'],
+        ['A partir de 28 semanas', 'Cabeça, barriga e fêmur', '21 dias'],
+      ],
+      note: 'CCN: comprimento cabeça-nádega. Fonte: ACOG, AIUM e SMFM, Committee Opinion nº 700 (2017).',
+    },
     sectionHeadings: [
       'Uma dúvida muito comum',
       'Como é a conta pela menstruação',

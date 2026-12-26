@@ -151,6 +151,33 @@ const ArticleDetailPage: React.FC<ArticleDetailPageProps> = ({ articleId, naviga
               <p className="text-gray-600 text-sm leading-relaxed">
                 {renderBodyWithLinks(paragraph, navigateTo)}
               </p>
+              {article.table?.after === i && (
+                <figure>
+                  <div className="overflow-x-auto">
+                    <table className="w-full text-left text-xs text-gray-600">
+                      <thead>
+                        <tr className="border-b-2 border-gray-200">
+                          {article.table.headers.map((h) => (
+                            <th key={h} scope="col" className="py-2 pr-3 font-semibold text-ink align-bottom">{h}</th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {article.table.rows.map((row) => (
+                          <tr key={row[0]} className="border-b border-gray-100">
+                            {row.map((cell, c) => (
+                              <td key={c} className="py-2 pr-3 align-top">{cell}</td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                  {article.table.note && (
+                    <figcaption className="text-[11px] text-gray-400 mt-2">{article.table.note}</figcaption>
+                  )}
+                </figure>
+              )}
             </React.Fragment>
           ))}
         </article>
