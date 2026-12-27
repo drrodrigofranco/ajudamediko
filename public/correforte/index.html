@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Correforte: app de corrida e treino de academia</title>
+<meta name="description" content="App de corrida com GPS e pace, zona alvo, caminhada e ciclismo, além de treino de academia, musculação e calistenia em casa. Em breve na Google Play.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://francobox.com/correforte">
+<link rel="icon" href="/img/correforte-icone.png">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Francobox">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://francobox.com/correforte">
+<meta property="og:title" content="Correforte: app de corrida e treino de academia">
+<meta property="og:description" content="App de corrida com GPS e pace, zona alvo, caminhada e ciclismo, além de treino de academia, musculação e calistenia em casa. Em breve na Google Play.">
+<meta property="og:image" content="https://francobox.com/img/correforte-compartilhar.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MobileApplication", "@id": "https://francobox.com/correforte#app", "name": "Correforte", "alternateName": "App de corrida: Correforte", "description": "App de corrida com GPS e pace, zona alvo, caminhada e ciclismo, além de treino de academia, musculação e calistenia em casa. Em breve na Google Play.", "url": "https://francobox.com/correforte", "operatingSystem": "Android", "applicationCategory": "HealthApplication", "inLanguage": "pt-BR", "image": "https://francobox.com/img/correforte-compartilhar.jpg", "publisher": {"@type": "Organization", "name": "Francobox", "url": "https://francobox.com"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O que é o Correforte?", "acceptedAnswer": {"@type": "Answer", "text": "É um app de corrida e de treino de academia para Android. Registra corrida, caminhada e ciclismo por GPS e traz fichas de exercícios, registro de séries, calorias e IMC. Ainda não está na Google Play."}}, {"@type": "Question", "name": "O app de corrida mostra o pace?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Durante a atividade ele mostra tempo, distância e ritmo (pace) e, no fim, as parciais por quilômetro e o trajeto no mapa."}}, {"@type": "Question", "name": "Tem planilha de corrida para iniciantes?", "acceptedAnswer": {"@type": "Answer", "text": "Tem planos prontos, semana a semana, baseados no programa para iniciantes do NHS, o serviço de saúde britânico, alternando corrida e caminhada."}}, {"@type": "Question", "name": "Dá para usar como app de academia e treino em casa?", "acceptedAnswer": {"@type": "Answer", "text": "Dá. São 130 fichas com fotos, exemplo de ficha de treino para academia ou para casa (peso do corpo, elástico e pesos caseiros) e registro de séries."}}, {"@type": "Question", "name": "O Correforte substitui o professor de Educação Física?", "acceptedAnswer": {"@type": "Answer", "text": "Não. O aplicativo serve para tirar dúvidas e não é a sua principal fonte de treinamento. Treine com o acompanhamento de um profissional de Educação Física."}}]}]}</script>
+<style>
+:root{--bg:#fff;--fg:#1d2433;--muted:#5b6475;--accent:#0f766e;--accent-soft:#e3f4f1;--line:#e3e6ec;--card:#fafbfd;--warn:#fff4d6}
+@media (prefers-color-scheme:dark){:root{--bg:#14171f;--fg:#e8eaf0;--muted:#a3abbb;--accent:#5eead4;--accent-soft:#16282a;--line:#2a2f3b;--card:#1b1f29;--warn:#2d2610}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.preview{background:var(--warn);padding:8px 16px;text-align:center;font-size:.9rem;border-bottom:1px solid var(--line)}
+header.hero{background:var(--accent-soft);padding:44px 16px 32px;text-align:center}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+h1{font-size:1.75rem;line-height:1.25;color:var(--accent);margin:.1em 0 .3em}
+.lead{font-size:1.1rem;max-width:640px;margin:0 auto}
+section{padding:28px 0 4px}
+h2{font-size:1.35rem;margin:0 0 .6em;border-bottom:1px solid var(--line);padding-bottom:.25em}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card h3{margin:0 0 .4em;font-size:1.05rem;color:var(--accent)}
+.card p{margin:0}
+.note{background:var(--card);border-left:4px solid var(--accent);padding:12px 16px;border-radius:6px;margin:16px 0}
+a{color:var(--accent)}
+.badge{display:inline-block;margin-top:18px;padding:12px 26px;background:var(--accent);color:#fff;border-radius:999px;font-weight:700;font-size:1.05rem}
+.btn-sub{margin:8px 0 0;font-size:.9rem;color:var(--muted)}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}
+summary{cursor:pointer;font-weight:600}
+footer{margin:40px 0 24px;color:var(--muted);font-size:.9rem;text-align:center}
+table{border-collapse:collapse;width:100%;font-size:.95rem;margin:1em 0}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+blockquote{margin:1em 0;padding:8px 16px;border-left:4px solid var(--accent);background:var(--card)}
+
+.hero{display:flex;align-items:center;gap:16px;margin:8px 0 4px}
+.hero h1{margin:0}
+.app-icon{width:80px;height:80px;border-radius:18px;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.shots{display:grid;gap:12px;grid-template-columns:repeat(3,1fr);margin:24px 0}
+.shots img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);box-shadow:0 2px 8px rgba(0,0,0,.12)}
+@media(max-width:520px){.shots{grid-template-columns:repeat(3,1fr);gap:6px}.hero{flex-direction:column;align-items:flex-start}}
+
+</style>
+</head>
+<body>
+<div class="preview"><strong>Em breve.</strong> O aplicativo ainda não está na Google Play.</div>
+<main class="wrap">
+<div class="hero"><img class="app-icon" src="/img/correforte-icone.png" alt="Ícone do Correforte" width="96" height="96"><h1>Correforte: app de corrida e treino de academia</h1></div>
+<p class="lead">O Correforte é um app para correr, caminhar e pedalar com GPS e para acompanhar o treino de academia, a musculação e a calistenia. Tudo em português, com linguagem simples.</p>
+<p><span class="badge">Em breve na Google Play</span></p>
+<section class="shots" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">
+<img src="/img/correforte-tela-1.jpg" alt="Tela inicial do Correforte com IMC, corrida e academia" loading="lazy">
+<img src="/img/correforte-tela-2.jpg" alt="App de corrida: só correr, zona alvo, meta, intervalado e planos" loading="lazy">
+<img src="/img/correforte-tela-3.jpg" alt="App de academia: exercícios, peso máximo, atividade e refeições" loading="lazy">
+<img src="/img/correforte-tela-4.jpg" alt="Lista de exercícios de musculação com fotos" loading="lazy">
+</section>
+<section>
+<h2>App de corrida, caminhada e ciclismo</h2>
+<p>Para quem quer só correr e registrar o percurso, ou treinar com orientação.</p>
+<ul>
+<li><strong>GPS de corrida:</strong> trajeto no mapa, distância, tempo, pace e parciais por quilômetro.</li>
+<li><strong>Só correr:</strong> um toque para registrar corrida ou caminhada, com as calorias estimadas. No ciclismo, o mesmo para o pedal.</li>
+<li><strong>Zona alvo de treinamento:</strong> pela frequência cardíaca, com aviso por voz; aceita cinta cardíaca Bluetooth.</li>
+<li><strong>Meta e treino intervalado:</strong> distância, tempo ou ritmo.</li>
+<li><strong>Corrida para iniciantes:</strong> planilha semana a semana baseada no programa do NHS.</li>
+<li><strong>Contador de passos</strong> durante a corrida ou a caminhada.</li>
+<li>Histórico, relatórios, recordes, controle de tênis e bicicleta e imagem do trajeto para compartilhar.</li>
+</ul>
+</section>
+<section>
+<h2>App de academia, musculação e calistenia</h2>
+<ul>
+<li><strong>130 exercícios</strong> com fotos do começo e do fim do movimento e como fazer.</li>
+<li><strong>Ficha de treino:</strong> exemplo de treino de academia ou de treino em casa, por objetivo.</li>
+<li><strong>Calistenia:</strong> exercícios com o peso do corpo.</li>
+<li><strong>Peso máximo</strong> estimado sem testar a carga total, registro de séries e gráfico de evolução.</li>
+</ul>
+</section>
+<section>
+<h2>Calorias, IMC e evolução</h2>
+<ul>
+<li><strong>Contador de calorias</strong> das refeições por medida de casa (colher, concha, unidade).</li>
+<li>Estimativa do gasto de calorias das atividades do dia.</li>
+<li><strong>Calculadora de IMC</strong> com a faixa de peso adequado e gráfico de peso e IMC.</li>
+<li>Antes e depois: compare duas fotos e compartilhe.</li>
+</ul>
+<div class="note"><strong>Importante:</strong> o aplicativo serve para tirar dúvidas e não é a sua principal fonte de treinamento. Treine com o acompanhamento de um profissional de Educação Física. Calorias e peso máximo são estimativas. Em caso de doença ou dúvida, converse com o seu médico.</div>
+</section>
+<section>
+<h2>Um app fitness para treino e corrida</h2>
+<p>O Correforte reúne num só lugar o que costuma ficar em vários: app de treino, app de musculação, app de calistenia e app de exercícios, com app de caminhada e app de ciclismo. No treino de corrida, o GPS de corrida mostra o pace, e a planilha de corrida ajuda quem está começando. Na academia, “meu treino” fica registrado série por série, para você acompanhar a evolução.</p>
+</section>
+<section>
+<h2>Seus dados e anúncios</h2>
+<p>Os seus registros ficam no seu aparelho. A versão gratuita tem anúncios, e haverá um plano Premium para tirá-los. O mapa e a previsão do tempo usam a internet; o clima envia apenas a posição aproximada, quando você toca para consultar.</p>
+</section>
+<section>
+<h2>Perguntas frequentes</h2>
+<details><summary>O que é o Correforte?</summary><p>É um app de corrida e de treino de academia para Android. Registra corrida, caminhada e ciclismo por GPS e traz fichas de exercícios, registro de séries, calorias e IMC. Ainda não está na Google Play.</p></details>
+<details><summary>O app de corrida mostra o pace?</summary><p>Sim. Durante a atividade ele mostra tempo, distância e ritmo (pace) e, no fim, as parciais por quilômetro e o trajeto no mapa.</p></details>
+<details><summary>Tem planilha de corrida para iniciantes?</summary><p>Tem planos prontos, semana a semana, baseados no programa para iniciantes do NHS, o serviço de saúde britânico, alternando corrida e caminhada.</p></details>
+<details><summary>Dá para usar como app de academia e treino em casa?</summary><p>Dá. São 130 fichas com fotos, exemplo de ficha de treino para academia ou para casa (peso do corpo, elástico e pesos caseiros) e registro de séries.</p></details>
+<details><summary>O Correforte substitui o professor de Educação Física?</summary><p>Não. O aplicativo serve para tirar dúvidas e não é a sua principal fonte de treinamento. Treine com o acompanhamento de um profissional de Educação Física.</p></details>
+
+</section>
+<footer>Francobox · <a href="https://francobox.com/">francobox.com</a></footer>
+</main>
+</body>
+</html>

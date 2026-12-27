@@ -469,3 +469,5 @@ pode ser descartada, já que o conteúdo dela foi superado pela publicação rea
 
 ## 27/12/2026 — copias dos apps de saude
 `public/pressao-alta/`, `public/diabetes/` e `public/img/` sao copias de francobox.com (original). REGRA dele: atualizar sempre os dois sites. Links de privacidade aqui terminam em `.html` (sem cleanUrls).
+
+`public/correforte/` (27/12/2026) e copia de francobox.com/correforte.
