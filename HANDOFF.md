@@ -466,3 +466,6 @@ pode ser descartada, já que o conteúdo dela foi superado pela publicação rea
 - `seo-reports/HANDOFF-SEOTOOLS.md` — continuidade específica da ferramentaria de SEO (credenciais, scripts)
 - `seo-reports/RELATORIO-SEO-2026-08.md` — relatório vivo de SEO (achados, correções, dados, pendências)
 - Memória do projeto (fora do repo): `project_ajudamediko_seo.md` no sistema de memória do Claude Code
+
+## 27/12/2026 — copias dos apps de saude
+`public/pressao-alta/`, `public/diabetes/` e `public/img/` sao copias de francobox.com (original). REGRA dele: atualizar sempre os dois sites. Links de privacidade aqui terminam em `.html` (sem cleanUrls).
