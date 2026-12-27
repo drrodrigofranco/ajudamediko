@@ -31,6 +31,52 @@ export interface OriginalArticle {
 
 export const articlesData: OriginalArticle[] = [
   {
+    // Pedido e publicacao autorizada pelo Rodrigo em 27/12/2026.
+    id: 'morfologico-1-ou-2-trimestre-diferenca',
+    title: 'Morfológico do 1º e do 2º trimestre: qual a diferença?',
+    authorName: 'Dr. Rodrigo Franco',
+    authorCrm: 'CRM-MS 10087',
+    publishedOn: '2026-12-27',
+    relatedExamId: 'morfologico2',
+    seoTitle: 'Morfológico 1º x 2º trimestre: qual a diferença?',
+    seoDescription: 'Entenda o que cada ultrassom morfológico avalia, quando fazer o do 1º e o do 2º trimestre e por que um não substitui o outro.',
+    body: [
+      'Os dois se chamam morfológico, mas não são o mesmo exame repetido. Cada um é feito numa fase diferente da gravidez e responde a perguntas diferentes. Por isso um não substitui o outro.',
+      'O morfológico do 1º trimestre é feito entre 11 semanas e 13 semanas e 6 dias. O do 2º trimestre costuma ser marcado entre a 20ª e a 24ª semana. A diretriz da Sociedade Internacional de Ultrassom em Obstetrícia e Ginecologia (ISUOG) aceita esse segundo exame a partir de cerca de 18 semanas.',
+      'No primeiro, o bebê ainda é pequeno. O exame confere os batimentos, o número de bebês, ajuda a confirmar o tempo de gravidez e faz uma primeira avaliação do corpo. É nele que se mede a translucência nucal, um pequeno espaço com líquido na nuca, usado junto com outras informações para estimar o risco de alterações cromossômicas, como a síndrome de Down.',
+      'Esse resultado é um rastreamento, e não um diagnóstico. Um risco aumentado não quer dizer que o bebê tem a alteração: quer dizer que vale investigar melhor. Um risco baixo também não é garantia.',
+      'No segundo, os órgãos já podem ser vistos com muito mais detalhe. O foco é a anatomia: cabeça e cérebro, rosto, coluna, coração, estômago, rins, bexiga, braços, pernas e cordão umbilical. Também se avalia onde está a placenta e, quando indicado, o colo do útero, medido por via transvaginal.',
+      'Mesmo bem feito, o ultrassom não mostra tudo. Algumas alterações só aparecem mais tarde, e a visualização depende da posição do bebê, da fase da gravidez e do corpo da mãe. Quando alguma estrutura não pode ser vista, o indicado é repetir o exame.',
+      'O melhor é fazer os dois, cada um na sua época. Se você perdeu o do 1º trimestre, converse com o médico do pré-natal e não deixe passar o do 2º. A medida da translucência nucal só vale dentro daquele período.',
+      'Leve os exames anteriores e a carteira do pré-natal. Veja também quando agendar o [morfológico do 1º trimestre](/blog/morfologico-1-trimestre-quando-agendar-nova-andradina) e o [morfológico do 2º trimestre](/blog/morfologico-2-trimestre-quando-agendar-nova-andradina). No aplicativo [Mulher em Ciclos](/mulher-mae) você acompanha as semanas da gravidez.',
+    ],
+    sectionHeadings: [
+      'São dois exames diferentes',
+      'Quando fazer cada um',
+      'O que o 1º trimestre avalia',
+      'O que o resultado significa',
+      'O que o 2º trimestre avalia',
+      'O que o exame não garante',
+      'Preciso fazer os dois?',
+      null,
+    ],
+    table: {
+      after: 1,
+      headers: ['', '1º trimestre', '2º trimestre'],
+      rows: [
+        ['Quando', '11 semanas a 13 semanas e 6 dias', '20ª a 24ª semana'],
+        ['Foco principal', 'Risco de alterações cromossômicas e primeira avaliação do bebê', 'Anatomia detalhada do bebê'],
+        ['Destaque', 'Translucência nucal', 'Órgãos, placenta e colo do útero'],
+        ['Jejum', 'Não precisa', 'Não precisa'],
+      ],
+    },
+    references: [
+      { label: 'ISUOG Practice Guidelines (updated): performance of 11-14-week ultrasound scan. Ultrasound Obstet Gynecol, 2023.', url: 'https://doi.org/10.1002/uog.26106' },
+      { label: 'ISUOG Practice Guidelines (updated): performance of the routine mid-trimester fetal ultrasound scan. Ultrasound Obstet Gynecol, 2022.', url: 'https://doi.org/10.1002/uog.24888' },
+    ],
+    disclaimer: 'Este conteúdo é informativo e não substitui uma consulta médica. O momento dos exames de cada gestante deve ser definido com o profissional que acompanha o pré-natal.',
+  },
+  {
     // Criado e aprovado pelo Rodrigo em 26/12/2026.
     id: 'idade-gestacional-ultrassom-ou-dum',
     title: 'Idade gestacional: vale a última menstruação ou o ultrassom?',
@@ -233,7 +279,7 @@ export const articlesData: OriginalArticle[] = [
     seoDescription: 'Quando marcar o ultrassom morfológico do 1º trimestre, o que ele avalia e como se preparar. Exame em Nova Andradina - MS, sem pedido médico.',
     body: [
       'A resposta curta: o morfológico do 1º trimestre deve ser feito entre 11 semanas e 13 semanas e 6 dias de gestação. É uma janela de menos de três semanas. Por isso, o melhor é agendar assim que você estiver chegando na 11ª semana, para ter folga caso a agenda tenha alguns dias de espera.',
-      'Para saber em que semana você está, use a data do primeiro ultrassom da gestação, que costuma ser mais confiável do que a data da última menstruação. Se o primeiro ultrassom foi feito com 7 semanas, por exemplo, a 11ª semana começa quatro semanas depois daquele exame.',
+      'Para saber em que semana você está, use a data provável do parto definida pelo seu médico a partir da última menstruação e do primeiro ultrassom ([entenda como se calcula](/blog/idade-gestacional-ultrassom-ou-dum)). Por exemplo: se hoje você está com 7 semanas, a 11ª semana começa daqui a quatro semanas.',
       'Nesse período a medida da translucência nucal — um pequeno espaço com líquido na nuca do bebê — tem valor para o rastreamento. Fora da janela, essa medida perde parte do seu valor. Se você já passou de 13 semanas e 6 dias, converse com o médico do seu pré-natal sobre o melhor exame para o momento.',
       'Além da translucência nucal, o médico avalia o osso nasal, o fluxo de sangue no ducto venoso e procura malformações físicas que já podem ser vistas nessa fase. Com essas informações é feita uma triagem estatística dos riscos de alterações cromossômicas, como a síndrome de Down. É um exame de rastreamento: ele aponta quem precisa de mais investigação, e não substitui o morfológico do 2º trimestre, que avalia os órgãos do bebê em detalhe mais adiante.',
       'O exame não exige jejum. Beber de 2 a 3 copos de água cerca de 30 minutos antes ajuda, porque a bexiga cheia facilita a visualização pelo abdome. Em alguns casos o exame é complementado pela via transvaginal para ver detalhes com mais nitidez. Traga os exames anteriores da gestação.',
@@ -295,9 +341,9 @@ export const articlesData: OriginalArticle[] = [
     seoDescription: 'Quando marcar o ultrassom morfológico do 2º trimestre, o que ele avalia e o que levar no dia. Exame em Nova Andradina - MS, sem pedido médico.',
     body: [
       'A resposta curta: o morfológico do 2º trimestre deve ser feito entre a 20ª e a 24ª semana de gestação. Na prática, o melhor é agendar quando você estiver chegando na 19ª ou 20ª semana. Assim, mesmo que a agenda tenha alguns dias de espera, o exame ainda cai dentro da janela.',
-      'Para saber em que semana você está, use a data do primeiro ultrassom da gestação, que é mais confiável do que a data da última menstruação. Um exemplo: se no ultrassom de 8 semanas a data provável do parto ficou para 20 de abril, a 20ª semana começa por volta de 1º de dezembro, e a 24ª semana, no fim de dezembro. Quem descobriu a gravidez mais tarde e já está perto da 22ª ou 23ª semana deve marcar logo, sem esperar a próxima consulta do pré-natal.',
+      'Para saber em que semana você está, use a data provável do parto definida pelo seu médico a partir da última menstruação e do primeiro ultrassom ([entenda como se calcula](/blog/idade-gestacional-ultrassom-ou-dum)). Um exemplo: se no ultrassom de 8 semanas a data provável do parto ficou para 20 de abril, a 20ª semana começa por volta de 1º de dezembro, e a 24ª semana, no fim de dezembro. Quem descobriu a gravidez mais tarde e já está perto da 22ª ou 23ª semana deve marcar logo, sem esperar a próxima consulta do pré-natal.',
       'Nessa fase o bebê já tem os órgãos formados e um tamanho que permite ver cada estrutura com detalhe, e ainda há bastante líquido e espaço para ele se mexer. Se você já passou da janela, converse com o médico do seu pré-natal sobre o melhor exame para o momento.',
-      'Durante cerca de uma hora, o médico percorre o corpo do bebê com calma: o cérebro, o rosto, a coluna, o coração, os rins, o estômago, a bexiga, os braços, as pernas e os dedos. Também olha onde o cordão umbilical se liga ao bebê, onde a placenta está e mede o colo do útero, o que ajuda a avaliar o risco de parto prematuro. Ele é diferente do morfológico do 1º trimestre, feito entre 11 semanas e 13 semanas e 6 dias, que tem outro foco, como a translucência nucal. Os dois se complementam, e um não substitui o outro.',
+      'Durante cerca de uma hora, o médico percorre o corpo do bebê com calma: o cérebro, o rosto, a coluna, o coração, os rins, o estômago, a bexiga, os braços, as pernas e os dedos. Também olha onde o cordão umbilical se liga ao bebê, onde a placenta está e mede o colo do útero, o que ajuda a avaliar o risco de parto prematuro. Ele é diferente do morfológico do 1º trimestre, feito entre 11 semanas e 13 semanas e 6 dias, que tem outro foco, como a translucência nucal. Os dois se complementam, e um não substitui o outro. Veja a [comparação entre os dois](/blog/morfologico-1-ou-2-trimestre-diferenca).',
       'O exame não exige jejum. Comer algo doce cerca de 20 minutos antes costuma deixar o bebê mais ativo, o que ajuda a ver diferentes ângulos. Traga todos os ultrassons anteriores, principalmente o morfológico do 1º trimestre, e a carteira de pré-natal. Se o bebê estiver de costas ou dormindo, o exame pode demorar um pouco mais.',
       'Na Clínica Franco, em Nova Andradina, não é preciso pedido médico para fazer o morfológico: você agenda direto pelo WhatsApp (67) 99844-6674. O laudo é entregue ao final do exame, e as imagens são explicadas na própria sala. Acompanhantes são bem-vindos. Veja os detalhes e o preparo na página do [Ultrassom Morfológico do 2º Trimestre](/exame/morfologico2).',
       'Recebemos gestantes de Nova Andradina e da região — Batayporã, Bataguassu, Taquarussu, Ivinhema, Anaurilândia, Deodápolis, Angélica e Rosana (SP). Atendemos de segunda a sábado, das 06h às 22h, na Rua Melvin Jones, 1243 - Centro.',
