@@ -31,7 +31,7 @@ export interface OriginalArticle {
 
 export const articlesData: OriginalArticle[] = [
   {
-    // Rascunho de 27/12/2026: aguarda a revisao do Rodrigo.
+    // Criado e aprovado pelo Rodrigo em 27/12/2026.
     id: 'beta-hcg-por-semana-de-gravidez',
     title: 'Beta-hCG por semana de gravidez: o que o número diz',
     authorName: 'Dr. Rodrigo Franco',
