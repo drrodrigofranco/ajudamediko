@@ -31,6 +31,56 @@ export interface OriginalArticle {
 
 export const articlesData: OriginalArticle[] = [
   {
+    // Rascunho de 27/12/2026: aguarda a revisao do Rodrigo.
+    id: 'beta-hcg-por-semana-de-gravidez',
+    title: 'Beta-hCG por semana de gravidez: o que o número diz',
+    authorName: 'Dr. Rodrigo Franco',
+    authorCrm: 'CRM-MS 10087',
+    publishedOn: '2026-12-27',
+    relatedExamId: 'obstetrico_sem_doppler',
+    seoTitle: 'Beta-hCG por semana de gravidez: valores',
+    seoDescription: 'Valores de referência do beta-hCG por semana, por que o número não data a gravidez, quanto deve subir e quando o ultrassom já mostra o saco.',
+    body: [
+      'O hCG é o hormônio da gravidez. O exame de sangue pode ser qualitativo, que responde só sim ou não, ou quantitativo, que informa quanto há do hormônio. É o quantitativo que costuma ser chamado de beta-hCG com número.',
+      'As semanas são contadas a partir do primeiro dia da última menstruação, e não do dia da relação. Em mulheres que não estão grávidas, o laboratório usado como exemplo abaixo considera normal até 5 mUI/mL.',
+      'Repare como as faixas são largas e se sobrepõem. Um resultado de 5.000, por exemplo, cabe na 5ª, na 6ª ou na 7ª semana. Por isso o beta-hCG sozinho não diz de quantas semanas você está. Quem estima o tempo de gravidez com segurança é o ultrassom, junto com a data da menstruação ([entenda como se calcula](/blog/idade-gestacional-ultrassom-ou-dum)).',
+      'No começo da gravidez o valor sobe depressa e continua subindo por cerca de dez semanas. Depois, o esperado é que caia. Um número menor no segundo trimestre, sozinho, não significa problema.',
+      'Quando o ultrassom ainda não mostra onde está a gravidez, o médico pode repetir o exame depois de 48 horas. O manual do Ministério da Saúde considera o seguinte aumento esperado numa gravidez dentro do útero que está evoluindo: 49% quando o primeiro valor é menor que 1.500; 40% quando está entre 1.500 e 3.000; e 33% quando é maior que 3.000.',
+      'Subir menos que isso, parar ou cair precisa de avaliação, mas um único exame não basta para concluir que houve perda. Quem interpreta é o médico, juntando os sintomas, o ultrassom e as dosagens.',
+      'Pelo ultrassom transvaginal, o saco gestacional e a vesícula vitelina costumam aparecer entre 4,5 e 5 semanas, e os batimentos por volta de 6 semanas. Segundo o Ministério da Saúde, com beta-hCG acima de 3.500 mUI/mL a gravidez dentro do útero já deveria ser vista. Se não for, é preciso investigar, inclusive a possibilidade de gravidez fora do útero.',
+      'Para comparar dois resultados, use o mesmo laboratório, porque métodos diferentes dão números diferentes. Avise se você usa biotina em dose alta, comum em produtos para cabelo e unhas, pois ela pode alterar o exame.',
+      'Procure atendimento sem esperar o próximo exame se tiver dor forte na barriga, sangramento, desmaio, tontura intensa ou dor no ombro. No aplicativo [Mulher em Ciclos](/mulher-mae) você acompanha as semanas da gravidez.',
+    ],
+    sectionHeadings: [
+      'O que é o exame',
+      'Valores por semana',
+      'O número não diz a semana',
+      'Como o hormônio se comporta',
+      'Quanto deve subir em 48 horas',
+      null,
+      'Quando o ultrassom já vê',
+      'Cuidados com o exame',
+      'Quando procurar atendimento',
+    ],
+    table: {
+      after: 1,
+      headers: ['Semana de gravidez', 'Beta-hCG (mUI/mL)'],
+      rows: [
+        ['3', '6 a 71'], ['4', '10 a 750'], ['5', '217 a 7.138'], ['6', '158 a 31.795'],
+        ['7', '3.697 a 163.563'], ['8', '32.065 a 149.571'], ['9', '63.803 a 151.410'],
+        ['10', '46.509 a 186.977'], ['12', '27.832 a 210.612'], ['14', '13.950 a 62.530'],
+        ['15', '12.039 a 70.971'], ['16', '9.040 a 56.451'], ['17', '8.175 a 55.868'], ['18', '8.099 a 58.176'],
+      ],
+      note: 'Faixas de referência de um laboratório (Labcorp, Estados Unidos, método Roche), usadas como exemplo. Não são uma tabela de entidade médica. Cada laboratório tem as suas: compare com as do seu laudo.',
+    },
+    references: [
+      { label: 'Ministério da Saúde. Manual de Gestação de Alto Risco, 2022.', url: 'https://bvsms.saude.gov.br/bvs/publicacoes/manual_gestacao_alto_risco.pdf' },
+      { label: 'MedlinePlus (Biblioteca Nacional de Medicina dos EUA). Pregnancy Test.', url: 'https://medlineplus.gov/lab-tests/pregnancy-test/' },
+      { label: 'Labcorp. hCG, beta subunit, quantitative: valores de referência.', url: 'https://www.labcorp.com/tests/004416/human-chorionic-gonadotropin-hcg-b-subunit-quantitative' },
+    ],
+    disclaimer: 'Este conteúdo é informativo e não substitui uma consulta médica. O resultado do beta-hCG deve ser interpretado pelo médico, junto com os sintomas e o ultrassom.',
+  },
+  {
     // Pedido e publicacao autorizada pelo Rodrigo em 27/12/2026.
     id: 'morfologico-1-ou-2-trimestre-diferenca',
     title: 'Morfológico do 1º e do 2º trimestre: qual a diferença?',

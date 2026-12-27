@@ -114,6 +114,7 @@ const DOCTOR_IDS = [
 // adicionar um artigo novo em articlesData.ts, adicionar o id aqui tambem.
 const ARTICLE_IDS = [
   'morfologico-1-ou-2-trimestre-diferenca',
+  'beta-hcg-por-semana-de-gravidez',
   'idade-gestacional-ultrassom-ou-dum',
   'aplicativo-controle-menstrual',
   'aplicativo-para-gestacao',
