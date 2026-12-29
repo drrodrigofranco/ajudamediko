@@ -53,6 +53,35 @@ const EXAM_GROUPS: string[][] = [
   ['holter', 'mapa', 'eletrocardiograma', 'espirometria'],
 ];
 
+// Texto de "Onde fazer": mesmas informacoes (endereco, horario, WhatsApp e cidades),
+// com redacao alternada para as paginas de exame nao ficarem iguais entre si.
+const CITIES = 'Batayporã, Bataguassu, Taquarussu, Ivinhema, Anaurilândia, Deodápolis, Angélica e Rosana (SP)';
+const ADDRESS = 'Rua Melvin Jones, 1243 - Centro (antigo Hospital Santa Helena, sala 3)';
+const WHATS = '(67) 99844-6674';
+const whereToDo = (exam: ExamData): string[] => {
+  const name = exam.searchName;
+  const Name = name.charAt(0).toUpperCase() + name.slice(1);
+  const variants: string[][] = [
+    [
+      `Na Clínica Franco, na ${ADDRESS}, em Nova Andradina - MS. Atendimento de segunda a sábado, das 06h às 22h, com agendamento pelo WhatsApp ${WHATS}.`,
+      `Recebemos pacientes de Nova Andradina e da região: ${CITIES}.`,
+    ],
+    [
+      `Para fazer ${name}, venha à Clínica Franco: ${ADDRESS}, Nova Andradina - MS.`,
+      `O horário é das 06h às 22h, de segunda a sábado. Marque pelo WhatsApp ${WHATS}. Também atendemos quem vem de ${CITIES}.`,
+    ],
+    [
+      `${Name} é uma das opções da Clínica Franco em Nova Andradina - MS. O endereço é ${ADDRESS}.`,
+      `Se você mora em ${CITIES}, pode agendar pelo WhatsApp ${WHATS} antes de viajar. Funcionamos de segunda a sábado, das 06h às 22h.`,
+    ],
+    [
+      `Agende ${name} pelo WhatsApp ${WHATS}. A Clínica Franco fica na ${ADDRESS}, em Nova Andradina - MS.`,
+      `De segunda a sábado, das 06h às 22h, atendemos moradores da cidade e também de ${CITIES}.`,
+    ],
+  ];
+  return variants[examsData.findIndex(e => e.id === exam.id) % variants.length];
+};
+
 const ExamDetailPage: React.FC<ExamDetailPageProps> = ({ examId, navigateTo }) => {
   const exam = examsData.find(e => e.id === examId);
 
@@ -332,15 +361,9 @@ const ExamDetailPage: React.FC<ExamDetailPageProps> = ({ examId, navigateTo }) =
               <h2 className="text-2xl font-serif font-semibold text-ink text-left">
                 Onde fazer {exam.searchName} em Nova Andradina
               </h2>
-              <p className="text-gray-600 text-sm leading-relaxed">
-                Na Clínica Franco, na Rua Melvin Jones, 1243 - Centro (antigo Hospital Santa Helena, sala 3),
-                em Nova Andradina - MS. Atendimento de segunda a sábado, das 06h às 22h, com agendamento
-                pelo WhatsApp (67) 99844-6674.
-              </p>
-              <p className="text-gray-600 text-sm leading-relaxed">
-                Recebemos pacientes de Nova Andradina e da região: Batayporã, Bataguassu, Taquarussu, Ivinhema, Anaurilândia,
-                Deodápolis, Angélica e Rosana (SP).
-              </p>
+              {whereToDo(exam).map((paragraph) => (
+                <p key={paragraph} className="text-gray-600 text-sm leading-relaxed">{paragraph}</p>
+              ))}
               <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm font-bold">
                 <a href="https://maps.app.goo.gl/aMkRNzPYtTe6jwQJ8" target="_blank" rel="noopener noreferrer" className="text-brand hover:text-brand-hover inline-flex items-center gap-1.5 transition-colors">
                   <Icons.MapPin className="w-4 h-4" />

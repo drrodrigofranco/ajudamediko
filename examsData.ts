@@ -111,7 +111,7 @@ export const examsData: ExamData[] = [
       },
       {
         question: 'Precisa de pedido médico para o Doppler?',
-        answer: 'Não. Na Clínica Franco você pode agendar direto pelo WhatsApp (67) 99844-6674, sem pedido médico.'
+        answer: 'Não. Dá para marcar o Doppler obstétrico na Clínica Franco pelo WhatsApp (67) 99844-6674, sem precisar de pedido.'
       }
     ],
     extraSections: [
@@ -135,9 +135,9 @@ export const examsData: ExamData[] = [
         ],
       },
       {
-        heading: 'Resultado e pedido médico',
+        heading: 'Laudo do Doppler obstétrico e agendamento',
         paragraphs: [
-          'Não é preciso pedido médico para agendar: basta chamar no WhatsApp (67) 99844-6674.',
+          'O Doppler obstétrico é agendado direto pelo WhatsApp (67) 99844-6674, e o pedido médico não é obrigatório.',
           'O laudo é entregue ao final do exame.',
           'Leia também: [Ultrassom obstétrico com Doppler: quando fazer em Nova Andradina](/blog/obstetrico-doppler-quando-fazer-nova-andradina).',
         ],
@@ -224,7 +224,7 @@ export const examsData: ExamData[] = [
         answer: 'Não. Na Clínica Franco você pode agendar o ultrassom morfológico direto pelo WhatsApp (67) 99844-6674, sem pedido médico.'
       },
       {
-        question: 'Quanto tempo demora e quando sai o resultado?',
+        question: 'Quanto dura o morfológico do 1º trimestre e quando fica pronto o laudo?',
         answer: 'O exame dura em média 45 minutos. O laudo é entregue ao final do exame, e as imagens são explicadas na própria sala.'
       }
     ],
@@ -247,10 +247,10 @@ export const examsData: ExamData[] = [
         ],
       },
       {
-        heading: 'Resultado e pedido médico',
+        heading: 'Laudo e agendamento do morfológico do 1º trimestre',
         paragraphs: [
           'O laudo do ultrassom morfológico é entregue ao final do exame, e as imagens são explicadas na própria sala.',
-          'Não é preciso pedido médico para agendar: basta chamar no WhatsApp (67) 99844-6674. Leia também: [Morfológico do 1º trimestre: quando agendar em Nova Andradina](/blog/morfologico-1-trimestre-quando-agendar-nova-andradina).',
+          'Para marcar o morfológico do 1º trimestre, chame no WhatsApp (67) 99844-6674; não é necessário pedido médico. Leia também: [Morfológico do 1º trimestre: quando agendar em Nova Andradina](/blog/morfologico-1-trimestre-quando-agendar-nova-andradina).',
         ],
       },
     ],
@@ -296,16 +296,16 @@ export const examsData: ExamData[] = [
         answer: 'O ideal é entre a 20ª e a 24ª semana de gestação. Vale agendar com alguns dias de antecedência para o exame cair dentro dessa janela.'
       },
       {
-        question: 'Qual a diferença entre o morfológico do 1º e do 2º trimestre?',
-        answer: 'O do 1º trimestre é feito entre 11 semanas e 13 semanas e 6 dias e mede a translucência nucal, avalia o osso nasal e o ducto venoso. O do 2º trimestre, entre a 20ª e a 24ª semana, avalia em detalhe os órgãos do bebê, o cordão umbilical, a placenta e o colo do útero. Um não substitui o outro.'
+        question: 'O que muda do morfológico do 1º para o do 2º trimestre?',
+        answer: 'No primeiro, realizado de 11 semanas a 13 semanas e 6 dias, são vistos a translucência nucal, o osso nasal e o ducto venoso. No segundo, da 20ª à 24ª semana, o foco são os órgãos do bebê em detalhe, além do cordão umbilical, da placenta e do colo do útero. Cada um tem o seu papel, e os dois se complementam sem se substituir.'
       },
       {
         question: 'Precisa de pedido médico para fazer o morfológico?',
-        answer: 'Não. Na Clínica Franco você pode agendar o ultrassom morfológico direto pelo WhatsApp (67) 99844-6674, sem pedido médico.'
+        answer: 'Não. O morfológico do 2º trimestre pode ser marcado na Clínica Franco pelo WhatsApp (67) 99844-6674, mesmo sem pedido médico.'
       },
       {
-        question: 'Quanto tempo demora e quando sai o resultado?',
-        answer: 'O exame dura em média 60 minutos. O laudo é entregue ao final do exame, e as imagens são explicadas na própria sala.'
+        question: 'Qual é a duração do morfológico do 2º trimestre e quando recebo o laudo?',
+        answer: 'O exame dura em média 60 minutos. Você sai da consulta já com o laudo, depois de ver as imagens explicadas na sala.'
       }
     ],
     extraSections: [
@@ -335,10 +335,10 @@ export const examsData: ExamData[] = [
         ],
       },
       {
-        heading: 'Resultado e pedido médico',
+        heading: 'Depois do exame: laudo do 2º trimestre',
         paragraphs: [
-          'O laudo do ultrassom morfológico é entregue ao final do exame, e as imagens são explicadas na própria sala.',
-          'Não é preciso pedido médico para agendar: basta chamar no WhatsApp (67) 99844-6674. Leia também: [Morfológico do 2º trimestre: quando agendar em Nova Andradina](/blog/morfologico-2-trimestre-quando-agendar-nova-andradina).',
+          'No morfológico do 2º trimestre, as imagens são explicadas durante o atendimento e o laudo é entregue no fim.',
+          'Quem não tem pedido médico também pode marcar: o contato é o WhatsApp (67) 99844-6674. Leia também: [Morfológico do 2º trimestre: quando agendar em Nova Andradina](/blog/morfologico-2-trimestre-quando-agendar-nova-andradina).',
         ],
       },
     ],
@@ -362,7 +362,7 @@ export const examsData: ExamData[] = [
     iconName: 'Baby',
     preparation: [
       'Não exige jejum.',
-      'Comer algo doce cerca de 20 minutos antes do exame (ajuda a deixar o bebê ativo, facilitando a visualização de diferentes ângulos).',
+      'Uns 20 minutos antes, vale comer algo doce: o bebê tende a ficar mais ativo e pode ser visto de ângulos diferentes.',
       'Trazer todos os ultrassons anteriores, principalmente os morfológicos de 1º e 2º trimestre.'
     ],
     duration: '60 minutos',
@@ -382,11 +382,11 @@ export const examsData: ExamData[] = [
       },
       {
         question: 'Precisa de pedido médico para fazer o morfológico do 3º trimestre?',
-        answer: 'Não. Na Clínica Franco você pode agendar direto pelo WhatsApp (67) 99844-6674, sem pedido médico.'
+        answer: 'Não. Basta falar com a Clínica Franco pelo WhatsApp (67) 99844-6674 para marcar, ainda que não tenha pedido.'
       },
       {
-        question: 'Quanto tempo demora e quando sai o resultado?',
-        answer: 'O exame dura em média 60 minutos. O laudo é entregue ao final do exame, e as imagens são explicadas na própria sala.'
+        question: 'Quanto tempo leva o morfológico do 3º trimestre e o resultado sai na hora?',
+        answer: 'Reserve em média 60 minutos para esta etapa. O resultado sai ao terminar: o médico explica as imagens na sala e entrega o laudo.'
       },
       {
         question: 'O morfológico do 3º trimestre substitui os anteriores?',
@@ -419,10 +419,10 @@ export const examsData: ExamData[] = [
         ],
       },
       {
-        heading: 'Resultado e pedido médico',
+        heading: 'Laudo do 3º trimestre e como marcar',
         paragraphs: [
-          'O laudo do ultrassom morfológico é entregue ao final do exame, e as imagens são explicadas na própria sala.',
-          'Não é preciso pedido médico para agendar: basta chamar no WhatsApp (67) 99844-6674. Leia também: [Morfológico do 3º trimestre: quando agendar em Nova Andradina](/blog/morfologico-3-trimestre-quando-agendar-nova-andradina).',
+          'Terminado o morfológico do 3º trimestre, você recebe o laudo, com as imagens já explicadas ali mesmo.',
+          'Na reta final da gestação, o agendamento também é pelo WhatsApp (67) 99844-6674, sem exigência de pedido médico. Leia também: [Morfológico do 3º trimestre: quando agendar em Nova Andradina](/blog/morfologico-3-trimestre-quando-agendar-nova-andradina).',
         ],
       },
     ],
